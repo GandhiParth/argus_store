@@ -1,526 +1,526 @@
 symbol,scan_type,scan_flag,rs,rs_prev_week,change_in_rank,rs_flag,fno_flag,macro_economic_sector,sector,industry,basic_industry
-UNICHEMLAB,S,false,22.0,29.0,-7.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
-KRN,S,false,3.0,11.0,-8.0,true,false,Industrials,Capital Goods,Industrial Products,Other Industrial Products
-SOLARA,S,false,32.0,58.0,-26.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
-AVALON,S,false,17.0,24.0,-7.0,true,false,Industrials,Capital Goods,Electrical Equipment,Other Electrical Equipment
-MRPL,S,false,19.0,46.0,-27.0,true,false,Energy,Oil Gas & Consumable Fuels,Petroleum Products,Refineries & Marketing
-PREMIERPOL,S,false,7.0,7.0,0.0,true,false,Industrials,Capital Goods,Industrial Products,Plastic Products - Industrial
-TATASTEEL,S,true,32.0,70.0,-38.0,true,true,Commodities,Metals & Mining,Ferrous Metals,Iron & Steel
-RATEGAIN,S,false,3.0,7.0,-4.0,true,false,Information Technology,Information Technology,IT - Software,Computers - Software & Consulting
-JSWDULUX,S,false,34.0,9.0,25.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Paints
-TEMBO,S,false,12.0,19.0,-7.0,true,false,Industrials,Capital Goods,Industrial Products,Iron & Steel Products
-BLUESTONE,S,false,39.0,30.0,9.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Gems Jewellery And Watches
-POLYCAB,S,true,17.0,25.0,-8.0,true,true,Industrials,Capital Goods,Industrial Products,Cables - Electricals
-GIPCL,S,false,7.0,16.0,-9.0,true,false,Utilities,Power,Power,Power Generation
-RPGLIFE,S,false,5.0,21.0,-16.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
-ARFIN,S,false,39.0,25.0,14.0,true,false,Commodities,Metals & Mining,Non - Ferrous Metals,Aluminium
-MUNJALAU,S,false,21.0,18.0,3.0,true,false,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments
-ZAGGLE,S,false,37.0,29.0,8.0,true,false,Information Technology,Information Technology,IT - Services,IT Enabled Services
-BETA,S,false,20.0,53.0,-33.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
-AHCL,S,false,32.0,32.0,0.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
-JSWENERGY,S,false,10.0,71.0,-61.0,true,true,Utilities,Power,Power,Power Generation
-SHAREINDIA,S,false,25.0,33.0,-8.0,true,false,Financial Services,Financial Services,Capital Markets,Stockbroking & Allied
-GODREJAGRO,S,false,33.0,10.0,23.0,true,false,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Food Products,Animal Feed
-STALLION,S,false,19.0,8.0,11.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Industrial Gases
-KROSS,S,false,16.0,27.0,-11.0,true,false,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments
-CORDELIA,S,false,16.0,30.0,-14.0,true,false,Consumer Discretionary,Consumer Services,Leisure Services,Tour Travel Related Services
-SBCL,S,false,32.0,45.0,-13.0,true,false,Industrials,Capital Goods,Industrial Products,Iron & Steel Products
-BHAGERIA,S,false,21.0,53.0,-32.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Dyes And Pigments
-EPACKPEB,S,false,19.0,13.0,6.0,true,false,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products
-GMRP&UI,S,false,15.0,20.0,-5.0,true,false,Utilities,Power,Power,Power Generation
-REFEX,S,false,10.0,13.0,-3.0,true,false,Utilities,Utilities,Other Utilities,Waste Management
-LXCHEM,S,false,16.0,14.0,2.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals
-PCBL,S,false,5.0,6.0,-1.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Carbon Black
-YESBANK,S,true,85.0,74.0,11.0,false,true,Financial Services,Financial Services,Banks,Private Sector Bank
-ZEEL,S,false,16.0,26.0,-10.0,true,false,Consumer Discretionary,Media Entertainment & Publication,Entertainment,TV Broadcasting & Software Production
-GANDHAR,S,false,37.0,24.0,13.0,true,false,Energy,Oil Gas & Consumable Fuels,Petroleum Products,Lubricants
-ELECTCAST,S,false,16.0,11.0,5.0,true,false,Industrials,Capital Goods,Industrial Products,Iron & Steel Products
-GODIGIT,S,false,22.0,1.0,21.0,true,false,Financial Services,Financial Services,Insurance,General Insurance
-BALAMINES,S,false,28.0,42.0,-14.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals
-NOCIL,S,false,22.0,5.0,17.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals
-AGI,S,false,32.0,30.0,2.0,true,false,Industrials,Capital Goods,Industrial Products,Packaging
-MVELECTRO,S,false,40.0,36.0,4.0,true,false,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products
-WSTCSTPAPR,S,false,1.0,5.0,-4.0,true,false,Commodities,Forest Materials,Paper Forest & Jute Products,Paper & Paper Products
-EIEL,S,false,26.0,14.0,12.0,true,false,Utilities,Utilities,Other Utilities,Water Supply & Management
-IMFA,S,false,4.0,14.0,-10.0,true,false,Commodities,Metals & Mining,Ferrous Metals,Ferro & Silica Manganese
-SWARAJENG,S,false,36.0,34.0,2.0,true,false,Industrials,Capital Goods,Industrial Products,Compressors Pumps & Diesel Engines
-JPPOWER,S,false,30.0,12.0,18.0,true,false,Utilities,Power,Power,Power Generation
-ONESOURCE,S,false,29.0,86.0,-57.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
-ICRA,S,false,24.0,38.0,-14.0,true,false,Financial Services,Financial Services,Capital Markets,Ratings
-JTLIND,S,false,29.0,17.0,12.0,true,false,Industrials,Capital Goods,Industrial Products,Iron & Steel Products
-CCAVENUE,S,false,22.0,22.0,0.0,true,false,Financial Services,Financial Services,Financial Technology (Fintech),Financial Technology (Fintech)
-WEBELSOLAR,S,false,16.0,54.0,-38.0,true,false,Industrials,Capital Goods,Electrical Equipment,Other Electrical Equipment
-ENRIN,S,true,74.0,71.0,3.0,false,true,Industrials,Capital Goods,Electrical Equipment,Heavy Electrical Equipment
-FDC,S,false,21.0,76.0,-55.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
-JBMA,S,false,19.0,10.0,9.0,true,false,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments
-IFCI,S,false,36.0,31.0,5.0,true,false,Financial Services,Financial Services,Finance,Financial Institution
-VOLTAMP,S,false,20.0,10.0,10.0,true,false,Industrials,Capital Goods,Electrical Equipment,Heavy Electrical Equipment
-SOUTHWEST,S,false,21.0,5.0,16.0,true,false,Services,Services,Commercial Services & Supplies,Diversified Commercial Services
-SWASTIKAIN,S,false,31.0,6.0,25.0,true,false,Industrials,Construction,Construction,Civil Construction
-GOLDIAM,S,false,26.0,20.0,6.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Gems Jewellery And Watches
-SENORES,S,false,11.0,21.0,-10.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
-SUPRIYA,S,false,1.0,0.0,1.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
-NEWGEN,S,false,9.0,8.0,1.0,true,false,Information Technology,Information Technology,IT - Software,Computers - Software & Consulting
-MANALIPETC,S,false,38.0,34.0,4.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Petrochemicals
-PWL,S,false,35.0,44.0,-9.0,true,false,Consumer Discretionary,Consumer Services,Other Consumer Services,E-Learning
-SPLPETRO,S,false,29.0,15.0,14.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Petrochemicals
-PITTIENG,S,false,30.0,19.0,11.0,true,false,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products
-MUFIN,S,false,29.0,39.0,-10.0,true,false,Financial Services,Financial Services,Finance,Non Banking Financial Company (NBFC)
-RSL,S,false,19.0,27.0,-8.0,true,false,Industrials,Capital Goods,Industrial Products,Iron & Steel Products
-TCPLPACK,S,false,34.0,71.0,-37.0,true,false,Industrials,Capital Goods,Industrial Products,Packaging
-ESCORTS,S,false,39.0,3.0,36.0,true,false,Industrials,Capital Goods,Agricultural Commercial & Construction Vehicles,Tractors
-TATACOMM,S,false,38.0,70.0,-32.0,true,false,Telecommunication,Telecommunication,Telecom - Services,Telecom - Cellular & Fixed line services
-EXCELSOFT,S,false,26.0,13.0,13.0,true,false,Information Technology,Information Technology,IT - Services,IT Enabled Services
-AIAENG,S,false,14.0,5.0,9.0,true,false,Industrials,Capital Goods,Industrial Products,Castings & Forgings
-ARDEE,S,false,8.0,10.0,-2.0,true,false,Commodities,Metals & Mining,Diversified Metals,Diversified Metals
-DREDGECORP,S,false,12.0,31.0,-19.0,true,false,Services,Services,Engineering Services,Dredging
-CAMLINFINE,S,false,11.0,4.0,7.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals
-CHOLAHLDNG,S,false,38.0,66.0,-28.0,true,false,Financial Services,Financial Services,Finance,Investment Company
-ACI,S,false,37.0,14.0,23.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals
-SPECTRUM,S,false,21.0,90.0,-69.0,true,false,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products
-MANYAVAR,S,false,14.0,18.0,-4.0,true,false,Consumer Discretionary,Consumer Services,Retailing,Speciality Retail
-SHANKESH,S,false,1.0,8.0,-7.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Gems Jewellery And Watches
-TEMPSENS,S,false,9.0,42.0,-33.0,true,false,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products
-MARKOLINES,S,false,15.0,17.0,-2.0,true,false,Industrials,Construction,Construction,Civil Construction
-JINDALPOLY,S,false,13.0,32.0,-19.0,true,false,Industrials,Capital Goods,Industrial Products,Packaging
-EBGNG,S,false,3.0,3.0,0.0,true,false,Information Technology,Information Technology,IT - Hardware,Computers Hardware & Equipments
-TARIL,S,false,9.0,24.0,-15.0,true,false,Industrials,Capital Goods,Electrical Equipment,Heavy Electrical Equipment
-NTPCGREEN,S,false,25.0,19.0,6.0,true,false,Utilities,Power,Power,Power Generation
-DEEDEV,S,false,7.0,69.0,-62.0,true,false,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products
-SHILCTECH,S,false,1.0,3.0,-2.0,true,false,Industrials,Capital Goods,Electrical Equipment,Heavy Electrical Equipment
-MOSCHIP,S,false,36.0,10.0,26.0,true,false,Information Technology,Information Technology,IT - Hardware,Computers Hardware & Equipments
-SETL,S,false,10.0,67.0,-57.0,true,false,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products
-EUROPRATIK,S,false,34.0,44.0,-10.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Plywood Boards/ Laminates
-KOLTEPATIL,S,false,24.0,67.0,-43.0,true,false,Consumer Discretionary,Realty,Realty,Residential Commercial Projects
-RGL,S,false,39.0,15.0,24.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Gems Jewellery And Watches
-SUNFLAG,S,false,5.0,31.0,-26.0,true,false,Industrials,Capital Goods,Industrial Products,Iron & Steel Products
-TRITURBINE,S,false,30.0,42.0,-12.0,true,false,Industrials,Capital Goods,Electrical Equipment,Heavy Electrical Equipment
-TEJASNET,S,false,23.0,9.0,14.0,true,false,Telecommunication,Telecommunication,Telecom - Equipment & Accessories,Telecom - Equipment & Accessories
-INDUSTOWER,S,false,26.0,62.0,-36.0,true,true,Telecommunication,Telecommunication,Telecom - Services,Telecom - Infrastructure
-MVGJL,S,false,14.0,1.0,13.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Gems Jewellery And Watches
-SIRCA,S,false,22.0,6.0,16.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Paints
-GODAVARIB,S,false,32.0,8.0,24.0,true,false,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Diversified FMCG,Diversified FMCG
-BASF,S,false,17.0,2.0,15.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals
-VIDYAWIRES,S,false,5.0,4.0,1.0,true,false,Industrials,Capital Goods,Industrial Products,Aluminium Copper & Zinc Products
-GRINDWELL,S,false,6.0,48.0,-42.0,true,false,Industrials,Capital Goods,Industrial Products,Abrasives & Bearings
-GAEL,S,false,22.0,7.0,15.0,true,false,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Agricultural Food & other Products,Other Agricultural Products
-THANGAMAYL,S,false,2.0,1.0,1.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Gems Jewellery And Watches
-JINDWORLD,S,false,36.0,45.0,-9.0,true,false,Consumer Discretionary,Textiles,Textiles & Apparels,Other Textile Products
-FOSECOIND,S,false,30.0,29.0,1.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals
-JASH,S,false,38.0,58.0,-20.0,true,false,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products
-RALLIS,S,false,31.0,11.0,20.0,true,false,Commodities,Chemicals,Fertilizers & Agrochemicals,Pesticides & Agrochemicals
-MANINDS,S,false,9.0,22.0,-13.0,true,false,Industrials,Capital Goods,Industrial Products,Iron & Steel Products
-BLUECLOUDS,S,false,2.0,3.0,-1.0,true,false,Information Technology,Information Technology,IT - Software,Software Products
-KEI,S,true,28.0,3.0,25.0,true,true,Industrials,Capital Goods,Industrial Products,Cables - Electricals
 MOTISONS,S,false,6.0,4.0,2.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Gems Jewellery And Watches
-PANAMAPET,S,false,27.0,15.0,12.0,true,false,Energy,Oil Gas & Consumable Fuels,Petroleum Products,Lubricants
-CLEAN,S,false,11.0,24.0,-13.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals
-LALITHAA,S,false,2.0,18.0,-16.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Gems Jewellery And Watches
-RIR,S,false,37.0,13.0,24.0,true,false,Industrials,Capital Goods,Electrical Equipment,Other Electrical Equipment
-ECLERX,S,false,18.0,2.0,16.0,true,false,Services,Services,Commercial Services & Supplies,Business Process Outsourcing (BPO)/ Knowledge Process Outsourcing (KPO)
-PAGEIND,S,true,14.0,3.0,11.0,true,true,Consumer Discretionary,Textiles,Textiles & Apparels,Garments & Apparels
-WHIRLPOOL,S,false,20.0,42.0,-22.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Household Appliances
-VESUVIUS,S,false,27.0,1.0,26.0,true,false,Industrials,Capital Goods,Industrial Products,Electrodes & Refractories
-WHEELS,S,false,30.0,31.0,-1.0,true,false,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments
-VINCOFE,S,false,33.0,11.0,22.0,true,false,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Agricultural Food & other Products,Tea & Coffee
-STEELXIND,S,false,28.0,59.0,-31.0,true,false,Industrials,Capital Goods,Industrial Products,Iron & Steel Products
-PANORAMA,S,false,15.0,22.0,-7.0,true,false,Consumer Discretionary,Media Entertainment & Publication,Entertainment,Film Production Distribution & Exhibition
-HIRECT,S,false,5.0,1.0,4.0,true,false,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products
-PNGSREVA,S,false,4.0,16.0,-12.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Gems Jewellery And Watches
-KIRIINDUS,S,false,13.0,52.0,-39.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Dyes And Pigments
-HEROMOTORS,S,false,11.0,32.0,-21.0,true,false,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments
-HLEGLAS,S,false,15.0,66.0,-51.0,true,false,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products
-BUILDPRO,S,false,3.0,16.0,-13.0,true,false,Services,Services,Commercial Services & Supplies,Trading & Distributors
-LUMINO,S,false,30.0,37.0,-7.0,true,false,Industrials,Capital Goods,Industrial Products,Cables - Electricals
-PFIZER,S,false,40.0,41.0,-1.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
-INNOVACAP,S,false,28.0,63.0,-35.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
-ABFRL,S,false,20.0,4.0,16.0,true,false,Consumer Discretionary,Consumer Services,Retailing,Speciality Retail
-MAHLOG,S,false,3.0,26.0,-23.0,true,false,Services,Services,Transport Services,Logistics Solution Provider
-NSLNISP,S,false,32.0,38.0,-6.0,true,false,Commodities,Metals & Mining,Ferrous Metals,Iron & Steel
-PIIND,S,true,0.0,0.0,0.0,true,true,Commodities,Chemicals,Fertilizers & Agrochemicals,Pesticides & Agrochemicals
-SONACOMS,S,false,37.0,86.0,-49.0,true,true,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments
-SKYGOLD,S,false,27.0,34.0,-7.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Gems Jewellery And Watches
-INDOBORAX,S,false,2.0,5.0,-3.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Commodity Chemicals
-LASERPOWER,S,false,14.0,17.0,-3.0,true,false,Industrials,Capital Goods,Industrial Products,Cables - Electricals
-GOODLUCK,S,false,36.0,29.0,7.0,true,false,Industrials,Capital Goods,Industrial Products,Iron & Steel Products
-CMRGREEN,S,false,37.0,34.0,3.0,true,false,Industrials,Capital Goods,Industrial Products,Aluminium Copper & Zinc Products
-MANIKA,S,false,30.0,40.0,-10.0,true,false,Industrials,Capital Goods,Industrial Products,Plastic Products - Industrial
-LOTUSDEV,S,false,10.0,35.0,-25.0,true,false,Consumer Discretionary,Realty,Realty,Residential Commercial Projects
-AVL,S,false,12.0,46.0,-34.0,true,false,Consumer Discretionary,Consumer Services,Retailing,Speciality Retail
-JPL,S,false,17.0,,,true,false,Telecommunication,Telecommunication,Telecom - Services,Telecom - Cellular & Fixed line services
-IOLCP,S,false,16.0,54.0,-38.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
-DEEPINDS,S,false,7.0,7.0,0.0,true,false,Energy,Oil Gas & Consumable Fuels,Oil,Oil Equipment & Services
-GVPIL,S,false,29.0,24.0,5.0,true,false,Industrials,Capital Goods,Electrical Equipment,Heavy Electrical Equipment
-AJANTPHARM,S,false,29.0,50.0,-21.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
-SAMHI,S,false,38.0,83.0,-45.0,true,false,Consumer Discretionary,Consumer Services,Leisure Services,Hotels & Resorts
-TCIEXP,S,false,2.0,53.0,-51.0,true,false,Services,Services,Transport Services,Logistics Solution Provider
-SWANCORP,S,false,18.0,10.0,8.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Petrochemicals
-SMSPHARMA,S,false,36.0,79.0,-43.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
-FMGOETZE,S,false,22.0,35.0,-13.0,true,false,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments
-RSYSTEMS,S,false,14.0,29.0,-15.0,true,false,Information Technology,Information Technology,IT - Services,IT Enabled Services
-GUJTHEM,S,false,12.0,33.0,-21.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
-DATAPATTNS,S,true,61.0,50.0,11.0,false,true,Industrials,Capital Goods,Aerospace & Defense,Aerospace & Defense
-MIDHANI,S,false,33.0,36.0,-3.0,true,false,Industrials,Capital Goods,Aerospace & Defense,Aerospace & Defense
-AHLUCONT,S,false,37.0,32.0,5.0,true,false,Industrials,Construction,Construction,Civil Construction
-ASTEC,S,false,19.0,4.0,15.0,true,false,Commodities,Chemicals,Fertilizers & Agrochemicals,Pesticides & Agrochemicals
-AADHARHFC,S,false,19.0,32.0,-13.0,true,false,Financial Services,Financial Services,Finance,Housing Finance Company
-CGPOWER,S,true,20.0,17.0,3.0,true,true,Industrials,Capital Goods,Electrical Equipment,Heavy Electrical Equipment
-KIRLOSENG,S,false,24.0,4.0,20.0,true,false,Industrials,Capital Goods,Industrial Products,Compressors Pumps & Diesel Engines
-ASTRAZEN,S,false,27.0,60.0,-33.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
-WELCORP,S,false,21.0,14.0,7.0,true,false,Industrials,Capital Goods,Industrial Products,Iron & Steel Products
-XTRANET,S,false,13.0,9.0,4.0,true,false,Information Technology,Information Technology,IT - Services,IT Enabled Services
-PRECWIRE,S,false,27.0,22.0,5.0,true,false,Industrials,Capital Goods,Industrial Products,Aluminium Copper & Zinc Products
-CCL,S,false,24.0,45.0,-21.0,true,false,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Agricultural Food & other Products,Tea & Coffee
-CGCL,S,false,27.0,42.0,-15.0,true,false,Financial Services,Financial Services,Finance,Non Banking Financial Company (NBFC)
-GALLANTT,S,false,25.0,13.0,12.0,true,false,Industrials,Capital Goods,Industrial Products,Iron & Steel Products
-MAHLIFE,S,false,20.0,16.0,4.0,true,false,Consumer Discretionary,Realty,Realty,Residential Commercial Projects
-GMMPFAUDLR,S,false,31.0,26.0,5.0,true,false,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products
-DELTACORP,S,false,25.0,75.0,-50.0,true,false,Consumer Discretionary,Consumer Services,Leisure Services,Amusement Parks/ Other Recreation
-DYCL,S,false,24.0,14.0,10.0,true,false,Industrials,Capital Goods,Industrial Products,Cables - Electricals
-VIPIND,S,false,27.0,13.0,14.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Plastic Products - Consumer
-SUZLON,S,true,26.0,8.0,18.0,true,true,Industrials,Capital Goods,Electrical Equipment,Heavy Electrical Equipment
-GKSL,S,false,3.0,5.0,-2.0,true,false,Healthcare,Healthcare,Healthcare Services,Hospital
-LLOYDSENGG,S,false,10.0,27.0,-17.0,true,false,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products
-HARIOMPIPE,S,false,38.0,73.0,-35.0,true,false,Industrials,Capital Goods,Industrial Products,Iron & Steel Products
-MAPMYINDIA,S,false,26.0,41.0,-15.0,true,false,Information Technology,Information Technology,IT - Software,Software Products
-GESHIP,S,false,21.0,60.0,-39.0,true,false,Services,Services,Transport Services,Shipping
-RPOWER,S,false,6.0,43.0,-37.0,true,false,Utilities,Power,Power,Power Generation
-SHREEPUSHK,S,false,13.0,57.0,-44.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Dyes And Pigments
-CMPDI,S,false,27.0,25.0,2.0,true,false,Services,Services,Commercial Services & Supplies,Consulting Services
-EPACK,S,false,2.0,8.0,-6.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Household Appliances
-AXISCADES,S,false,25.0,14.0,11.0,true,false,Industrials,Capital Goods,Aerospace & Defense,Aerospace & Defense
-E2E,S,false,19.0,2.0,17.0,true,false,Information Technology,Information Technology,IT - Services,IT Enabled Services
-RAIN,S,false,1.0,0.0,1.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Petrochemicals
-EXICOM,S,false,24.0,33.0,-9.0,true,false,Industrials,Capital Goods,Electrical Equipment,Heavy Electrical Equipment
-SHAKTIPUMP,S,false,13.0,5.0,8.0,true,false,Industrials,Capital Goods,Industrial Products,Compressors Pumps & Diesel Engines
-PREMIERENE,S,true,15.0,15.0,0.0,true,true,Industrials,Capital Goods,Electrical Equipment,Other Electrical Equipment
-APTUS,S,false,20.0,7.0,13.0,true,false,Financial Services,Financial Services,Finance,Housing Finance Company
-CREDITACC,S,false,23.0,15.0,8.0,true,false,Financial Services,Financial Services,Finance,Microfinance Institutions
-PRASOLCHEM,S,false,16.0,58.0,-42.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals
-DIVGIITTS,S,false,1.0,12.0,-11.0,true,false,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments
-CLEANMAX,S,false,37.0,55.0,-18.0,true,false,Utilities,Power,Power,Power Generation
-TATAPOWER,S,false,6.0,33.0,-27.0,true,true,Utilities,Power,Power,Integrated Power Utilities
-MOBIKWIK,S,false,25.0,53.0,-28.0,true,false,Financial Services,Financial Services,Financial Technology (Fintech),Financial Technology (Fintech)
-SHRINGARMS,S,false,15.0,16.0,-1.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Gems Jewellery And Watches
-UNIPARTS,S,false,32.0,63.0,-31.0,true,false,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments
-BSOFT,S,false,4.0,31.0,-27.0,true,false,Information Technology,Information Technology,IT - Software,Computers - Software & Consulting
-MIIL,S,false,34.0,54.0,-20.0,true,false,Consumer Discretionary,Realty,Realty,Residential Commercial Projects
-GODFRYPHLP,S,true,53.0,37.0,16.0,false,true,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Cigarettes & Tobacco Products,Cigarettes & Tobacco Products
-CRISIL,S,false,0.0,23.0,-23.0,true,false,Financial Services,Financial Services,Finance,Other Financial Services
-STAR,S,false,5.0,30.0,-25.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
-IIFLCAPS,S,false,40.0,68.0,-28.0,true,false,Financial Services,Financial Services,Capital Markets,Stockbroking & Allied
-JGCHEM,S,false,4.0,25.0,-21.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Commodity Chemicals
-CUMMINSIND,S,true,25.0,9.0,16.0,true,true,Industrials,Capital Goods,Industrial Products,Compressors Pumps & Diesel Engines
-ASIANTILES,S,false,2.0,19.0,-17.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Ceramics
-JAIBALAJI,S,false,32.0,22.0,10.0,true,false,Commodities,Metals & Mining,Ferrous Metals,Iron & Steel
-SEAMECLTD,S,false,4.0,39.0,-35.0,true,false,Services,Services,Transport Services,Shipping
-HAPPSTMNDS,S,false,8.0,24.0,-16.0,true,false,Information Technology,Information Technology,IT - Software,Computers - Software & Consulting
-ALOKINDS,S,false,9.0,36.0,-27.0,true,false,Consumer Discretionary,Textiles,Textiles & Apparels,Other Textile Products
-IPCALAB,S,false,8.0,50.0,-42.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
-FEDFINA,S,false,14.0,30.0,-16.0,true,false,Financial Services,Financial Services,Finance,Non Banking Financial Company (NBFC)
-SIS,S,false,12.0,18.0,-6.0,true,false,Consumer Discretionary,Consumer Services,Other Consumer Services,Other Consumer Services
-VIKRAN,S,false,8.0,21.0,-13.0,true,false,Industrials,Construction,Construction,Civil Construction
-BAJAJELEC,S,false,39.0,26.0,13.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Household Appliances
-CENTUM,S,false,40.0,76.0,-36.0,true,false,Industrials,Capital Goods,Aerospace & Defense,Aerospace & Defense
-JAGSNPHARM,S,false,22.0,36.0,-14.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
-ATGL,S,false,33.0,47.0,-14.0,true,false,Energy,Oil Gas & Consumable Fuels,Gas,LPG/CNG/PNG/LNG Supplier
-SCHNEIDER,S,false,11.0,10.0,1.0,true,false,Industrials,Capital Goods,Electrical Equipment,Heavy Electrical Equipment
-PRAKASH,S,false,11.0,16.0,-5.0,true,false,Commodities,Metals & Mining,Ferrous Metals,Iron & Steel
-TTML,S,false,21.0,82.0,-61.0,true,false,Telecommunication,Telecommunication,Telecom - Services,Telecom - Cellular & Fixed line services
-MPHASIS,S,false,18.0,39.0,-21.0,true,true,Information Technology,Information Technology,IT - Software,Computers - Software & Consulting
-NATIONALUM,S,true,13.0,47.0,-34.0,true,true,Commodities,Metals & Mining,Non - Ferrous Metals,Aluminium
-SENCO,S,false,37.0,38.0,-1.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Gems Jewellery And Watches
-SOTL,S,false,2.0,22.0,-20.0,true,false,Energy,Oil Gas & Consumable Fuels,Petroleum Products,Lubricants
-CYIENTDLM,S,false,39.0,76.0,-37.0,true,false,Industrials,Capital Goods,Aerospace & Defense,Aerospace & Defense
-JAICORPLTD,S,false,28.0,22.0,6.0,true,false,Industrials,Capital Goods,Industrial Products,Plastic Products - Industrial
-GRANULES,S,false,31.0,51.0,-20.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
-POWERICA,S,false,29.0,12.0,17.0,true,false,Industrials,Capital Goods,Electrical Equipment,Heavy Electrical Equipment
-WABAG,S,false,27.0,47.0,-20.0,true,false,Utilities,Utilities,Other Utilities,Water Supply & Management
-APLAPOLLO,S,true,0.0,56.0,-56.0,true,true,Industrials,Capital Goods,Industrial Products,Iron & Steel Products
-SANDUMA,S,false,18.0,46.0,-28.0,true,false,Commodities,Metals & Mining,Ferrous Metals,Iron & Steel
-ONIXSOLAR,S,false,16.0,0.0,16.0,true,false,Commodities,Metals & Mining,Non - Ferrous Metals,Copper
-PCJEWELLER,S,false,9.0,11.0,-2.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Gems Jewellery And Watches
-ARCIL,S,false,31.0,39.0,-8.0,true,false,Financial Services,Financial Services,Finance,Other Financial Services
-DCMSHRIRAM,S,false,22.0,7.0,15.0,true,false,Diversified,Diversified,Diversified,Diversified
-BHARTIHEXA,S,false,12.0,57.0,-45.0,true,false,Telecommunication,Telecommunication,Telecom - Services,Telecom - Cellular & Fixed line services
-ACEVECTOR,S,false,23.0,28.0,-5.0,true,false,Consumer Discretionary,Consumer Services,Retailing,E-Retail/ E-Commerce
-VENKEYS,S,false,7.0,4.0,3.0,true,false,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Food Products,Meat Products including Poultry
-HBLENGINE,S,false,11.0,31.0,-20.0,true,false,Industrials,Capital Goods,Industrial Products,Other Industrial Products
-SUNDRMFAST,S,false,16.0,26.0,-10.0,true,false,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments
-WIPRO,S,false,40.0,65.0,-25.0,true,true,Information Technology,Information Technology,IT - Software,Computers - Software & Consulting
-FUSIONCX,S,false,27.0,,,true,false,Services,Services,Commercial Services & Supplies,Business Process Outsourcing (BPO)/ Knowledge Process Outsourcing (KPO)
-IDBI,S,false,18.0,32.0,-14.0,true,false,Financial Services,Financial Services,Banks,Private Sector Bank
-RITES,S,false,21.0,20.0,1.0,true,false,Industrials,Construction,Construction,Civil Construction
-RECLTD,S,false,39.0,39.0,0.0,true,true,Financial Services,Financial Services,Finance,Financial Institution
-EDELWEISS,S,false,26.0,53.0,-27.0,true,false,Financial Services,Financial Services,Finance,Holding Company
-MEDIASSIST,S,false,11.0,27.0,-16.0,true,false,Financial Services,Financial Services,Insurance,Insurance Distributors
-SYRMA,S,true,11.0,21.0,-10.0,true,true,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products
-MCLOUD,S,false,19.0,33.0,-14.0,true,false,Information Technology,Information Technology,IT - Software,Computers - Software & Consulting
-SKIPPER,S,false,39.0,18.0,21.0,true,false,Industrials,Capital Goods,Electrical Equipment,Heavy Electrical Equipment
-SHILPAMED,S,false,12.0,59.0,-47.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
-APARINDS,S,true,9.0,17.0,-8.0,true,true,Industrials,Capital Goods,Electrical Equipment,Other Electrical Equipment
-IBULLSLTD,S,false,14.0,12.0,2.0,true,false,Services,Services,Commercial Services & Supplies,Diversified Commercial Services
-TARSONS,S,false,25.0,43.0,-18.0,true,false,Healthcare,Healthcare,Healthcare Equipment & Supplies,Medical Equipment & Supplies
-BAJAJHIND,S,false,21.0,11.0,10.0,true,false,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Agricultural Food & other Products,Sugar
-CONCOR,S,false,32.0,43.0,-11.0,true,true,Services,Services,Transport Services,Logistics Solution Provider
-MTARTECH,S,false,2.0,2.0,0.0,true,false,Industrials,Capital Goods,Electrical Equipment,Other Electrical Equipment
-KINGFA,S,false,9.0,48.0,-39.0,true,false,Industrials,Capital Goods,Industrial Products,Plastic Products - Industrial
-CESC,S,false,36.0,15.0,21.0,true,false,Utilities,Power,Power,Integrated Power Utilities
-RESPONIND,S,false,13.0,23.0,-10.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Furniture Home Furnishing
-EASEMYTRIP,S,false,40.0,67.0,-27.0,true,false,Consumer Discretionary,Consumer Services,Leisure Services,Tour Travel Related Services
-ARVINDFASN,S,false,28.0,4.0,24.0,true,false,Consumer Discretionary,Consumer Services,Retailing,Speciality Retail
-TATVA,S,false,29.0,20.0,9.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals
-AUGMONT,S,false,8.0,1.0,7.0,true,false,Commodities,Metals & Mining,Non - Ferrous Metals,Precious Metals
-UJJIVANSFB,S,true,43.0,40.0,3.0,false,true,Financial Services,Financial Services,Banks,Other Bank
-KIRLOSBROS,S,false,20.0,6.0,14.0,true,false,Industrials,Capital Goods,Industrial Products,Compressors Pumps & Diesel Engines
-GNA,S,false,15.0,74.0,-59.0,true,false,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments
-PNCINFRA,S,false,15.0,16.0,-1.0,true,false,Industrials,Construction,Construction,Civil Construction
-SOMANYCERA,S,false,36.0,18.0,18.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Ceramics
-FISCHER,S,false,33.0,6.0,27.0,true,false,Healthcare,Healthcare,Healthcare Equipment & Supplies,Medical Equipment & Supplies
-SCI,S,false,36.0,18.0,18.0,true,false,Services,Services,Transport Services,Shipping
-GENESYS,S,false,8.0,5.0,3.0,true,false,Information Technology,Information Technology,IT - Services,IT Enabled Services
-UTKARSHBNK,S,false,5.0,20.0,-15.0,true,false,Financial Services,Financial Services,Banks,Other Bank
-TORNTPOWER,S,false,23.0,45.0,-22.0,true,false,Utilities,Power,Power,Integrated Power Utilities
-PAUSHAKLTD,S,false,23.0,17.0,6.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals
-MMTC,S,false,28.0,38.0,-10.0,true,false,Services,Services,Commercial Services & Supplies,Trading & Distributors
-TIPSMUSIC,S,false,32.0,74.0,-42.0,true,false,Consumer Discretionary,Media Entertainment & Publication,Entertainment,Media & Entertainment
-V2RETAIL,S,false,33.0,11.0,22.0,true,false,Consumer Discretionary,Consumer Services,Retailing,Speciality Retail
-INDIGOPNTS,S,false,23.0,22.0,1.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Paints
-POLICYBZR,S,true,83.0,56.0,27.0,false,true,Financial Services,Financial Services,Financial Technology (Fintech),Financial Technology (Fintech)
-TCI,S,false,1.0,20.0,-19.0,true,false,Services,Services,Transport Services,Logistics Solution Provider
-AMBER,S,true,63.0,23.0,40.0,false,true,Consumer Discretionary,Consumer Durables,Consumer Durables,Household Appliances
-KAYNES,S,true,7.0,18.0,-11.0,true,true,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products
-VALIANTORG,S,false,3.0,3.0,0.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals
-EMIL,S,false,3.0,2.0,1.0,true,false,Consumer Discretionary,Consumer Services,Retailing,Diversified Retail
-OPTIEMUS,S,false,17.0,62.0,-45.0,true,false,Telecommunication,Telecommunication,Telecom - Equipment & Accessories,Telecom - Equipment & Accessories
-MAHSEAMLES,S,false,3.0,8.0,-5.0,true,false,Industrials,Capital Goods,Industrial Products,Iron & Steel Products
-INDNIPPON,S,false,36.0,39.0,-3.0,true,false,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments
-TBOTEK,S,false,17.0,38.0,-21.0,true,false,Consumer Discretionary,Consumer Services,Leisure Services,Tour Travel Related Services
-FSL,S,false,11.0,62.0,-51.0,true,false,Services,Services,Commercial Services & Supplies,Business Process Outsourcing (BPO)/ Knowledge Process Outsourcing (KPO)
-LOKESHMACH,S,false,23.0,26.0,-3.0,true,false,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products
-REDINGTON,S,false,20.0,21.0,-1.0,true,false,Services,Services,Commercial Services & Supplies,Trading & Distributors
-TNPETRO,S,false,33.0,15.0,18.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Petrochemicals
-ROUTE,S,false,21.0,35.0,-14.0,true,false,Telecommunication,Telecommunication,Telecom - Services,Other Telecom Services
-TRANSRAILL,S,false,40.0,40.0,0.0,true,false,Industrials,Capital Goods,Electrical Equipment,Heavy Electrical Equipment
-PASHUPATI,S,false,1.0,65.0,-64.0,true,false,Consumer Discretionary,Textiles,Textiles & Apparels,Other Textile Products
-LCL,S,false,2.0,8.0,-6.0,true,false,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products
-LATENTVIEW,S,false,6.0,2.0,4.0,true,false,Information Technology,Information Technology,IT - Software,Computers - Software & Consulting
-RPTECH,S,false,2.0,2.0,0.0,true,false,Information Technology,Information Technology,IT - Hardware,Computers Hardware & Equipments
-MUTHOOTFIN,S,true,53.0,67.0,-14.0,false,true,Financial Services,Financial Services,Finance,Non Banking Financial Company (NBFC)
-SIEMENS,S,true,67.0,36.0,31.0,false,true,Industrials,Capital Goods,Electrical Equipment,Heavy Electrical Equipment
-BLUSPRING,S,false,17.0,35.0,-18.0,true,false,Services,Services,Commercial Services & Supplies,Diversified Commercial Services
-LCCPROJECT,S,false,34.0,22.0,12.0,true,false,Industrials,Construction,Construction,Civil Construction
-KENNAMET,S,false,18.0,24.0,-6.0,true,false,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products
-AEROENTER,S,false,40.0,61.0,-21.0,true,false,Industrials,Capital Goods,Industrial Products,Iron & Steel Products
-JNPR,S,false,15.0,20.0,-5.0,true,false,Utilities,Power,Power,Power Generation
-MAYURUNIQ,S,false,6.0,38.0,-32.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Leather And Leather Products
-THERMAX,S,false,6.0,7.0,-1.0,true,false,Industrials,Capital Goods,Electrical Equipment,Heavy Electrical Equipment
-POCL,S,false,31.0,7.0,24.0,true,false,Commodities,Metals & Mining,Diversified Metals,Diversified Metals
-RAMRAT,S,false,8.0,20.0,-12.0,true,false,Industrials,Capital Goods,Electrical Equipment,Other Electrical Equipment
-KEC,S,false,1.0,20.0,-19.0,true,false,Industrials,Construction,Construction,Civil Construction
-POKARNA,S,false,22.0,54.0,-32.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Granites & Marbles
-NYKAA,S,false,34.0,74.0,-40.0,true,true,Consumer Discretionary,Consumer Services,Retailing,E-Retail/ E-Commerce
-FINCABLES,S,false,37.0,27.0,10.0,true,false,Industrials,Capital Goods,Industrial Products,Cables - Electricals
-HCC,S,false,5.0,13.0,-8.0,true,false,Industrials,Construction,Construction,Civil Construction
-INOXWIND,S,true,8.0,14.0,-6.0,true,true,Industrials,Capital Goods,Electrical Equipment,Heavy Electrical Equipment
-AYE,S,false,31.0,77.0,-46.0,true,false,Financial Services,Financial Services,Finance,Non Banking Financial Company (NBFC)
-AARTIIND,S,false,27.0,38.0,-11.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals
-RRKABEL,S,false,6.0,1.0,5.0,true,false,Industrials,Capital Goods,Industrial Products,Cables - Electricals
-PARACABLES,S,false,8.0,38.0,-30.0,true,false,Industrials,Capital Goods,Industrial Products,Cables - Electricals
-NITYAS,S,false,19.0,15.0,4.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Gems Jewellery And Watches
-FCL,S,false,4.0,7.0,-3.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals
-NAZARA,S,false,13.0,65.0,-52.0,true,false,Consumer Discretionary,Media Entertainment & Publication,Entertainment,Digital Entertainment
-PICCADIL,S,false,6.0,24.0,-18.0,true,false,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Beverages,Breweries & Distilleries
-HTEL,S,false,7.0,28.0,-21.0,true,false,Industrials,Capital Goods,Industrial Products,Other Industrial Products
-AAVAS,S,false,38.0,28.0,10.0,true,false,Financial Services,Financial Services,Finance,Housing Finance Company
-GANECOS,S,false,4.0,8.0,-4.0,true,false,Consumer Discretionary,Textiles,Textiles & Apparels,Other Textile Products
-INDIAMART,S,false,37.0,28.0,9.0,true,false,Consumer Discretionary,Consumer Services,Retailing,Internet & Catalogue Retail
-UNIVCABLES,S,false,12.0,2.0,10.0,true,false,Industrials,Capital Goods,Industrial Products,Cables - Electricals
-JNKINDIA,S,false,12.0,6.0,6.0,true,false,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products
-SHARDACROP,S,false,39.0,44.0,-5.0,true,false,Commodities,Chemicals,Fertilizers & Agrochemicals,Pesticides & Agrochemicals
-PNGJL,S,false,28.0,44.0,-16.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Gems Jewellery And Watches
-AURIONPRO,S,false,28.0,27.0,1.0,true,false,Information Technology,Information Technology,IT - Software,Computers - Software & Consulting
-SHIPROCKET,S,false,3.0,33.0,-30.0,true,false,Services,Services,Transport Services,Logistics Solution Provider
-PLATIND,S,false,29.0,27.0,2.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals
-INDSWFTLAB,S,false,2.0,37.0,-35.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
-FEDDERSHOL,S,false,26.0,36.0,-10.0,true,false,Financial Services,Financial Services,Finance,Non Banking Financial Company (NBFC)
-BHEL,S,true,59.0,52.0,7.0,false,true,Industrials,Capital Goods,Electrical Equipment,Heavy Electrical Equipment
-CHENNPETRO,S,false,9.0,41.0,-32.0,true,false,Energy,Oil Gas & Consumable Fuels,Petroleum Products,Refineries & Marketing
-PPLPHARMA,S,false,36.0,94.0,-58.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
-QUADFUTURE,S,false,35.0,41.0,-6.0,true,false,Industrials,Capital Goods,Industrial Products,Cables - Electricals
-ADANIPORTS,S,false,40.0,83.0,-43.0,true,true,Services,Services,Transport Infrastructure,Port & Port services
-MANAPPURAM,S,true,10.0,12.0,-2.0,true,true,Financial Services,Financial Services,Finance,Non Banking Financial Company (NBFC)
-BLEL,S,false,0.0,10.0,-10.0,true,false,Industrials,Capital Goods,Industrial Products,Iron & Steel Products
-KSB,S,false,26.0,7.0,19.0,true,false,Industrials,Capital Goods,Industrial Products,Compressors Pumps & Diesel Engines
-GALAXYSURF,S,false,19.0,15.0,4.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals
-NHPC,S,false,29.0,80.0,-51.0,true,true,Utilities,Power,Power,Power Generation
-GENUSPOWER,S,false,14.0,41.0,-27.0,true,false,Industrials,Capital Goods,Electrical Equipment,Other Electrical Equipment
-63MOONS,S,false,17.0,63.0,-46.0,true,false,Information Technology,Information Technology,IT - Software,Computers - Software & Consulting
-TVSELECT,S,false,22.0,35.0,-13.0,true,false,Information Technology,Information Technology,IT - Hardware,Computers Hardware & Equipments
-HOMEFIRST,S,false,10.0,58.0,-48.0,true,false,Financial Services,Financial Services,Finance,Housing Finance Company
-JSWHL,S,false,14.0,26.0,-12.0,true,false,Financial Services,Financial Services,Finance,Investment Company
-DECNGOLD,S,false,38.0,44.0,-6.0,true,false,Commodities,Metals & Mining,Non - Ferrous Metals,Precious Metals
-SHRIPISTON,S,false,3.0,17.0,-14.0,true,false,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments
-JAYKAY,S,false,10.0,14.0,-4.0,true,false,Industrials,Capital Goods,Aerospace & Defense,Aerospace & Defense
-EVONILE,S,false,11.0,18.0,-7.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
-ADROITIND,S,false,30.0,79.0,-49.0,true,false,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments
-TRUALT,S,false,4.0,1.0,3.0,true,false,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Agricultural Food & other Products,Other Agricultural Products
-LLOYDSME,S,false,0.0,26.0,-26.0,true,false,Commodities,Metals & Mining,Minerals & Mining,Industrial Minerals
-APEX,S,false,20.0,27.0,-7.0,true,false,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Food Products,Seafood
-FIRSTCRY,S,false,23.0,51.0,-28.0,true,false,Consumer Discretionary,Consumer Services,Retailing,E-Retail/ E-Commerce
-INDOAMIN,S,false,7.0,9.0,-2.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals
-ZYDUSWELL,S,false,14.0,5.0,9.0,true,false,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Food Products,Packaged Foods
-ESDS,S,false,25.0,12.0,13.0,true,false,Information Technology,Information Technology,IT - Services,IT Enabled Services
-RELAXO,S,false,18.0,37.0,-19.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Footwear
-VIMTALABS,S,false,24.0,34.0,-10.0,true,false,Healthcare,Healthcare,Healthcare Services,Healthcare Research Analytics & Technology
-SAIPARENT,S,false,16.0,56.0,-40.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
-EMUDHRA,S,false,35.0,1.0,34.0,true,false,Information Technology,Information Technology,IT - Services,IT Enabled Services
-AZAD,S,false,21.0,9.0,12.0,true,false,Industrials,Capital Goods,Electrical Equipment,Heavy Electrical Equipment
-CSBBANK,S,false,24.0,72.0,-48.0,true,false,Financial Services,Financial Services,Banks,Private Sector Bank
-CAMPUS,S,false,32.0,35.0,-3.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Footwear
-SUVEN,S,false,36.0,23.0,13.0,true,false,Healthcare,Healthcare,Healthcare Services,Healthcare Research Analytics & Technology
-ASIANENE,S,false,1.0,17.0,-16.0,true,false,Energy,Oil Gas & Consumable Fuels,Oil,Oil Equipment & Services
-EQUITASBNK,S,false,21.0,2.0,19.0,true,false,Financial Services,Financial Services,Banks,Other Bank
-MUKANDLTD,S,false,10.0,5.0,5.0,true,false,Industrials,Capital Goods,Industrial Products,Iron & Steel Products
-GLOBUSSPR,S,false,40.0,10.0,30.0,true,false,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Beverages,Breweries & Distilleries
-JAYNECOIND,S,false,34.0,17.0,17.0,true,false,Industrials,Capital Goods,Industrial Products,Iron & Steel Products
-COCHINSHIP,S,true,30.0,19.0,11.0,true,true,Industrials,Capital Goods,Industrial Manufacturing,Ship Building & Allied Services
-RML,S,false,14.0,23.0,-9.0,true,false,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments
-JMFINANCIL,S,false,34.0,26.0,8.0,true,false,Financial Services,Financial Services,Finance,Holding Company
-SAPPHIRE,S,false,38.0,65.0,-27.0,true,false,Consumer Discretionary,Consumer Services,Leisure Services,Restaurants
-CSM,S,false,20.0,20.0,0.0,true,false,Information Technology,Information Technology,IT - Software,Computers - Software & Consulting
-HARSHA,S,false,34.0,46.0,-12.0,true,false,Industrials,Capital Goods,Industrial Products,Other Industrial Products
-INDIAGLYCO,S,false,4.0,11.0,-7.0,true,false,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Beverages,Breweries & Distilleries
-OAL,S,false,4.0,1.0,3.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals
-OLAELEC,S,false,12.0,24.0,-12.0,true,false,Consumer Discretionary,Automobile and Auto Components,Automobiles,2/3 Wheelers
-CARERATING,S,false,7.0,28.0,-21.0,true,false,Financial Services,Financial Services,Capital Markets,Ratings
-TDPOWERSYS,S,false,7.0,8.0,-1.0,true,false,Industrials,Capital Goods,Electrical Equipment,Heavy Electrical Equipment
-GRAUWEIL,S,false,19.0,39.0,-20.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Commodity Chemicals
-USHAMART,S,false,35.0,16.0,19.0,true,false,Industrials,Capital Goods,Industrial Products,Iron & Steel Products
-IONEXCHANG,S,false,0.0,1.0,-1.0,true,false,Utilities,Utilities,Other Utilities,Water Supply & Management
-KERNEX,S,false,34.0,57.0,-23.0,true,false,Services,Services,Transport Services,Transport Related Services
-BATAINDIA,S,false,18.0,42.0,-24.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Footwear
-IPL,S,false,35.0,13.0,22.0,true,false,Commodities,Chemicals,Fertilizers & Agrochemicals,Pesticides & Agrochemicals
-FIVESTAR,S,false,17.0,3.0,14.0,true,false,Financial Services,Financial Services,Finance,Non Banking Financial Company (NBFC)
-PIXTRANS,S,false,28.0,39.0,-11.0,true,false,Industrials,Capital Goods,Industrial Products,Rubber
-BONDADA,S,false,33.0,,,true,false,Telecommunication,Telecommunication,Telecom - Services,Telecom - Infrastructure
-PAISALO,S,false,6.0,23.0,-17.0,true,false,Financial Services,Financial Services,Finance,Non Banking Financial Company (NBFC)
-ANTELOPUS,S,false,4.0,22.0,-18.0,true,false,Energy,Oil Gas & Consumable Fuels,Oil,Oil Exploration & Production
-EMBDL,S,false,31.0,25.0,6.0,true,false,Consumer Discretionary,Realty,Realty,Residential Commercial Projects
-VADILALIND,S,false,7.0,30.0,-23.0,true,false,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Food Products,Dairy Products
-VISL,S,false,18.0,6.0,12.0,true,false,Commodities,Metals & Mining,Ferrous Metals,Iron & Steel
-BEPL,S,false,37.0,33.0,4.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Petrochemicals
-PREMEXPLN,S,false,35.0,0.0,35.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Explosives
-SSWL,S,false,18.0,92.0,-74.0,true,false,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments
-GNFC,S,false,3.0,3.0,0.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Commodity Chemicals
-CARYSIL,S,false,2.0,30.0,-28.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Household Appliances
-VISHNU,S,false,13.0,12.0,1.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals
-WESTLIFE,S,false,39.0,88.0,-49.0,true,false,Consumer Discretionary,Consumer Services,Leisure Services,Restaurants
-RICOAUTO,S,false,16.0,6.0,10.0,true,false,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments
-MPIMANIPAL,S,false,31.0,46.0,-15.0,true,false,Financial Services,Financial Services,Financial Technology (Fintech),Financial Technology (Fintech)
-RATNAMANI,S,false,32.0,26.0,6.0,true,false,Industrials,Capital Goods,Industrial Products,Iron & Steel Products
-IDEA,S,false,12.0,42.0,-30.0,true,true,Telecommunication,Telecommunication,Telecom - Services,Telecom - Cellular & Fixed line services
-ZYDUSLIFE,S,false,26.0,84.0,-58.0,true,true,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
-METROBRAND,S,false,33.0,26.0,7.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Footwear
-SHANTIGOLD,S,false,0.0,0.0,0.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Gems Jewellery And Watches
-GOKULAGRO,S,false,11.0,66.0,-55.0,true,false,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Agricultural Food & other Products,Edible Oil
-ARIHANTCAP,S,false,10.0,49.0,-39.0,true,false,Financial Services,Financial Services,Capital Markets,Stockbroking & Allied
-BBL,S,false,35.0,65.0,-30.0,true,false,Industrials,Capital Goods,Electrical Equipment,Heavy Electrical Equipment
-MASTEK,S,false,39.0,2.0,37.0,true,false,Information Technology,Information Technology,IT - Software,Computers - Software & Consulting
-BORORENEW,S,false,15.0,15.0,0.0,true,false,Industrials,Capital Goods,Industrial Products,Glass - Industrial
-AEROFLEX,S,false,18.0,40.0,-22.0,true,false,Industrials,Capital Goods,Industrial Products,Iron & Steel Products
-VENUSPIPES,S,false,23.0,40.0,-17.0,true,false,Industrials,Capital Goods,Industrial Products,Iron & Steel Products
-SWIGGY,S,true,28.0,3.0,25.0,true,true,Consumer Discretionary,Consumer Services,Retailing,E-Retail/ E-Commerce
-RBA,S,false,25.0,52.0,-27.0,true,false,Consumer Discretionary,Consumer Services,Leisure Services,Restaurants
-OFSS,S,false,6.0,20.0,-14.0,true,true,Information Technology,Information Technology,IT - Software,Software Products
-HEXT,S,false,16.0,4.0,12.0,true,false,Information Technology,Information Technology,IT - Software,Computers - Software & Consulting
-SOLARINDS,S,true,41.0,20.0,21.0,false,true,Commodities,Chemicals,Chemicals & Petrochemicals,Explosives
-PRAJIND,S,false,29.0,4.0,25.0,true,false,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products
-ELLEN,S,false,9.0,18.0,-9.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Industrial Gases
-JINDALSAW,S,false,33.0,13.0,20.0,true,false,Industrials,Capital Goods,Industrial Products,Iron & Steel Products
-KPIL,S,false,25.0,40.0,-15.0,true,false,Industrials,Construction,Construction,Civil Construction
-APOLLOPIPE,S,false,10.0,27.0,-17.0,true,false,Industrials,Capital Goods,Industrial Products,Plastic Products - Industrial
-FERMENTA,S,false,23.0,47.0,-24.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
-CARBORUNIV,S,false,13.0,17.0,-4.0,true,false,Industrials,Capital Goods,Industrial Products,Abrasives & Bearings
-WINDLAS,S,false,35.0,75.0,-40.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
-MARKSANS,S,false,4.0,52.0,-48.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
-NRBBEARING,S,false,30.0,24.0,6.0,true,false,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments
-KSL,S,false,25.0,12.0,13.0,true,false,Industrials,Capital Goods,Industrial Products,Iron & Steel Products
-SAMMAANCAP,S,false,38.0,62.0,-24.0,true,false,Financial Services,Financial Services,Finance,Housing Finance Company
-ADANIENSOL,S,false,31.0,81.0,-50.0,true,true,Utilities,Power,Power,Power Distribution
-NIACL,S,false,5.0,11.0,-6.0,true,false,Financial Services,Financial Services,Insurance,General Insurance
-LLOYDSENT,S,false,23.0,33.0,-10.0,true,false,Commodities,Metals & Mining,Metals & Minerals Trading,Trading - Metals
-SMCGLOBAL,S,false,8.0,14.0,-6.0,true,false,Financial Services,Financial Services,Capital Markets,Stockbroking & Allied
-TAALTECH,S,false,26.0,42.0,-16.0,true,false,Information Technology,Information Technology,IT - Services,IT Enabled Services
-ONEPOINT,S,false,38.0,21.0,17.0,true,false,Services,Services,Commercial Services & Supplies,Business Process Outsourcing (BPO)/ Knowledge Process Outsourcing (KPO)
-GREENPLY,S,false,9.0,10.0,-1.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Plywood Boards/ Laminates
-MANGLMCEM,S,false,31.0,28.0,3.0,true,false,Commodities,Construction Materials,Cement & Cement Products,Cement & Cement Products
-WALCHANNAG,S,false,17.0,9.0,8.0,true,false,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products
-PFOCUS,S,false,3.0,37.0,-34.0,true,false,Consumer Discretionary,Media Entertainment & Publication,Entertainment,Media & Entertainment
-PTC,S,false,22.0,1.0,21.0,true,false,Utilities,Power,Power,Power Trading
-STYRENIX,S,false,15.0,19.0,-4.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals
-DATAMATICS,S,false,23.0,11.0,12.0,true,false,Information Technology,Information Technology,IT - Services,IT Enabled Services
 OIL,S,false,13.0,27.0,-14.0,true,true,Energy,Oil Gas & Consumable Fuels,Oil,Oil Exploration & Production
-3MINDIA,S,false,26.0,9.0,17.0,true,false,Diversified,Diversified,Diversified,Diversified
-NILKAMAL,S,false,24.0,95.0,-71.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Plastic Products - Consumer
-SAIL,S,true,48.0,55.0,-7.0,false,true,Commodities,Metals & Mining,Ferrous Metals,Iron & Steel
-ASHAPURMIN,S,false,24.0,12.0,12.0,true,false,Commodities,Metals & Mining,Minerals & Mining,Industrial Minerals
-SAKAR,S,false,40.0,71.0,-31.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
-BIRLACABLE,S,false,8.0,19.0,-11.0,true,false,Telecommunication,Telecommunication,Telecom - Equipment & Accessories,Telecom - Equipment & Accessories
-RISHABH,S,false,12.0,6.0,6.0,true,false,Industrials,Capital Goods,Electrical Equipment,Other Electrical Equipment
-KUSUMGAR,S,false,30.0,19.0,11.0,true,false,Consumer Discretionary,Textiles,Textiles & Apparels,Other Textile Products
-PARAS,S,false,35.0,48.0,-13.0,true,false,Industrials,Capital Goods,Aerospace & Defense,Aerospace & Defense
-QUESS,S,false,39.0,59.0,-20.0,true,false,Services,Services,Commercial Services & Supplies,Diversified Commercial Services
-VINDHYATEL,S,false,11.0,13.0,-2.0,true,false,Industrials,Construction,Construction,Civil Construction
-ANANTRAJ,S,false,24.0,23.0,1.0,true,false,Consumer Discretionary,Realty,Realty,Residential Commercial Projects
-FINOPB,S,false,17.0,25.0,-8.0,true,false,Financial Services,Financial Services,Banks,Other Bank
-DMCC,S,false,6.0,11.0,-5.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals
-TMPV,S,false,33.0,21.0,12.0,true,true,Consumer Discretionary,Automobile and Auto Components,Automobiles,Passenger Cars & Utility Vehicles
-IKS,S,false,10.0,31.0,-21.0,true,false,Information Technology,Information Technology,IT - Services,IT Enabled Services
-ZOTA,S,false,38.0,32.0,6.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
-VARROC,S,false,27.0,61.0,-34.0,true,false,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments
-JKPAPER,S,false,5.0,22.0,-17.0,true,false,Commodities,Forest Materials,Paper Forest & Jute Products,Paper & Paper Products
-DEEPA,S,false,10.0,6.0,4.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Gems Jewellery And Watches
-VAIBHAVGBL,S,false,35.0,2.0,33.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Gems Jewellery And Watches
-RHETAN,S,false,17.0,6.0,11.0,true,false,Industrials,Capital Goods,Industrial Products,Iron & Steel Products
-INDOTECH,S,false,5.0,10.0,-5.0,true,false,Industrials,Capital Goods,Electrical Equipment,Heavy Electrical Equipment
-PRUDENT,S,false,37.0,28.0,9.0,true,false,Financial Services,Financial Services,Capital Markets,Financial Products Distributor
-CONCORDBIO,S,false,9.0,8.0,1.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
-JSLL,S,false,25.0,5.0,20.0,true,false,Consumer Discretionary,Consumer Services,Leisure Services,Wellness
-UTLSOLAR,S,false,1.0,14.0,-13.0,true,false,Industrials,Capital Goods,Electrical Equipment,Other Electrical Equipment
-SUDARSCHEM,S,false,29.0,50.0,-21.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Dyes And Pigments
-ALKYLAMINE,S,false,7.0,12.0,-5.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals
-NLCINDIA,S,false,33.0,25.0,8.0,true,false,Utilities,Power,Power,Power Generation
-ATLANTAELE,S,false,8.0,9.0,-1.0,true,false,Industrials,Capital Goods,Electrical Equipment,Heavy Electrical Equipment
-RHIM,S,false,35.0,23.0,12.0,true,false,Industrials,Capital Goods,Industrial Products,Electrodes & Refractories
-ADVANCE,S,false,15.0,2.0,13.0,true,false,Commodities,Chemicals,Fertilizers & Agrochemicals,Pesticides & Agrochemicals
-YASHO,S,false,33.0,66.0,-33.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals
+MOSCHIP,S,false,36.0,10.0,26.0,true,false,Information Technology,Information Technology,IT - Hardware,Computers Hardware & Equipments
+SHAREINDIA,S,false,25.0,33.0,-8.0,true,false,Financial Services,Financial Services,Capital Markets,Stockbroking & Allied
+DREDGECORP,S,false,12.0,31.0,-19.0,true,false,Services,Services,Engineering Services,Dredging
+ADANIPORTS,S,false,40.0,83.0,-43.0,true,true,Services,Services,Transport Infrastructure,Port & Port services
+APARINDS,S,true,9.0,17.0,-8.0,true,true,Industrials,Capital Goods,Electrical Equipment,Other Electrical Equipment
+PWL,S,false,35.0,44.0,-9.0,true,false,Consumer Discretionary,Consumer Services,Other Consumer Services,E-Learning
+PFOCUS,S,false,3.0,37.0,-34.0,true,false,Consumer Discretionary,Media Entertainment & Publication,Entertainment,Media & Entertainment
+EBGNG,S,false,3.0,3.0,0.0,true,false,Information Technology,Information Technology,IT - Hardware,Computers Hardware & Equipments
+SETL,S,false,10.0,67.0,-57.0,true,false,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products
+EPACKPEB,S,false,19.0,13.0,6.0,true,false,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products
+JMFINANCIL,S,false,34.0,26.0,8.0,true,false,Financial Services,Financial Services,Finance,Holding Company
+BLUECLOUDS,S,false,2.0,3.0,-1.0,true,false,Information Technology,Information Technology,IT - Software,Software Products
+TTML,S,false,21.0,82.0,-61.0,true,false,Telecommunication,Telecommunication,Telecom - Services,Telecom - Cellular & Fixed line services
 CAPILLARY,S,false,29.0,35.0,-6.0,true,false,Information Technology,Information Technology,IT - Software,Software Products
-HONAUT,S,false,14.0,25.0,-11.0,true,false,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products
-GSPLTRANS,S,false,17.0,9.0,8.0,true,false,Energy,Oil Gas & Consumable Fuels,Gas,Gas Transmission/Marketing
-SUMICHEM,S,false,35.0,5.0,30.0,true,false,Commodities,Chemicals,Fertilizers & Agrochemicals,Pesticides & Agrochemicals
-STOVEKRAFT,S,false,6.0,15.0,-9.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Household Appliances
-TIINDIA,S,true,54.0,62.0,-8.0,false,true,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments
-INTELLECT,S,false,34.0,3.0,31.0,true,false,Information Technology,Information Technology,IT - Software,Computers - Software & Consulting
-SBFC,S,false,30.0,56.0,-26.0,true,false,Financial Services,Financial Services,Finance,Non Banking Financial Company (NBFC)
-STEELCAS,S,false,30.0,61.0,-31.0,true,false,Industrials,Capital Goods,Industrial Products,Castings & Forgings
-TEGA,S,false,5.0,7.0,-2.0,true,false,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products
-NETWEB,S,false,20.0,5.0,15.0,true,false,Information Technology,Information Technology,IT - Services,IT Enabled Services
-JINDRILL,S,false,24.0,12.0,12.0,true,false,Energy,Oil Gas & Consumable Fuels,Oil,Offshore Support Solution Drilling
-INGERRAND,S,false,34.0,21.0,13.0,true,false,Industrials,Capital Goods,Industrial Products,Compressors Pumps & Diesel Engines
-CAPLIPOINT,S,false,5.0,48.0,-43.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
-CEIGALL,S,false,22.0,36.0,-14.0,true,false,Industrials,Construction,Construction,Civil Construction
-BLACKBUCK,S,false,8.0,12.0,-4.0,true,false,Services,Services,Transport Services,Transport Related Services
-PRANAV,S,false,13.0,12.0,1.0,true,false,Consumer Discretionary,Realty,Realty,Residential Commercial Projects
-SGFIN,S,false,18.0,88.0,-70.0,true,false,Financial Services,Financial Services,Finance,Non Banking Financial Company (NBFC)
-HUHTAMAKI,S,false,27.0,24.0,3.0,true,false,Industrials,Capital Goods,Industrial Products,Packaging
-NIBE,S,false,24.0,17.0,7.0,true,false,Industrials,Capital Goods,Aerospace & Defense,Aerospace & Defense
-SUPREMEIND,S,false,38.0,3.0,35.0,true,true,Industrials,Capital Goods,Industrial Products,Plastic Products - Industrial
-GRMOVER,S,false,1.0,15.0,-14.0,true,false,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Agricultural Food & other Products,Other Agricultural Products
-BLS,S,false,28.0,56.0,-28.0,true,false,Consumer Discretionary,Consumer Services,Leisure Services,Tour Travel Related Services
-KPITTECH,S,false,19.0,40.0,-21.0,true,true,Information Technology,Information Technology,IT - Software,Computers - Software & Consulting
-JUBLINGREA,S,false,31.0,25.0,6.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals
-LANDMARK,S,false,40.0,36.0,4.0,true,false,Consumer Discretionary,Automobile and Auto Components,Automobiles,Auto Dealer
+LLOYDSENT,S,false,23.0,33.0,-10.0,true,false,Commodities,Metals & Mining,Metals & Minerals Trading,Trading - Metals
+PRASOLCHEM,S,false,16.0,58.0,-42.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals
 ZENSARTECH,S,false,35.0,50.0,-15.0,true,false,Information Technology,Information Technology,IT - Software,Computers - Software & Consulting
+MUFIN,S,false,29.0,39.0,-10.0,true,false,Financial Services,Financial Services,Finance,Non Banking Financial Company (NBFC)
+MANALIPETC,S,false,38.0,34.0,4.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Petrochemicals
+JPL,S,false,17.0,,,true,false,Telecommunication,Telecommunication,Telecom - Services,Telecom - Cellular & Fixed line services
+INGERRAND,S,false,34.0,21.0,13.0,true,false,Industrials,Capital Goods,Industrial Products,Compressors Pumps & Diesel Engines
+BETA,S,false,20.0,53.0,-33.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
+MUNJALAU,S,false,21.0,18.0,3.0,true,false,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments
+RESPONIND,S,false,13.0,23.0,-10.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Furniture Home Furnishing
+DCMSHRIRAM,S,false,22.0,7.0,15.0,true,false,Diversified,Diversified,Diversified,Diversified
+ICRA,S,false,24.0,38.0,-14.0,true,false,Financial Services,Financial Services,Capital Markets,Ratings
+SHRIPISTON,S,false,3.0,17.0,-14.0,true,false,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments
+TCPLPACK,S,false,34.0,71.0,-37.0,true,false,Industrials,Capital Goods,Industrial Products,Packaging
+VAIBHAVGBL,S,false,35.0,2.0,33.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Gems Jewellery And Watches
+MARKOLINES,S,false,15.0,17.0,-2.0,true,false,Industrials,Construction,Construction,Civil Construction
+EIEL,S,false,26.0,14.0,12.0,true,false,Utilities,Utilities,Other Utilities,Water Supply & Management
+SEAMECLTD,S,false,4.0,39.0,-35.0,true,false,Services,Services,Transport Services,Shipping
+SOTL,S,false,2.0,22.0,-20.0,true,false,Energy,Oil Gas & Consumable Fuels,Petroleum Products,Lubricants
+INDNIPPON,S,false,36.0,39.0,-3.0,true,false,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments
+REFEX,S,false,10.0,13.0,-3.0,true,false,Utilities,Utilities,Other Utilities,Waste Management
+MARKSANS,S,false,4.0,52.0,-48.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
+AVALON,S,false,17.0,24.0,-7.0,true,false,Industrials,Capital Goods,Electrical Equipment,Other Electrical Equipment
+TIINDIA,S,true,54.0,62.0,-8.0,false,true,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments
+MANAPPURAM,S,true,10.0,12.0,-2.0,true,true,Financial Services,Financial Services,Finance,Non Banking Financial Company (NBFC)
+PREMEXPLN,S,false,35.0,0.0,35.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Explosives
+63MOONS,S,false,17.0,63.0,-46.0,true,false,Information Technology,Information Technology,IT - Software,Computers - Software & Consulting
+ATGL,S,false,33.0,47.0,-14.0,true,false,Energy,Oil Gas & Consumable Fuels,Gas,LPG/CNG/PNG/LNG Supplier
+POWERICA,S,false,29.0,12.0,17.0,true,false,Industrials,Capital Goods,Electrical Equipment,Heavy Electrical Equipment
+KPIL,S,false,25.0,40.0,-15.0,true,false,Industrials,Construction,Construction,Civil Construction
+INTELLECT,S,false,34.0,3.0,31.0,true,false,Information Technology,Information Technology,IT - Software,Computers - Software & Consulting
+GANDHAR,S,false,37.0,24.0,13.0,true,false,Energy,Oil Gas & Consumable Fuels,Petroleum Products,Lubricants
+CAPLIPOINT,S,false,5.0,48.0,-43.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
+SHAKTIPUMP,S,false,13.0,5.0,8.0,true,false,Industrials,Capital Goods,Industrial Products,Compressors Pumps & Diesel Engines
+KEI,S,true,28.0,3.0,25.0,true,true,Industrials,Capital Goods,Industrial Products,Cables - Electricals
+NILKAMAL,S,false,24.0,95.0,-71.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Plastic Products - Consumer
+VOLTAMP,S,false,20.0,10.0,10.0,true,false,Industrials,Capital Goods,Electrical Equipment,Heavy Electrical Equipment
+GUJTHEM,S,false,12.0,33.0,-21.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
+CENTUM,S,false,40.0,76.0,-36.0,true,false,Industrials,Capital Goods,Aerospace & Defense,Aerospace & Defense
+MRPL,S,false,19.0,46.0,-27.0,true,false,Energy,Oil Gas & Consumable Fuels,Petroleum Products,Refineries & Marketing
+ACEVECTOR,S,false,23.0,28.0,-5.0,true,false,Consumer Discretionary,Consumer Services,Retailing,E-Retail/ E-Commerce
+MIIL,S,false,34.0,54.0,-20.0,true,false,Consumer Discretionary,Realty,Realty,Residential Commercial Projects
+NHPC,S,false,29.0,80.0,-51.0,true,true,Utilities,Power,Power,Power Generation
+AGI,S,false,32.0,30.0,2.0,true,false,Industrials,Capital Goods,Industrial Products,Packaging
+ASTEC,S,false,19.0,4.0,15.0,true,false,Commodities,Chemicals,Fertilizers & Agrochemicals,Pesticides & Agrochemicals
+RML,S,false,14.0,23.0,-9.0,true,false,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments
+FINOPB,S,false,17.0,25.0,-8.0,true,false,Financial Services,Financial Services,Banks,Other Bank
+NSLNISP,S,false,32.0,38.0,-6.0,true,false,Commodities,Metals & Mining,Ferrous Metals,Iron & Steel
+CLEANMAX,S,false,37.0,55.0,-18.0,true,false,Utilities,Power,Power,Power Generation
+INDOTECH,S,false,5.0,10.0,-5.0,true,false,Industrials,Capital Goods,Electrical Equipment,Heavy Electrical Equipment
+HUHTAMAKI,S,false,27.0,24.0,3.0,true,false,Industrials,Capital Goods,Industrial Products,Packaging
+INDIAGLYCO,S,false,4.0,11.0,-7.0,true,false,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Beverages,Breweries & Distilleries
+ACI,S,false,37.0,14.0,23.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals
+ESCORTS,S,false,39.0,3.0,36.0,true,false,Industrials,Capital Goods,Agricultural Commercial & Construction Vehicles,Tractors
+NEWGEN,S,false,9.0,8.0,1.0,true,false,Information Technology,Information Technology,IT - Software,Computers - Software & Consulting
+GESHIP,S,false,21.0,60.0,-39.0,true,false,Services,Services,Transport Services,Shipping
+SKIPPER,S,false,39.0,18.0,21.0,true,false,Industrials,Capital Goods,Electrical Equipment,Heavy Electrical Equipment
+LANDMARK,S,false,40.0,36.0,4.0,true,false,Consumer Discretionary,Automobile and Auto Components,Automobiles,Auto Dealer
+ONIXSOLAR,S,false,16.0,0.0,16.0,true,false,Commodities,Metals & Mining,Non - Ferrous Metals,Copper
+MAHSEAMLES,S,false,3.0,8.0,-5.0,true,false,Industrials,Capital Goods,Industrial Products,Iron & Steel Products
+COCHINSHIP,S,true,30.0,19.0,11.0,true,true,Industrials,Capital Goods,Industrial Manufacturing,Ship Building & Allied Services
+RAIN,S,false,1.0,0.0,1.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Petrochemicals
+TEJASNET,S,false,23.0,9.0,14.0,true,false,Telecommunication,Telecommunication,Telecom - Equipment & Accessories,Telecom - Equipment & Accessories
+KROSS,S,false,16.0,27.0,-11.0,true,false,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments
+THERMAX,S,false,6.0,7.0,-1.0,true,false,Industrials,Capital Goods,Electrical Equipment,Heavy Electrical Equipment
+IPCALAB,S,false,8.0,50.0,-42.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
+CARYSIL,S,false,2.0,30.0,-28.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Household Appliances
+NLCINDIA,S,false,33.0,25.0,8.0,true,false,Utilities,Power,Power,Power Generation
+HBLENGINE,S,false,11.0,31.0,-20.0,true,false,Industrials,Capital Goods,Industrial Products,Other Industrial Products
+LASERPOWER,S,false,14.0,17.0,-3.0,true,false,Industrials,Capital Goods,Industrial Products,Cables - Electricals
+DMCC,S,false,6.0,11.0,-5.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals
+CORDELIA,S,false,16.0,30.0,-14.0,true,false,Consumer Discretionary,Consumer Services,Leisure Services,Tour Travel Related Services
+NTPCGREEN,S,false,25.0,19.0,6.0,true,false,Utilities,Power,Power,Power Generation
+VISL,S,false,18.0,6.0,12.0,true,false,Commodities,Metals & Mining,Ferrous Metals,Iron & Steel
+RATEGAIN,S,false,3.0,7.0,-4.0,true,false,Information Technology,Information Technology,IT - Software,Computers - Software & Consulting
+E2E,S,false,19.0,2.0,17.0,true,false,Information Technology,Information Technology,IT - Services,IT Enabled Services
+UTLSOLAR,S,false,1.0,14.0,-13.0,true,false,Industrials,Capital Goods,Electrical Equipment,Other Electrical Equipment
+STYRENIX,S,false,15.0,19.0,-4.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals
+FIVESTAR,S,false,17.0,3.0,14.0,true,false,Financial Services,Financial Services,Finance,Non Banking Financial Company (NBFC)
+JAYKAY,S,false,10.0,14.0,-4.0,true,false,Industrials,Capital Goods,Aerospace & Defense,Aerospace & Defense
+CCAVENUE,S,false,22.0,22.0,0.0,true,false,Financial Services,Financial Services,Financial Technology (Fintech),Financial Technology (Fintech)
+CMPDI,S,false,27.0,25.0,2.0,true,false,Services,Services,Commercial Services & Supplies,Consulting Services
+PIIND,S,true,0.0,0.0,0.0,true,true,Commodities,Chemicals,Fertilizers & Agrochemicals,Pesticides & Agrochemicals
+SYRMA,S,true,11.0,21.0,-10.0,true,true,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products
+JNKINDIA,S,false,12.0,6.0,6.0,true,false,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products
+JINDALPOLY,S,false,13.0,32.0,-19.0,true,false,Industrials,Capital Goods,Industrial Products,Packaging
+BLACKBUCK,S,false,8.0,12.0,-4.0,true,false,Services,Services,Transport Services,Transport Related Services
+THANGAMAYL,S,false,2.0,1.0,1.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Gems Jewellery And Watches
+MTARTECH,S,false,2.0,2.0,0.0,true,false,Industrials,Capital Goods,Electrical Equipment,Other Electrical Equipment
+NITYAS,S,false,19.0,15.0,4.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Gems Jewellery And Watches
+ENRIN,S,true,74.0,71.0,3.0,false,true,Industrials,Capital Goods,Electrical Equipment,Heavy Electrical Equipment
+SWANCORP,S,false,18.0,10.0,8.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Petrochemicals
+PARACABLES,S,false,8.0,38.0,-30.0,true,false,Industrials,Capital Goods,Industrial Products,Cables - Electricals
+CUMMINSIND,S,true,25.0,9.0,16.0,true,true,Industrials,Capital Goods,Industrial Products,Compressors Pumps & Diesel Engines
+UTKARSHBNK,S,false,5.0,20.0,-15.0,true,false,Financial Services,Financial Services,Banks,Other Bank
+CHOLAHLDNG,S,false,38.0,66.0,-28.0,true,false,Financial Services,Financial Services,Finance,Investment Company
+PARAS,S,false,35.0,48.0,-13.0,true,false,Industrials,Capital Goods,Aerospace & Defense,Aerospace & Defense
+LCCPROJECT,S,false,34.0,22.0,12.0,true,false,Industrials,Construction,Construction,Civil Construction
+BUILDPRO,S,false,3.0,16.0,-13.0,true,false,Services,Services,Commercial Services & Supplies,Trading & Distributors
+LOKESHMACH,S,false,23.0,26.0,-3.0,true,false,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products
+SUNDRMFAST,S,false,16.0,26.0,-10.0,true,false,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments
+KINGFA,S,false,9.0,48.0,-39.0,true,false,Industrials,Capital Goods,Industrial Products,Plastic Products - Industrial
+INOXWIND,S,true,8.0,14.0,-6.0,true,true,Industrials,Capital Goods,Electrical Equipment,Heavy Electrical Equipment
+ABFRL,S,false,20.0,4.0,16.0,true,false,Consumer Discretionary,Consumer Services,Retailing,Speciality Retail
+GMRP&UI,S,false,15.0,20.0,-5.0,true,false,Utilities,Power,Power,Power Generation
+EXICOM,S,false,24.0,33.0,-9.0,true,false,Industrials,Capital Goods,Electrical Equipment,Heavy Electrical Equipment
+ECLERX,S,false,18.0,2.0,16.0,true,false,Services,Services,Commercial Services & Supplies,Business Process Outsourcing (BPO)/ Knowledge Process Outsourcing (KPO)
+RPOWER,S,false,6.0,43.0,-37.0,true,false,Utilities,Power,Power,Power Generation
+GRAUWEIL,S,false,19.0,39.0,-20.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Commodity Chemicals
+BLUSPRING,S,false,17.0,35.0,-18.0,true,false,Services,Services,Commercial Services & Supplies,Diversified Commercial Services
+KOLTEPATIL,S,false,24.0,67.0,-43.0,true,false,Consumer Discretionary,Realty,Realty,Residential Commercial Projects
+VISHNU,S,false,13.0,12.0,1.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals
+SMSPHARMA,S,false,36.0,79.0,-43.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
+TCIEXP,S,false,2.0,53.0,-51.0,true,false,Services,Services,Transport Services,Logistics Solution Provider
+MANIKA,S,false,30.0,40.0,-10.0,true,false,Industrials,Capital Goods,Industrial Products,Plastic Products - Industrial
+PAUSHAKLTD,S,false,23.0,17.0,6.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals
+NYKAA,S,false,34.0,74.0,-40.0,true,true,Consumer Discretionary,Consumer Services,Retailing,E-Retail/ E-Commerce
+GODIGIT,S,false,22.0,1.0,21.0,true,false,Financial Services,Financial Services,Insurance,General Insurance
+NATIONALUM,S,true,13.0,47.0,-34.0,true,true,Commodities,Metals & Mining,Non - Ferrous Metals,Aluminium
+FCL,S,false,4.0,7.0,-3.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals
+SWARAJENG,S,false,36.0,34.0,2.0,true,false,Industrials,Capital Goods,Industrial Products,Compressors Pumps & Diesel Engines
+INDIGOPNTS,S,false,23.0,22.0,1.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Paints
+DELTACORP,S,false,25.0,75.0,-50.0,true,false,Consumer Discretionary,Consumer Services,Leisure Services,Amusement Parks/ Other Recreation
+TATACOMM,S,false,38.0,70.0,-32.0,true,false,Telecommunication,Telecommunication,Telecom - Services,Telecom - Cellular & Fixed line services
+JSLL,S,false,25.0,5.0,20.0,true,false,Consumer Discretionary,Consumer Services,Leisure Services,Wellness
+ASTRAZEN,S,false,27.0,60.0,-33.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
+APEX,S,false,20.0,27.0,-7.0,true,false,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Food Products,Seafood
+RPGLIFE,S,false,5.0,21.0,-16.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
+SONACOMS,S,false,37.0,86.0,-49.0,true,true,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments
+METROBRAND,S,false,33.0,26.0,7.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Footwear
+ASHAPURMIN,S,false,24.0,12.0,12.0,true,false,Commodities,Metals & Mining,Minerals & Mining,Industrial Minerals
+JSWHL,S,false,14.0,26.0,-12.0,true,false,Financial Services,Financial Services,Finance,Investment Company
+DATAMATICS,S,false,23.0,11.0,12.0,true,false,Information Technology,Information Technology,IT - Services,IT Enabled Services
+VALIANTORG,S,false,3.0,3.0,0.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals
+JINDWORLD,S,false,36.0,45.0,-9.0,true,false,Consumer Discretionary,Textiles,Textiles & Apparels,Other Textile Products
+AMBER,S,true,63.0,23.0,40.0,false,true,Consumer Discretionary,Consumer Durables,Consumer Durables,Household Appliances
+CEIGALL,S,false,22.0,36.0,-14.0,true,false,Industrials,Construction,Construction,Civil Construction
+FERMENTA,S,false,23.0,47.0,-24.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
+SAPPHIRE,S,false,38.0,65.0,-27.0,true,false,Consumer Discretionary,Consumer Services,Leisure Services,Restaurants
+UNIVCABLES,S,false,12.0,2.0,10.0,true,false,Industrials,Capital Goods,Industrial Products,Cables - Electricals
+JBMA,S,false,19.0,10.0,9.0,true,false,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments
+SHANTIGOLD,S,false,0.0,0.0,0.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Gems Jewellery And Watches
+SGFIN,S,false,18.0,88.0,-70.0,true,false,Financial Services,Financial Services,Finance,Non Banking Financial Company (NBFC)
+CESC,S,false,36.0,15.0,21.0,true,false,Utilities,Power,Power,Integrated Power Utilities
+ZYDUSLIFE,S,false,26.0,84.0,-58.0,true,true,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
+NETWEB,S,false,20.0,5.0,15.0,true,false,Information Technology,Information Technology,IT - Services,IT Enabled Services
+PRAJIND,S,false,29.0,4.0,25.0,true,false,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products
+EDELWEISS,S,false,26.0,53.0,-27.0,true,false,Financial Services,Financial Services,Finance,Holding Company
+HLEGLAS,S,false,15.0,66.0,-51.0,true,false,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products
+GOLDIAM,S,false,26.0,20.0,6.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Gems Jewellery And Watches
+VENUSPIPES,S,false,23.0,40.0,-17.0,true,false,Industrials,Capital Goods,Industrial Products,Iron & Steel Products
+STEELCAS,S,false,30.0,61.0,-31.0,true,false,Industrials,Capital Goods,Industrial Products,Castings & Forgings
+ARFIN,S,false,39.0,25.0,14.0,true,false,Commodities,Metals & Mining,Non - Ferrous Metals,Aluminium
+MANGLMCEM,S,false,31.0,28.0,3.0,true,false,Commodities,Construction Materials,Cement & Cement Products,Cement & Cement Products
+ROUTE,S,false,21.0,35.0,-14.0,true,false,Telecommunication,Telecommunication,Telecom - Services,Other Telecom Services
+CARERATING,S,false,7.0,28.0,-21.0,true,false,Financial Services,Financial Services,Capital Markets,Ratings
+SKYGOLD,S,false,27.0,34.0,-7.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Gems Jewellery And Watches
+RPTECH,S,false,2.0,2.0,0.0,true,false,Information Technology,Information Technology,IT - Hardware,Computers Hardware & Equipments
+SBFC,S,false,30.0,56.0,-26.0,true,false,Financial Services,Financial Services,Finance,Non Banking Financial Company (NBFC)
+MAHLOG,S,false,3.0,26.0,-23.0,true,false,Services,Services,Transport Services,Logistics Solution Provider
+IDEA,S,false,12.0,42.0,-30.0,true,true,Telecommunication,Telecommunication,Telecom - Services,Telecom - Cellular & Fixed line services
+INDOBORAX,S,false,2.0,5.0,-3.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Commodity Chemicals
+TEMPSENS,S,false,9.0,42.0,-33.0,true,false,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products
+UNICHEMLAB,S,false,22.0,29.0,-7.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
+PRANAV,S,false,13.0,12.0,1.0,true,false,Consumer Discretionary,Realty,Realty,Residential Commercial Projects
+CGPOWER,S,true,20.0,17.0,3.0,true,true,Industrials,Capital Goods,Electrical Equipment,Heavy Electrical Equipment
+WEBELSOLAR,S,false,16.0,54.0,-38.0,true,false,Industrials,Capital Goods,Electrical Equipment,Other Electrical Equipment
+EPACK,S,false,2.0,8.0,-6.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Household Appliances
+DEEDEV,S,false,7.0,69.0,-62.0,true,false,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products
+TARIL,S,false,9.0,24.0,-15.0,true,false,Industrials,Capital Goods,Electrical Equipment,Heavy Electrical Equipment
+FOSECOIND,S,false,30.0,29.0,1.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals
+PASHUPATI,S,false,1.0,65.0,-64.0,true,false,Consumer Discretionary,Textiles,Textiles & Apparels,Other Textile Products
+SUDARSCHEM,S,false,29.0,50.0,-21.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Dyes And Pigments
+MVGJL,S,false,14.0,1.0,13.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Gems Jewellery And Watches
+MPHASIS,S,false,18.0,39.0,-21.0,true,true,Information Technology,Information Technology,IT - Software,Computers - Software & Consulting
+ADANIENSOL,S,false,31.0,81.0,-50.0,true,true,Utilities,Power,Power,Power Distribution
+FINCABLES,S,false,37.0,27.0,10.0,true,false,Industrials,Capital Goods,Industrial Products,Cables - Electricals
+AARTIIND,S,false,27.0,38.0,-11.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals
+CHENNPETRO,S,false,9.0,41.0,-32.0,true,false,Energy,Oil Gas & Consumable Fuels,Petroleum Products,Refineries & Marketing
+ARDEE,S,false,8.0,10.0,-2.0,true,false,Commodities,Metals & Mining,Diversified Metals,Diversified Metals
+GOKULAGRO,S,false,11.0,66.0,-55.0,true,false,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Agricultural Food & other Products,Edible Oil
+ESDS,S,false,25.0,12.0,13.0,true,false,Information Technology,Information Technology,IT - Services,IT Enabled Services
+DEEPINDS,S,false,7.0,7.0,0.0,true,false,Energy,Oil Gas & Consumable Fuels,Oil,Oil Equipment & Services
+GRMOVER,S,false,1.0,15.0,-14.0,true,false,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Agricultural Food & other Products,Other Agricultural Products
+PFIZER,S,false,40.0,41.0,-1.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
+ARVINDFASN,S,false,28.0,4.0,24.0,true,false,Consumer Discretionary,Consumer Services,Retailing,Speciality Retail
+SHARDACROP,S,false,39.0,44.0,-5.0,true,false,Commodities,Chemicals,Fertilizers & Agrochemicals,Pesticides & Agrochemicals
+JAYNECOIND,S,false,34.0,17.0,17.0,true,false,Industrials,Capital Goods,Industrial Products,Iron & Steel Products
+GODAVARIB,S,false,32.0,8.0,24.0,true,false,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Diversified FMCG,Diversified FMCG
+AYE,S,false,31.0,77.0,-46.0,true,false,Financial Services,Financial Services,Finance,Non Banking Financial Company (NBFC)
+RRKABEL,S,false,6.0,1.0,5.0,true,false,Industrials,Capital Goods,Industrial Products,Cables - Electricals
+CREDITACC,S,false,23.0,15.0,8.0,true,false,Financial Services,Financial Services,Finance,Microfinance Institutions
+BAJAJHIND,S,false,21.0,11.0,10.0,true,false,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Agricultural Food & other Products,Sugar
+SENCO,S,false,37.0,38.0,-1.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Gems Jewellery And Watches
+SAKAR,S,false,40.0,71.0,-31.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
+EMIL,S,false,3.0,2.0,1.0,true,false,Consumer Discretionary,Consumer Services,Retailing,Diversified Retail
+CCL,S,false,24.0,45.0,-21.0,true,false,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Agricultural Food & other Products,Tea & Coffee
+RATNAMANI,S,false,32.0,26.0,6.0,true,false,Industrials,Capital Goods,Industrial Products,Iron & Steel Products
+FDC,S,false,21.0,76.0,-55.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
+POKARNA,S,false,22.0,54.0,-32.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Granites & Marbles
+CARBORUNIV,S,false,13.0,17.0,-4.0,true,false,Industrials,Capital Goods,Industrial Products,Abrasives & Bearings
+GMMPFAUDLR,S,false,31.0,26.0,5.0,true,false,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products
+JNPR,S,false,15.0,20.0,-5.0,true,false,Utilities,Power,Power,Power Generation
+KIRLOSENG,S,false,24.0,4.0,20.0,true,false,Industrials,Capital Goods,Industrial Products,Compressors Pumps & Diesel Engines
+PTC,S,false,22.0,1.0,21.0,true,false,Utilities,Power,Power,Power Trading
+ATLANTAELE,S,false,8.0,9.0,-1.0,true,false,Industrials,Capital Goods,Electrical Equipment,Heavy Electrical Equipment
+ONESOURCE,S,false,29.0,86.0,-57.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
+SBCL,S,false,32.0,45.0,-13.0,true,false,Industrials,Capital Goods,Industrial Products,Iron & Steel Products
+TARSONS,S,false,25.0,43.0,-18.0,true,false,Healthcare,Healthcare,Healthcare Equipment & Supplies,Medical Equipment & Supplies
+PREMIERENE,S,true,15.0,15.0,0.0,true,true,Industrials,Capital Goods,Electrical Equipment,Other Electrical Equipment
+LLOYDSME,S,false,0.0,26.0,-26.0,true,false,Commodities,Metals & Mining,Minerals & Mining,Industrial Minerals
+MUKANDLTD,S,false,10.0,5.0,5.0,true,false,Industrials,Capital Goods,Industrial Products,Iron & Steel Products
+HTEL,S,false,7.0,28.0,-21.0,true,false,Industrials,Capital Goods,Industrial Products,Other Industrial Products
+WELCORP,S,false,21.0,14.0,7.0,true,false,Industrials,Capital Goods,Industrial Products,Iron & Steel Products
+VIDYAWIRES,S,false,5.0,4.0,1.0,true,false,Industrials,Capital Goods,Industrial Products,Aluminium Copper & Zinc Products
+TEMBO,S,false,12.0,19.0,-7.0,true,false,Industrials,Capital Goods,Industrial Products,Iron & Steel Products
+CONCORDBIO,S,false,9.0,8.0,1.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
+EVONILE,S,false,11.0,18.0,-7.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
+KPITTECH,S,false,19.0,40.0,-21.0,true,true,Information Technology,Information Technology,IT - Software,Computers - Software & Consulting
+JASH,S,false,38.0,58.0,-20.0,true,false,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products
+GKSL,S,false,3.0,5.0,-2.0,true,false,Healthcare,Healthcare,Healthcare Services,Hospital
+ZAGGLE,S,false,37.0,29.0,8.0,true,false,Information Technology,Information Technology,IT - Services,IT Enabled Services
+PRECWIRE,S,false,27.0,22.0,5.0,true,false,Industrials,Capital Goods,Industrial Products,Aluminium Copper & Zinc Products
+PANAMAPET,S,false,27.0,15.0,12.0,true,false,Energy,Oil Gas & Consumable Fuels,Petroleum Products,Lubricants
+NRBBEARING,S,false,30.0,24.0,6.0,true,false,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments
+JAIBALAJI,S,false,32.0,22.0,10.0,true,false,Commodities,Metals & Mining,Ferrous Metals,Iron & Steel
+NAZARA,S,false,13.0,65.0,-52.0,true,false,Consumer Discretionary,Media Entertainment & Publication,Entertainment,Digital Entertainment
+BAJAJELEC,S,false,39.0,26.0,13.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Household Appliances
+RECLTD,S,false,39.0,39.0,0.0,true,true,Financial Services,Financial Services,Finance,Financial Institution
+SIEMENS,S,true,67.0,36.0,31.0,false,true,Industrials,Capital Goods,Electrical Equipment,Heavy Electrical Equipment
+KEC,S,false,1.0,20.0,-19.0,true,false,Industrials,Construction,Construction,Civil Construction
+TNPETRO,S,false,33.0,15.0,18.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Petrochemicals
+HIRECT,S,false,5.0,1.0,4.0,true,false,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products
+KENNAMET,S,false,18.0,24.0,-6.0,true,false,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products
+ZYDUSWELL,S,false,14.0,5.0,9.0,true,false,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Food Products,Packaged Foods
+SHREEPUSHK,S,false,13.0,57.0,-44.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Dyes And Pigments
+CSBBANK,S,false,24.0,72.0,-48.0,true,false,Financial Services,Financial Services,Banks,Private Sector Bank
+SPECTRUM,S,false,21.0,90.0,-69.0,true,false,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products
+GANECOS,S,false,4.0,8.0,-4.0,true,false,Consumer Discretionary,Textiles,Textiles & Apparels,Other Textile Products
+IFCI,S,false,36.0,31.0,5.0,true,false,Financial Services,Financial Services,Finance,Financial Institution
+OLAELEC,S,false,12.0,24.0,-12.0,true,false,Consumer Discretionary,Automobile and Auto Components,Automobiles,2/3 Wheelers
+INDUSTOWER,S,false,26.0,62.0,-36.0,true,true,Telecommunication,Telecommunication,Telecom - Services,Telecom - Infrastructure
+ANTELOPUS,S,false,4.0,22.0,-18.0,true,false,Energy,Oil Gas & Consumable Fuels,Oil,Oil Exploration & Production
+GREENPLY,S,false,9.0,10.0,-1.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Plywood Boards/ Laminates
+ALOKINDS,S,false,9.0,36.0,-27.0,true,false,Consumer Discretionary,Textiles,Textiles & Apparels,Other Textile Products
+BONDADA,S,false,33.0,,,true,false,Telecommunication,Telecommunication,Telecom - Services,Telecom - Infrastructure
+SCHNEIDER,S,false,11.0,10.0,1.0,true,false,Industrials,Capital Goods,Electrical Equipment,Heavy Electrical Equipment
+PNGSREVA,S,false,4.0,16.0,-12.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Gems Jewellery And Watches
+GIPCL,S,false,7.0,16.0,-9.0,true,false,Utilities,Power,Power,Power Generation
+WIPRO,S,false,40.0,65.0,-25.0,true,true,Information Technology,Information Technology,IT - Software,Computers - Software & Consulting
+BEPL,S,false,37.0,33.0,4.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Petrochemicals
+WINDLAS,S,false,35.0,75.0,-40.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
+DATAPATTNS,S,true,61.0,50.0,11.0,false,true,Industrials,Capital Goods,Aerospace & Defense,Aerospace & Defense
+KSL,S,false,25.0,12.0,13.0,true,false,Industrials,Capital Goods,Industrial Products,Iron & Steel Products
+RITES,S,false,21.0,20.0,1.0,true,false,Industrials,Construction,Construction,Civil Construction
+TDPOWERSYS,S,false,7.0,8.0,-1.0,true,false,Industrials,Capital Goods,Electrical Equipment,Heavy Electrical Equipment
+IMFA,S,false,4.0,14.0,-10.0,true,false,Commodities,Metals & Mining,Ferrous Metals,Ferro & Silica Manganese
+HARIOMPIPE,S,false,38.0,73.0,-35.0,true,false,Industrials,Capital Goods,Industrial Products,Iron & Steel Products
+AJANTPHARM,S,false,29.0,50.0,-21.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
+DYCL,S,false,24.0,14.0,10.0,true,false,Industrials,Capital Goods,Industrial Products,Cables - Electricals
+PICCADIL,S,false,6.0,24.0,-18.0,true,false,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Beverages,Breweries & Distilleries
+TRITURBINE,S,false,30.0,42.0,-12.0,true,false,Industrials,Capital Goods,Electrical Equipment,Heavy Electrical Equipment
+GENUSPOWER,S,false,14.0,41.0,-27.0,true,false,Industrials,Capital Goods,Electrical Equipment,Other Electrical Equipment
+CAMPUS,S,false,32.0,35.0,-3.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Footwear
+GOODLUCK,S,false,36.0,29.0,7.0,true,false,Industrials,Capital Goods,Industrial Products,Iron & Steel Products
+STOVEKRAFT,S,false,6.0,15.0,-9.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Household Appliances
+MAHLIFE,S,false,20.0,16.0,4.0,true,false,Consumer Discretionary,Realty,Realty,Residential Commercial Projects
+ASIANENE,S,false,1.0,17.0,-16.0,true,false,Energy,Oil Gas & Consumable Fuels,Oil,Oil Equipment & Services
+POLYCAB,S,true,17.0,25.0,-8.0,true,true,Industrials,Capital Goods,Industrial Products,Cables - Electricals
+KAYNES,S,true,7.0,18.0,-11.0,true,true,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products
+LOTUSDEV,S,false,10.0,35.0,-25.0,true,false,Consumer Discretionary,Realty,Realty,Residential Commercial Projects
+ADROITIND,S,false,30.0,79.0,-49.0,true,false,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments
+GRINDWELL,S,false,6.0,48.0,-42.0,true,false,Industrials,Capital Goods,Industrial Products,Abrasives & Bearings
+APTUS,S,false,20.0,7.0,13.0,true,false,Financial Services,Financial Services,Finance,Housing Finance Company
+BSOFT,S,false,4.0,31.0,-27.0,true,false,Information Technology,Information Technology,IT - Software,Computers - Software & Consulting
+SCI,S,false,36.0,18.0,18.0,true,false,Services,Services,Transport Services,Shipping
+YASHO,S,false,33.0,66.0,-33.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals
+LUMINO,S,false,30.0,37.0,-7.0,true,false,Industrials,Capital Goods,Industrial Products,Cables - Electricals
+OPTIEMUS,S,false,17.0,62.0,-45.0,true,false,Telecommunication,Telecommunication,Telecom - Equipment & Accessories,Telecom - Equipment & Accessories
+CRISIL,S,false,0.0,23.0,-23.0,true,false,Financial Services,Financial Services,Finance,Other Financial Services
+IPL,S,false,35.0,13.0,22.0,true,false,Commodities,Chemicals,Fertilizers & Agrochemicals,Pesticides & Agrochemicals
+JGCHEM,S,false,4.0,25.0,-21.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Commodity Chemicals
+YESBANK,S,true,85.0,74.0,11.0,false,true,Financial Services,Financial Services,Banks,Private Sector Bank
+LXCHEM,S,false,16.0,14.0,2.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals
+GVPIL,S,false,29.0,24.0,5.0,true,false,Industrials,Capital Goods,Electrical Equipment,Heavy Electrical Equipment
+TATVA,S,false,29.0,20.0,9.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals
+KIRLOSBROS,S,false,20.0,6.0,14.0,true,false,Industrials,Capital Goods,Industrial Products,Compressors Pumps & Diesel Engines
+FMGOETZE,S,false,22.0,35.0,-13.0,true,false,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments
+GNA,S,false,15.0,74.0,-59.0,true,false,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments
+KSB,S,false,26.0,7.0,19.0,true,false,Industrials,Capital Goods,Industrial Products,Compressors Pumps & Diesel Engines
+EXCELSOFT,S,false,26.0,13.0,13.0,true,false,Information Technology,Information Technology,IT - Services,IT Enabled Services
+UJJIVANSFB,S,true,43.0,40.0,3.0,false,true,Financial Services,Financial Services,Banks,Other Bank
+XTRANET,S,false,13.0,9.0,4.0,true,false,Information Technology,Information Technology,IT - Services,IT Enabled Services
+SAMMAANCAP,S,false,38.0,62.0,-24.0,true,false,Financial Services,Financial Services,Finance,Housing Finance Company
+BALAMINES,S,false,28.0,42.0,-14.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals
+AHLUCONT,S,false,37.0,32.0,5.0,true,false,Industrials,Construction,Construction,Civil Construction
+SUNFLAG,S,false,5.0,31.0,-26.0,true,false,Industrials,Capital Goods,Industrial Products,Iron & Steel Products
+BLUESTONE,S,false,39.0,30.0,9.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Gems Jewellery And Watches
+NIACL,S,false,5.0,11.0,-6.0,true,false,Financial Services,Financial Services,Insurance,General Insurance
+ANANTRAJ,S,false,24.0,23.0,1.0,true,false,Consumer Discretionary,Realty,Realty,Residential Commercial Projects
+JPPOWER,S,false,30.0,12.0,18.0,true,false,Utilities,Power,Power,Power Generation
+RSYSTEMS,S,false,14.0,29.0,-15.0,true,false,Information Technology,Information Technology,IT - Services,IT Enabled Services
+CLEAN,S,false,11.0,24.0,-13.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals
+INDSWFTLAB,S,false,2.0,37.0,-35.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
+TCI,S,false,1.0,20.0,-19.0,true,false,Services,Services,Transport Services,Logistics Solution Provider
+ELLEN,S,false,9.0,18.0,-9.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Industrial Gases
+PANORAMA,S,false,15.0,22.0,-7.0,true,false,Consumer Discretionary,Media Entertainment & Publication,Entertainment,Film Production Distribution & Exhibition
+WSTCSTPAPR,S,false,1.0,5.0,-4.0,true,false,Commodities,Forest Materials,Paper Forest & Jute Products,Paper & Paper Products
+TRANSRAILL,S,false,40.0,40.0,0.0,true,false,Industrials,Capital Goods,Electrical Equipment,Heavy Electrical Equipment
+BASF,S,false,17.0,2.0,15.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals
+BHARTIHEXA,S,false,12.0,57.0,-45.0,true,false,Telecommunication,Telecommunication,Telecom - Services,Telecom - Cellular & Fixed line services
+FEDFINA,S,false,14.0,30.0,-16.0,true,false,Financial Services,Financial Services,Finance,Non Banking Financial Company (NBFC)
+PAGEIND,S,true,14.0,3.0,11.0,true,true,Consumer Discretionary,Textiles,Textiles & Apparels,Garments & Apparels
+PAISALO,S,false,6.0,23.0,-17.0,true,false,Financial Services,Financial Services,Finance,Non Banking Financial Company (NBFC)
+STEELXIND,S,false,28.0,59.0,-31.0,true,false,Industrials,Capital Goods,Industrial Products,Iron & Steel Products
+MIDHANI,S,false,33.0,36.0,-3.0,true,false,Industrials,Capital Goods,Aerospace & Defense,Aerospace & Defense
+IOLCP,S,false,16.0,54.0,-38.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
+GALAXYSURF,S,false,19.0,15.0,4.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals
+MCLOUD,S,false,19.0,33.0,-14.0,true,false,Information Technology,Information Technology,IT - Software,Computers - Software & Consulting
+RIR,S,false,37.0,13.0,24.0,true,false,Industrials,Capital Goods,Electrical Equipment,Other Electrical Equipment
+SWASTIKAIN,S,false,31.0,6.0,25.0,true,false,Industrials,Construction,Construction,Civil Construction
+OAL,S,false,4.0,1.0,3.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals
+SANDUMA,S,false,18.0,46.0,-28.0,true,false,Commodities,Metals & Mining,Ferrous Metals,Iron & Steel
+EMBDL,S,false,31.0,25.0,6.0,true,false,Consumer Discretionary,Realty,Realty,Residential Commercial Projects
+ELECTCAST,S,false,16.0,11.0,5.0,true,false,Industrials,Capital Goods,Industrial Products,Iron & Steel Products
+INNOVACAP,S,false,28.0,63.0,-35.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
+BLS,S,false,28.0,56.0,-28.0,true,false,Consumer Discretionary,Consumer Services,Leisure Services,Tour Travel Related Services
+IONEXCHANG,S,false,0.0,1.0,-1.0,true,false,Utilities,Utilities,Other Utilities,Water Supply & Management
+SHIPROCKET,S,false,3.0,33.0,-30.0,true,false,Services,Services,Transport Services,Logistics Solution Provider
+AZAD,S,false,21.0,9.0,12.0,true,false,Industrials,Capital Goods,Electrical Equipment,Heavy Electrical Equipment
+AIAENG,S,false,14.0,5.0,9.0,true,false,Industrials,Capital Goods,Industrial Products,Castings & Forgings
+SAMHI,S,false,38.0,83.0,-45.0,true,false,Consumer Discretionary,Consumer Services,Leisure Services,Hotels & Resorts
+PNGJL,S,false,28.0,44.0,-16.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Gems Jewellery And Watches
+SHRINGARMS,S,false,15.0,16.0,-1.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Gems Jewellery And Watches
+JKPAPER,S,false,5.0,22.0,-17.0,true,false,Commodities,Forest Materials,Paper Forest & Jute Products,Paper & Paper Products
+SAIPARENT,S,false,16.0,56.0,-40.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
+IIFLCAPS,S,false,40.0,68.0,-28.0,true,false,Financial Services,Financial Services,Capital Markets,Stockbroking & Allied
+MOBIKWIK,S,false,25.0,53.0,-28.0,true,false,Financial Services,Financial Services,Financial Technology (Fintech),Financial Technology (Fintech)
+BBL,S,false,35.0,65.0,-30.0,true,false,Industrials,Capital Goods,Electrical Equipment,Heavy Electrical Equipment
+IDBI,S,false,18.0,32.0,-14.0,true,false,Financial Services,Financial Services,Banks,Private Sector Bank
+SPLPETRO,S,false,29.0,15.0,14.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Petrochemicals
+PLATIND,S,false,29.0,27.0,2.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals
+RAMRAT,S,false,8.0,20.0,-12.0,true,false,Industrials,Capital Goods,Electrical Equipment,Other Electrical Equipment
+VIKRAN,S,false,8.0,21.0,-13.0,true,false,Industrials,Construction,Construction,Civil Construction
+FIRSTCRY,S,false,23.0,51.0,-28.0,true,false,Consumer Discretionary,Consumer Services,Retailing,E-Retail/ E-Commerce
+KUSUMGAR,S,false,30.0,19.0,11.0,true,false,Consumer Discretionary,Textiles,Textiles & Apparels,Other Textile Products
+PIXTRANS,S,false,28.0,39.0,-11.0,true,false,Industrials,Capital Goods,Industrial Products,Rubber
+INDIAMART,S,false,37.0,28.0,9.0,true,false,Consumer Discretionary,Consumer Services,Retailing,Internet & Catalogue Retail
+PPLPHARMA,S,false,36.0,94.0,-58.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
+AUGMONT,S,false,8.0,1.0,7.0,true,false,Commodities,Metals & Mining,Non - Ferrous Metals,Precious Metals
+CAMLINFINE,S,false,11.0,4.0,7.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals
+KIRIINDUS,S,false,13.0,52.0,-39.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Dyes And Pigments
+AURIONPRO,S,false,28.0,27.0,1.0,true,false,Information Technology,Information Technology,IT - Software,Computers - Software & Consulting
+RELAXO,S,false,18.0,37.0,-19.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Footwear
+PREMIERPOL,S,false,7.0,7.0,0.0,true,false,Industrials,Capital Goods,Industrial Products,Plastic Products - Industrial
+INDOAMIN,S,false,7.0,9.0,-2.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals
+JAICORPLTD,S,false,28.0,22.0,6.0,true,false,Industrials,Capital Goods,Industrial Products,Plastic Products - Industrial
+CONCOR,S,false,32.0,43.0,-11.0,true,true,Services,Services,Transport Services,Logistics Solution Provider
+SSWL,S,false,18.0,92.0,-74.0,true,false,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments
+WALCHANNAG,S,false,17.0,9.0,8.0,true,false,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products
+PCBL,S,false,5.0,6.0,-1.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Carbon Black
+GALLANTT,S,false,25.0,13.0,12.0,true,false,Industrials,Capital Goods,Industrial Products,Iron & Steel Products
+SUVEN,S,false,36.0,23.0,13.0,true,false,Healthcare,Healthcare,Healthcare Services,Healthcare Research Analytics & Technology
+AXISCADES,S,false,25.0,14.0,11.0,true,false,Industrials,Capital Goods,Aerospace & Defense,Aerospace & Defense
+SOLARINDS,S,true,41.0,20.0,21.0,false,true,Commodities,Chemicals,Chemicals & Petrochemicals,Explosives
+BHAGERIA,S,false,21.0,53.0,-32.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Dyes And Pigments
+TATAPOWER,S,false,6.0,33.0,-27.0,true,true,Utilities,Power,Power,Integrated Power Utilities
+JSWENERGY,S,false,10.0,71.0,-61.0,true,true,Utilities,Power,Power,Power Generation
+APOLLOPIPE,S,false,10.0,27.0,-17.0,true,false,Industrials,Capital Goods,Industrial Products,Plastic Products - Industrial
+PITTIENG,S,false,30.0,19.0,11.0,true,false,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products
+JINDRILL,S,false,24.0,12.0,12.0,true,false,Energy,Oil Gas & Consumable Fuels,Oil,Offshore Support Solution Drilling
+KERNEX,S,false,34.0,57.0,-23.0,true,false,Services,Services,Transport Services,Transport Related Services
+SUMICHEM,S,false,35.0,5.0,30.0,true,false,Commodities,Chemicals,Fertilizers & Agrochemicals,Pesticides & Agrochemicals
+IBULLSLTD,S,false,14.0,12.0,2.0,true,false,Services,Services,Commercial Services & Supplies,Diversified Commercial Services
+TORNTPOWER,S,false,23.0,45.0,-22.0,true,false,Utilities,Power,Power,Integrated Power Utilities
+GODFRYPHLP,S,true,53.0,37.0,16.0,false,true,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Cigarettes & Tobacco Products,Cigarettes & Tobacco Products
+ASIANTILES,S,false,2.0,19.0,-17.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Ceramics
+OFSS,S,false,6.0,20.0,-14.0,true,true,Information Technology,Information Technology,IT - Software,Software Products
+SUPREMEIND,S,false,38.0,3.0,35.0,true,true,Industrials,Capital Goods,Industrial Products,Plastic Products - Industrial
+APLAPOLLO,S,true,0.0,56.0,-56.0,true,true,Industrials,Capital Goods,Industrial Products,Iron & Steel Products
+AEROFLEX,S,false,18.0,40.0,-22.0,true,false,Industrials,Capital Goods,Industrial Products,Iron & Steel Products
+TBOTEK,S,false,17.0,38.0,-21.0,true,false,Consumer Discretionary,Consumer Services,Leisure Services,Tour Travel Related Services
+MEDIASSIST,S,false,11.0,27.0,-16.0,true,false,Financial Services,Financial Services,Insurance,Insurance Distributors
+VIPIND,S,false,27.0,13.0,14.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Plastic Products - Consumer
+EMUDHRA,S,false,35.0,1.0,34.0,true,false,Information Technology,Information Technology,IT - Services,IT Enabled Services
+HEXT,S,false,16.0,4.0,12.0,true,false,Information Technology,Information Technology,IT - Software,Computers - Software & Consulting
+MAYURUNIQ,S,false,6.0,38.0,-32.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Leather And Leather Products
+MAPMYINDIA,S,false,26.0,41.0,-15.0,true,false,Information Technology,Information Technology,IT - Software,Software Products
+GENESYS,S,false,8.0,5.0,3.0,true,false,Information Technology,Information Technology,IT - Services,IT Enabled Services
+SOUTHWEST,S,false,21.0,5.0,16.0,true,false,Services,Services,Commercial Services & Supplies,Diversified Commercial Services
+LATENTVIEW,S,false,6.0,2.0,4.0,true,false,Information Technology,Information Technology,IT - Software,Computers - Software & Consulting
+UNIPARTS,S,false,32.0,63.0,-31.0,true,false,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments
+QUESS,S,false,39.0,59.0,-20.0,true,false,Services,Services,Commercial Services & Supplies,Diversified Commercial Services
+BIRLACABLE,S,false,8.0,19.0,-11.0,true,false,Telecommunication,Telecommunication,Telecom - Equipment & Accessories,Telecom - Equipment & Accessories
+VIMTALABS,S,false,24.0,34.0,-10.0,true,false,Healthcare,Healthcare,Healthcare Services,Healthcare Research Analytics & Technology
+GNFC,S,false,3.0,3.0,0.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Commodity Chemicals
+SENORES,S,false,11.0,21.0,-10.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
+LALITHAA,S,false,2.0,18.0,-16.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Gems Jewellery And Watches
+WABAG,S,false,27.0,47.0,-20.0,true,false,Utilities,Utilities,Other Utilities,Water Supply & Management
+ALKYLAMINE,S,false,7.0,12.0,-5.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals
+PNCINFRA,S,false,15.0,16.0,-1.0,true,false,Industrials,Construction,Construction,Civil Construction
+JUBLINGREA,S,false,31.0,25.0,6.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals
+NIBE,S,false,24.0,17.0,7.0,true,false,Industrials,Capital Goods,Aerospace & Defense,Aerospace & Defense
+JTLIND,S,false,29.0,17.0,12.0,true,false,Industrials,Capital Goods,Industrial Products,Iron & Steel Products
+GSPLTRANS,S,false,17.0,9.0,8.0,true,false,Energy,Oil Gas & Consumable Fuels,Gas,Gas Transmission/Marketing
+V2RETAIL,S,false,33.0,11.0,22.0,true,false,Consumer Discretionary,Consumer Services,Retailing,Speciality Retail
+SIRCA,S,false,22.0,6.0,16.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Paints
+WESTLIFE,S,false,39.0,88.0,-49.0,true,false,Consumer Discretionary,Consumer Services,Leisure Services,Restaurants
+RBA,S,false,25.0,52.0,-27.0,true,false,Consumer Discretionary,Consumer Services,Leisure Services,Restaurants
+FSL,S,false,11.0,62.0,-51.0,true,false,Services,Services,Commercial Services & Supplies,Business Process Outsourcing (BPO)/ Knowledge Process Outsourcing (KPO)
+GAEL,S,false,22.0,7.0,15.0,true,false,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Agricultural Food & other Products,Other Agricultural Products
+AVL,S,false,12.0,46.0,-34.0,true,false,Consumer Discretionary,Consumer Services,Retailing,Speciality Retail
+QUADFUTURE,S,false,35.0,41.0,-6.0,true,false,Industrials,Capital Goods,Industrial Products,Cables - Electricals
+FISCHER,S,false,33.0,6.0,27.0,true,false,Healthcare,Healthcare,Healthcare Equipment & Supplies,Medical Equipment & Supplies
+LCL,S,false,2.0,8.0,-6.0,true,false,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products
+HCC,S,false,5.0,13.0,-8.0,true,false,Industrials,Construction,Construction,Civil Construction
+VARROC,S,false,27.0,61.0,-34.0,true,false,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments
+LLOYDSENGG,S,false,10.0,27.0,-17.0,true,false,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products
+NOCIL,S,false,22.0,5.0,17.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals
+PRUDENT,S,false,37.0,28.0,9.0,true,false,Financial Services,Financial Services,Capital Markets,Financial Products Distributor
+VADILALIND,S,false,7.0,30.0,-23.0,true,false,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Food Products,Dairy Products
+RHIM,S,false,35.0,23.0,12.0,true,false,Industrials,Capital Goods,Industrial Products,Electrodes & Refractories
 ASTRAL,S,false,13.0,2.0,11.0,true,true,Industrials,Capital Goods,Industrial Products,Plastic Products - Industrial
+IKS,S,false,10.0,31.0,-21.0,true,false,Information Technology,Information Technology,IT - Services,IT Enabled Services
+KRN,S,false,3.0,11.0,-8.0,true,false,Industrials,Capital Goods,Industrial Products,Other Industrial Products
+CYIENTDLM,S,false,39.0,76.0,-37.0,true,false,Industrials,Capital Goods,Aerospace & Defense,Aerospace & Defense
+GRANULES,S,false,31.0,51.0,-20.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
+AHCL,S,false,32.0,32.0,0.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
+PCJEWELLER,S,false,9.0,11.0,-2.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Gems Jewellery And Watches
+HOMEFIRST,S,false,10.0,58.0,-48.0,true,false,Financial Services,Financial Services,Finance,Housing Finance Company
+3MINDIA,S,false,26.0,9.0,17.0,true,false,Diversified,Diversified,Diversified,Diversified
+MVELECTRO,S,false,40.0,36.0,4.0,true,false,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products
+SMCGLOBAL,S,false,8.0,14.0,-6.0,true,false,Financial Services,Financial Services,Capital Markets,Stockbroking & Allied
+ARIHANTCAP,S,false,10.0,49.0,-39.0,true,false,Financial Services,Financial Services,Capital Markets,Stockbroking & Allied
+FUSIONCX,S,false,27.0,,,true,false,Services,Services,Commercial Services & Supplies,Business Process Outsourcing (BPO)/ Knowledge Process Outsourcing (KPO)
+DEEPA,S,false,10.0,6.0,4.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Gems Jewellery And Watches
+CSM,S,false,20.0,20.0,0.0,true,false,Information Technology,Information Technology,IT - Software,Computers - Software & Consulting
+RHETAN,S,false,17.0,6.0,11.0,true,false,Industrials,Capital Goods,Industrial Products,Iron & Steel Products
+EUROPRATIK,S,false,34.0,44.0,-10.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Plywood Boards/ Laminates
+HARSHA,S,false,34.0,46.0,-12.0,true,false,Industrials,Capital Goods,Industrial Products,Other Industrial Products
+MANYAVAR,S,false,14.0,18.0,-4.0,true,false,Consumer Discretionary,Consumer Services,Retailing,Speciality Retail
+TVSELECT,S,false,22.0,35.0,-13.0,true,false,Information Technology,Information Technology,IT - Hardware,Computers Hardware & Equipments
+JAGSNPHARM,S,false,22.0,36.0,-14.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
+POLICYBZR,S,true,83.0,56.0,27.0,false,true,Financial Services,Financial Services,Financial Technology (Fintech),Financial Technology (Fintech)
+MMTC,S,false,28.0,38.0,-10.0,true,false,Services,Services,Commercial Services & Supplies,Trading & Distributors
+STALLION,S,false,19.0,8.0,11.0,true,false,Commodities,Chemicals,Chemicals & Petrochemicals,Industrial Gases
+REDINGTON,S,false,20.0,21.0,-1.0,true,false,Services,Services,Commercial Services & Supplies,Trading & Distributors
+HAPPSTMNDS,S,false,8.0,24.0,-16.0,true,false,Information Technology,Information Technology,IT - Software,Computers - Software & Consulting
+GLOBUSSPR,S,false,40.0,10.0,30.0,true,false,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Beverages,Breweries & Distilleries
+EQUITASBNK,S,false,21.0,2.0,19.0,true,false,Financial Services,Financial Services,Banks,Other Bank
+MASTEK,S,false,39.0,2.0,37.0,true,false,Information Technology,Information Technology,IT - Software,Computers - Software & Consulting
+TEGA,S,false,5.0,7.0,-2.0,true,false,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products
+MUTHOOTFIN,S,true,53.0,67.0,-14.0,false,true,Financial Services,Financial Services,Finance,Non Banking Financial Company (NBFC)
+ZEEL,S,false,16.0,26.0,-10.0,true,false,Consumer Discretionary,Media Entertainment & Publication,Entertainment,TV Broadcasting & Software Production
+RISHABH,S,false,12.0,6.0,6.0,true,false,Industrials,Capital Goods,Electrical Equipment,Other Electrical Equipment
+WHEELS,S,false,30.0,31.0,-1.0,true,false,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments
+STAR,S,false,5.0,30.0,-25.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
+ZOTA,S,false,38.0,32.0,6.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
+TATASTEEL,S,true,32.0,70.0,-38.0,true,true,Commodities,Metals & Mining,Ferrous Metals,Iron & Steel
+GODREJAGRO,S,false,33.0,10.0,23.0,true,false,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Food Products,Animal Feed
+EASEMYTRIP,S,false,40.0,67.0,-27.0,true,false,Consumer Discretionary,Consumer Services,Leisure Services,Tour Travel Related Services
+DIVGIITTS,S,false,1.0,12.0,-11.0,true,false,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments
+TIPSMUSIC,S,false,32.0,74.0,-42.0,true,false,Consumer Discretionary,Media Entertainment & Publication,Entertainment,Media & Entertainment
+AADHARHFC,S,false,19.0,32.0,-13.0,true,false,Financial Services,Financial Services,Finance,Housing Finance Company
+BATAINDIA,S,false,18.0,42.0,-24.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Footwear
+AAVAS,S,false,38.0,28.0,10.0,true,false,Financial Services,Financial Services,Finance,Housing Finance Company
+DECNGOLD,S,false,38.0,44.0,-6.0,true,false,Commodities,Metals & Mining,Non - Ferrous Metals,Precious Metals
+BLEL,S,false,0.0,10.0,-10.0,true,false,Industrials,Capital Goods,Industrial Products,Iron & Steel Products
+RICOAUTO,S,false,16.0,6.0,10.0,true,false,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments
+BORORENEW,S,false,15.0,15.0,0.0,true,false,Industrials,Capital Goods,Industrial Products,Glass - Industrial
+CGCL,S,false,27.0,42.0,-15.0,true,false,Financial Services,Financial Services,Finance,Non Banking Financial Company (NBFC)
+RALLIS,S,false,31.0,11.0,20.0,true,false,Commodities,Chemicals,Fertilizers & Agrochemicals,Pesticides & Agrochemicals
+SUPRIYA,S,false,1.0,0.0,1.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
+MPIMANIPAL,S,false,31.0,46.0,-15.0,true,false,Financial Services,Financial Services,Financial Technology (Fintech),Financial Technology (Fintech)
+SHILCTECH,S,false,1.0,3.0,-2.0,true,false,Industrials,Capital Goods,Electrical Equipment,Heavy Electrical Equipment
+JINDALSAW,S,false,33.0,13.0,20.0,true,false,Industrials,Capital Goods,Industrial Products,Iron & Steel Products
+SWIGGY,S,true,28.0,3.0,25.0,true,true,Consumer Discretionary,Consumer Services,Retailing,E-Retail/ E-Commerce
+SAIL,S,true,48.0,55.0,-7.0,false,true,Commodities,Metals & Mining,Ferrous Metals,Iron & Steel
+SHILPAMED,S,false,12.0,59.0,-47.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
+VINDHYATEL,S,false,11.0,13.0,-2.0,true,false,Industrials,Construction,Construction,Civil Construction
+CMRGREEN,S,false,37.0,34.0,3.0,true,false,Industrials,Capital Goods,Industrial Products,Aluminium Copper & Zinc Products
+TMPV,S,false,33.0,21.0,12.0,true,true,Consumer Discretionary,Automobile and Auto Components,Automobiles,Passenger Cars & Utility Vehicles
+BHEL,S,true,59.0,52.0,7.0,false,true,Industrials,Capital Goods,Electrical Equipment,Heavy Electrical Equipment
+ADVANCE,S,false,15.0,2.0,13.0,true,false,Commodities,Chemicals,Fertilizers & Agrochemicals,Pesticides & Agrochemicals
+TAALTECH,S,false,26.0,42.0,-16.0,true,false,Information Technology,Information Technology,IT - Services,IT Enabled Services
+POCL,S,false,31.0,7.0,24.0,true,false,Commodities,Metals & Mining,Diversified Metals,Diversified Metals
+MANINDS,S,false,9.0,22.0,-13.0,true,false,Industrials,Capital Goods,Industrial Products,Iron & Steel Products
+SIS,S,false,12.0,18.0,-6.0,true,false,Consumer Discretionary,Consumer Services,Other Consumer Services,Other Consumer Services
+SOLARA,S,false,32.0,58.0,-26.0,true,false,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
+VINCOFE,S,false,33.0,11.0,22.0,true,false,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Agricultural Food & other Products,Tea & Coffee
+RSL,S,false,19.0,27.0,-8.0,true,false,Industrials,Capital Goods,Industrial Products,Iron & Steel Products
+USHAMART,S,false,35.0,16.0,19.0,true,false,Industrials,Capital Goods,Industrial Products,Iron & Steel Products
+ARCIL,S,false,31.0,39.0,-8.0,true,false,Financial Services,Financial Services,Finance,Other Financial Services
+WHIRLPOOL,S,false,20.0,42.0,-22.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Household Appliances
+AEROENTER,S,false,40.0,61.0,-21.0,true,false,Industrials,Capital Goods,Industrial Products,Iron & Steel Products
+SOMANYCERA,S,false,36.0,18.0,18.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Ceramics
+VENKEYS,S,false,7.0,4.0,3.0,true,false,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Food Products,Meat Products including Poultry
+ONEPOINT,S,false,38.0,21.0,17.0,true,false,Services,Services,Commercial Services & Supplies,Business Process Outsourcing (BPO)/ Knowledge Process Outsourcing (KPO)
+SUZLON,S,true,26.0,8.0,18.0,true,true,Industrials,Capital Goods,Electrical Equipment,Heavy Electrical Equipment
+VESUVIUS,S,false,27.0,1.0,26.0,true,false,Industrials,Capital Goods,Industrial Products,Electrodes & Refractories
+PRAKASH,S,false,11.0,16.0,-5.0,true,false,Commodities,Metals & Mining,Ferrous Metals,Iron & Steel
+TRUALT,S,false,4.0,1.0,3.0,true,false,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Agricultural Food & other Products,Other Agricultural Products
+JSWDULUX,S,false,34.0,9.0,25.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Paints
+HEROMOTORS,S,false,11.0,32.0,-21.0,true,false,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments
+RGL,S,false,39.0,15.0,24.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Gems Jewellery And Watches
+HONAUT,S,false,14.0,25.0,-11.0,true,false,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products
+FEDDERSHOL,S,false,26.0,36.0,-10.0,true,false,Financial Services,Financial Services,Finance,Non Banking Financial Company (NBFC)
+SHANKESH,S,false,1.0,8.0,-7.0,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Gems Jewellery And Watches
 SIGMAADV,S,false,40.0,47.0,-7.0,true,false,,,,
