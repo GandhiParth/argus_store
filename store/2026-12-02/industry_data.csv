@@ -1,0 +1,746 @@
+symbol,basic_industry,macro_economic_sector,sector,industry
+JKTYRE,Tyres & Rubber Products,Consumer Discretionary,Automobile and Auto Components,Auto Components
+KPL,Pharmaceuticals,Healthcare,Healthcare,Pharmaceuticals & Biotechnology
+GOLDIAM,Gems Jewellery And Watches,Consumer Discretionary,Consumer Durables,Consumer Durables
+KARAMTARA,Heavy Electrical Equipment,Industrials,Capital Goods,Electrical Equipment
+PINELABS,Financial Technology (Fintech),Financial Services,Financial Services,Financial Technology (Fintech)
+GODIGIT,General Insurance,Financial Services,Financial Services,Insurance
+BLSE,IT Enabled Services,Information Technology,Information Technology,IT - Services
+NIBE,Aerospace & Defense,Industrials,Capital Goods,Aerospace & Defense
+MANAPPURAM,Non Banking Financial Company (NBFC),Financial Services,Financial Services,Finance
+SHILCTECH,Heavy Electrical Equipment,Industrials,Capital Goods,Electrical Equipment
+TRUALT,Other Agricultural Products,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Agricultural Food & other Products
+LALITHAA,Gems Jewellery And Watches,Consumer Discretionary,Consumer Durables,Consumer Durables
+BAJAJHFL,Housing Finance Company,Financial Services,Financial Services,Finance
+ABDL,Breweries & Distilleries,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Beverages
+BHARATSE,Auto Components & Equipments,Consumer Discretionary,Automobile and Auto Components,Auto Components
+KALAMANDIR,Speciality Retail,Consumer Discretionary,Consumer Services,Retailing
+UNIPARTS,Auto Components & Equipments,Consumer Discretionary,Automobile and Auto Components,Auto Components
+DBL,Civil Construction,Industrials,Construction,Construction
+MOTISONS,Gems Jewellery And Watches,Consumer Discretionary,Consumer Durables,Consumer Durables
+ONIXSOLAR,Copper,Commodities,Metals & Mining,Non - Ferrous Metals
+INOXGREEN,Diversified Commercial Services,Services,Services,Commercial Services & Supplies
+STYLEBAAZA,Speciality Retail,Consumer Discretionary,Consumer Services,Retailing
+DECNGOLD,Precious Metals,Commodities,Metals & Mining,Non - Ferrous Metals
+INDOMIM,Industrial Products,Industrials,Capital Goods,Industrial Manufacturing
+NTPC,Power Generation,Utilities,Power,Power
+STUDDS,Auto Components & Equipments,Consumer Discretionary,Automobile and Auto Components,Auto Components
+KWIL,Dairy Products,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Food Products
+KAYNES,Industrial Products,Industrials,Capital Goods,Industrial Manufacturing
+BLACKBUCK,Transport Related Services,Services,Services,Transport Services
+PSPPROJECT,Civil Construction,Industrials,Construction,Construction
+BELRISE,Auto Components & Equipments,Consumer Discretionary,Automobile and Auto Components,Auto Components
+CUPID,Personal Care,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Personal Products
+AJMERA,Residential Commercial Projects,Consumer Discretionary,Realty,Realty
+CENTRALBK,Public Sector Bank,Financial Services,Financial Services,Banks
+INDUSTOWER,Telecom - Infrastructure,Telecommunication,Telecommunication,Telecom - Services
+PAISALO,Non Banking Financial Company (NBFC),Financial Services,Financial Services,Finance
+ARTEMISMED,Hospital,Healthcare,Healthcare,Healthcare Services
+TEXRAIL,Railway Wagons,Industrials,Capital Goods,Industrial Manufacturing
+QUESS,Diversified Commercial Services,Services,Services,Commercial Services & Supplies
+EDELALTS,Asset Management Company,Financial Services,Financial Services,Capital Markets
+MAXHEALTH,Hospital,Healthcare,Healthcare,Healthcare Services
+TIMKEN,Abrasives & Bearings,Industrials,Capital Goods,Industrial Products
+COCHINSHIP,Ship Building & Allied Services,Industrials,Capital Goods,Industrial Manufacturing
+CEATLTD,Tyres & Rubber Products,Consumer Discretionary,Automobile and Auto Components,Auto Components
+AHCL,Pharmaceuticals,Healthcare,Healthcare,Pharmaceuticals & Biotechnology
+BUILDPRO,Trading & Distributors,Services,Services,Commercial Services & Supplies
+MOBIKWIK,Financial Technology (Fintech),Financial Services,Financial Services,Financial Technology (Fintech)
+SUNTV,TV Broadcasting & Software Production,Consumer Discretionary,Media Entertainment & Publication,Entertainment
+BBL,Heavy Electrical Equipment,Industrials,Capital Goods,Electrical Equipment
+CMPDI,Consulting Services,Services,Services,Commercial Services & Supplies
+PRINCEPIPE,Plastic Products - Industrial,Industrials,Capital Goods,Industrial Products
+MVELECTRO,Industrial Products,Industrials,Capital Goods,Industrial Manufacturing
+HDFIRE,Industrial Products,Industrials,Capital Goods,Industrial Manufacturing
+SGFIN,Non Banking Financial Company (NBFC),Financial Services,Financial Services,Finance
+JUBLFOOD,Restaurants,Consumer Discretionary,Consumer Services,Leisure Services
+MAHABANK,Public Sector Bank,Financial Services,Financial Services,Banks
+SGMART,Trading - Metals,Commodities,Metals & Mining,Metals & Minerals Trading
+VEDPOWER,Power Generation,Utilities,Power,Power
+KIRLPNU,Compressors Pumps & Diesel Engines,Industrials,Capital Goods,Industrial Products
+ALICON,Auto Components & Equipments,Consumer Discretionary,Automobile and Auto Components,Auto Components
+EIEL,Water Supply & Management,Utilities,Utilities,Other Utilities
+MOMSBELIEF,Hospital,Healthcare,Healthcare,Healthcare Services
+POWERGRID,Power - Transmission,Utilities,Power,Power
+RGL,Gems Jewellery And Watches,Consumer Discretionary,Consumer Durables,Consumer Durables
+360ONE,Stockbroking & Allied,Financial Services,Financial Services,Capital Markets
+AIAENG,Castings & Forgings,Industrials,Capital Goods,Industrial Products
+JYOTICNC,Industrial Products,Industrials,Capital Goods,Industrial Manufacturing
+IKIO,Consumer Electronics,Consumer Discretionary,Consumer Durables,Consumer Durables
+HONASA,Personal Care,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Personal Products
+AGL,Logistics Solution Provider,Services,Services,Transport Services
+AVL,Speciality Retail,Consumer Discretionary,Consumer Services,Retailing
+FLUOROCHEM,Specialty Chemicals,Commodities,Chemicals,Chemicals & Petrochemicals
+HMAAGRO,Meat Products including Poultry,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Food Products
+VEEGALAND,Residential Commercial Projects,Consumer Discretionary,Realty,Realty
+AEROENTER,Iron & Steel Products,Industrials,Capital Goods,Industrial Products
+GLASSWALL,Other Construction Materials,Commodities,Construction Materials,Other Construction Materials
+GSPLTRANS,Gas Transmission/Marketing,Energy,Oil Gas & Consumable Fuels,Gas
+DOMS,Stationary,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Household Products
+PRESTIGE,Residential Commercial Projects,Consumer Discretionary,Realty,Realty
+SUZLON,Heavy Electrical Equipment,Industrials,Capital Goods,Electrical Equipment
+ICIL,Other Textile Products,Consumer Discretionary,Textiles,Textiles & Apparels
+PATANJALI,Edible Oil,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Agricultural Food & other Products
+YASHO,Specialty Chemicals,Commodities,Chemicals,Chemicals & Petrochemicals
+ATLANTAELE,Heavy Electrical Equipment,Industrials,Capital Goods,Electrical Equipment
+AADHARHFC,Housing Finance Company,Financial Services,Financial Services,Finance
+MOLBIO,Medical Equipment & Supplies,Healthcare,Healthcare,Healthcare Equipment & Supplies
+TATACAP,Non Banking Financial Company (NBFC),Financial Services,Financial Services,Finance
+MCLOUD,Computers - Software & Consulting,Information Technology,Information Technology,IT - Software
+SKYGOLD,Gems Jewellery And Watches,Consumer Discretionary,Consumer Durables,Consumer Durables
+SALZERELEC,Other Electrical Equipment,Industrials,Capital Goods,Electrical Equipment
+CAPILLARY,Software Products,Information Technology,Information Technology,IT - Software
+RACLGEAR,Auto Components & Equipments,Consumer Discretionary,Automobile and Auto Components,Auto Components
+CORONA,Pharmaceuticals,Healthcare,Healthcare,Pharmaceuticals & Biotechnology
+MANIPALHOS,Hospital,Healthcare,Healthcare,Healthcare Services
+NITINSPIN,Other Textile Products,Consumer Discretionary,Textiles,Textiles & Apparels
+BHARATCOAL,Coal,Energy,Oil Gas & Consumable Fuels,Consumable Fuels
+FUSION,Microfinance Institutions,Financial Services,Financial Services,Finance
+SOLARWORLD,Civil Construction,Industrials,Construction,Construction
+RPOWER,Power Generation,Utilities,Power,Power
+JYOTHYLAB,Household Products,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Household Products
+GESHIP,Shipping,Services,Services,Transport Services
+NORTHARC,Non Banking Financial Company (NBFC),Financial Services,Financial Services,Finance
+NIVABUPA,General Insurance,Financial Services,Financial Services,Insurance
+MCX,Exchange and Data Platform,Financial Services,Financial Services,Capital Markets
+ICICILIFE,Life Insurance,Financial Services,Financial Services,Insurance
+SOLARINDS,Explosives,Commodities,Chemicals,Chemicals & Petrochemicals
+VGUARD,Household Appliances,Consumer Discretionary,Consumer Durables,Consumer Durables
+SHRIPISTON,Auto Components & Equipments,Consumer Discretionary,Automobile and Auto Components,Auto Components
+SONA,Other Textile Products,Consumer Discretionary,Textiles,Textiles & Apparels
+WESTLIFE,Restaurants,Consumer Discretionary,Consumer Services,Leisure Services
+ECLERX,Business Process Outsourcing (BPO)/ Knowledge Process Outsourcing (KPO),Services,Services,Commercial Services & Supplies
+CENTURYPLY,Plywood Boards/ Laminates,Consumer Discretionary,Consumer Durables,Consumer Durables
+HIRECT,Industrial Products,Industrials,Capital Goods,Industrial Manufacturing
+POONAWALLA,Non Banking Financial Company (NBFC),Financial Services,Financial Services,Finance
+ALOKINDS,Other Textile Products,Consumer Discretionary,Textiles,Textiles & Apparels
+HCG,Hospital,Healthcare,Healthcare,Healthcare Services
+SIS,Other Consumer Services,Consumer Discretionary,Consumer Services,Other Consumer Services
+SSWL,Auto Components & Equipments,Consumer Discretionary,Automobile and Auto Components,Auto Components
+VINCOFE,Tea & Coffee,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Agricultural Food & other Products
+GMRAIRPORT,Airport & Airport services,Services,Services,Transport Infrastructure
+SAFARI,Plastic Products - Consumer,Consumer Discretionary,Consumer Durables,Consumer Durables
+SEDEMAC,Auto Components & Equipments,Consumer Discretionary,Automobile and Auto Components,Auto Components
+TI,Breweries & Distilleries,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Beverages
+SHUKRAMED,Pharmaceuticals,Healthcare,Healthcare,Pharmaceuticals & Biotechnology
+SANGHVIMOV,Diversified Commercial Services,Services,Services,Commercial Services & Supplies
+ENDURANCE,Auto Components & Equipments,Consumer Discretionary,Automobile and Auto Components,Auto Components
+AIIL,Non Banking Financial Company (NBFC),Financial Services,Financial Services,Finance
+MUKANDLTD,Iron & Steel Products,Industrials,Capital Goods,Industrial Products
+ACI,Specialty Chemicals,Commodities,Chemicals,Chemicals & Petrochemicals
+MARKOLINES,Civil Construction,Industrials,Construction,Construction
+MANOMAY,Other Textile Products,Consumer Discretionary,Textiles,Textiles & Apparels
+JKPAPER,Paper & Paper Products,Commodities,Forest Materials,Paper Forest & Jute Products
+GAJA,Asset Management Company,Financial Services,Financial Services,Capital Markets
+RIR,Other Electrical Equipment,Industrials,Capital Goods,Electrical Equipment
+GPPL,Port & Port services,Services,Services,Transport Infrastructure
+INOXINDIA,Other Industrial Products,Industrials,Capital Goods,Industrial Products
+ERIS,Pharmaceuticals,Healthcare,Healthcare,Pharmaceuticals & Biotechnology
+PREMIERENE,Other Electrical Equipment,Industrials,Capital Goods,Electrical Equipment
+KPEL,Power Generation,Utilities,Power,Power
+MPIMANIPAL,Financial Technology (Fintech),Financial Services,Financial Services,Financial Technology (Fintech)
+JAMNAAUTO,Auto Components & Equipments,Consumer Discretionary,Automobile and Auto Components,Auto Components
+KDDL,Gems Jewellery And Watches,Consumer Discretionary,Consumer Durables,Consumer Durables
+SCHNEIDER,Heavy Electrical Equipment,Industrials,Capital Goods,Electrical Equipment
+TURTLEMINT,Financial Technology (Fintech),Financial Services,Financial Services,Financial Technology (Fintech)
+VBL,Other Beverages,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Beverages
+ASTRAMICRO,Aerospace & Defense,Industrials,Capital Goods,Aerospace & Defense
+PHOENIXLTD,Residential Commercial Projects,Consumer Discretionary,Realty,Realty
+OLAELEC,2/3 Wheelers,Consumer Discretionary,Automobile and Auto Components,Automobiles
+COALINDIA,Coal,Energy,Oil Gas & Consumable Fuels,Consumable Fuels
+TRIVENI,Sugar,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Agricultural Food & other Products
+BANCOINDIA,Auto Components & Equipments,Consumer Discretionary,Automobile and Auto Components,Auto Components
+FISCHER,Medical Equipment & Supplies,Healthcare,Healthcare,Healthcare Equipment & Supplies
+PARASHLTH,Hospital,Healthcare,Healthcare,Healthcare Services
+SKFINDUS,Abrasives & Bearings,Industrials,Capital Goods,Industrial Products
+KINGFA,Plastic Products - Industrial,Industrials,Capital Goods,Industrial Products
+WEWORK,Diversified Commercial Services,Services,Services,Commercial Services & Supplies
+TECHM,Computers - Software & Consulting,Information Technology,Information Technology,IT - Software
+COFORGE,Computers - Software & Consulting,Information Technology,Information Technology,IT - Software
+SANDUMA,Iron & Steel,Commodities,Metals & Mining,Ferrous Metals
+KOLTEPATIL,Residential Commercial Projects,Consumer Discretionary,Realty,Realty
+ZAGGLE,IT Enabled Services,Information Technology,Information Technology,IT - Services
+MIIL,Residential Commercial Projects,Consumer Discretionary,Realty,Realty
+IGLSPIRITS,Breweries & Distilleries,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Beverages
+PIIND,Pesticides & Agrochemicals,Commodities,Chemicals,Fertilizers & Agrochemicals
+PTC,Power Trading,Utilities,Power,Power
+KISSHT,Other Financial Services,Financial Services,Financial Services,Finance
+REDTAPE,Footwear,Consumer Discretionary,Consumer Durables,Consumer Durables
+NAUKRI,Internet & Catalogue Retail,Consumer Discretionary,Consumer Services,Retailing
+TEJASNET,Telecom - Equipment & Accessories,Telecommunication,Telecommunication,Telecom - Equipment & Accessories
+ASTRAL,Plastic Products - Industrial,Industrials,Capital Goods,Industrial Products
+VIDYAWIRES,Aluminium Copper & Zinc Products,Industrials,Capital Goods,Industrial Products
+RHETAN,Iron & Steel Products,Industrials,Capital Goods,Industrial Products
+FEDFINA,Non Banking Financial Company (NBFC),Financial Services,Financial Services,Finance
+GALLANTT,Iron & Steel Products,Industrials,Capital Goods,Industrial Products
+NSLNISP,Iron & Steel,Commodities,Metals & Mining,Ferrous Metals
+EMIL,Diversified Retail,Consumer Discretionary,Consumer Services,Retailing
+HAPPYFORGE,Castings & Forgings,Industrials,Capital Goods,Industrial Products
+GERMAN,Iron & Steel Products,Industrials,Capital Goods,Industrial Products
+BAJAJCON,Personal Care,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Personal Products
+TATATECH,IT Enabled Services,Information Technology,Information Technology,IT - Services
+KRN,Other Industrial Products,Industrials,Capital Goods,Industrial Products
+JSWENERGY,Power Generation,Utilities,Power,Power
+RKFORGE,Auto Components & Equipments,Consumer Discretionary,Automobile and Auto Components,Auto Components
+OIL,Oil Exploration & Production,Energy,Oil Gas & Consumable Fuels,Oil
+ADVAIT,Other Electrical Equipment,Industrials,Capital Goods,Electrical Equipment
+MANIKA,Plastic Products - Industrial,Industrials,Capital Goods,Industrial Products
+EKC,Industrial Products,Industrials,Capital Goods,Industrial Manufacturing
+SAMBHV,Iron & Steel Products,Industrials,Capital Goods,Industrial Products
+MOIL,Industrial Minerals,Commodities,Metals & Mining,Minerals & Mining
+GNA,Auto Components & Equipments,Consumer Discretionary,Automobile and Auto Components,Auto Components
+TBOTEK,Tour Travel Related Services,Consumer Discretionary,Consumer Services,Leisure Services
+MARSONS,Heavy Electrical Equipment,Industrials,Capital Goods,Electrical Equipment
+AMAL,Specialty Chemicals,Commodities,Chemicals,Chemicals & Petrochemicals
+JAGRAN,Print Media,Consumer Discretionary,Media Entertainment & Publication,Media
+NUVAMA,Stockbroking & Allied,Financial Services,Financial Services,Capital Markets
+AURIONPRO,Computers - Software & Consulting,Information Technology,Information Technology,IT - Software
+TTKHLTCARE,Diversified,Diversified,Diversified,Diversified
+NITYAS,Gems Jewellery And Watches,Consumer Discretionary,Consumer Durables,Consumer Durables
+EXICOM,Heavy Electrical Equipment,Industrials,Capital Goods,Electrical Equipment
+UBL,Breweries & Distilleries,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Beverages
+JAINREC,Diversified Metals,Commodities,Metals & Mining,Diversified Metals
+TGVSL,Commodity Chemicals,Commodities,Chemicals,Chemicals & Petrochemicals
+LOTUSDEV,Residential Commercial Projects,Consumer Discretionary,Realty,Realty
+HYUNDAI,Passenger Cars & Utility Vehicles,Consumer Discretionary,Automobile and Auto Components,Automobiles
+MBAPL,Fertilizers,Commodities,Chemicals,Fertilizers & Agrochemicals
+EXCELSOFT,IT Enabled Services,Information Technology,Information Technology,IT - Services
+UJJIVANSFB,Other Bank,Financial Services,Financial Services,Banks
+VNL,Civil Construction,Industrials,Construction,Construction
+SFCTECH,Waste Management,Utilities,Utilities,Other Utilities
+JINDWORLD,Other Textile Products,Consumer Discretionary,Textiles,Textiles & Apparels
+INDIANB,Public Sector Bank,Financial Services,Financial Services,Banks
+REGAAL,Other Agricultural Products,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Agricultural Food & other Products
+WABAG,Water Supply & Management,Utilities,Utilities,Other Utilities
+PANAMAPET,Lubricants,Energy,Oil Gas & Consumable Fuels,Petroleum Products
+WEBELSOLAR,Other Electrical Equipment,Industrials,Capital Goods,Electrical Equipment
+BETA,Pharmaceuticals,Healthcare,Healthcare,Pharmaceuticals & Biotechnology
+KUSUMGAR,Other Textile Products,Consumer Discretionary,Textiles,Textiles & Apparels
+TRIVENIPT,Industrial Products,Industrials,Capital Goods,Industrial Manufacturing
+MILKYMIST,Dairy Products,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Food Products
+BCSSL,Iron & Steel Products,Industrials,Capital Goods,Industrial Products
+DEEPA,Gems Jewellery And Watches,Consumer Discretionary,Consumer Durables,Consumer Durables
+SHALPAINTS,Paints,Consumer Discretionary,Consumer Durables,Consumer Durables
+REDINGTON,Trading & Distributors,Services,Services,Commercial Services & Supplies
+GODREJPROP,Residential Commercial Projects,Consumer Discretionary,Realty,Realty
+VINATIORGA,Specialty Chemicals,Commodities,Chemicals,Chemicals & Petrochemicals
+ASTEC,Pesticides & Agrochemicals,Commodities,Chemicals,Fertilizers & Agrochemicals
+CMRGREEN,Aluminium Copper & Zinc Products,Industrials,Capital Goods,Industrial Products
+DBREALTY,Residential Commercial Projects,Consumer Discretionary,Realty,Realty
+IIFL,Non Banking Financial Company (NBFC),Financial Services,Financial Services,Finance
+ZOTA,Pharmaceuticals,Healthcare,Healthcare,Pharmaceuticals & Biotechnology
+ZYDUSWELL,Packaged Foods,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Food Products
+SRIT,IT Enabled Services,Information Technology,Information Technology,IT - Services
+APLLTD,Pharmaceuticals,Healthcare,Healthcare,Pharmaceuticals & Biotechnology
+PFC,Financial Institution,Financial Services,Financial Services,Finance
+AGARWALEYE,Hospital,Healthcare,Healthcare,Healthcare Services
+BLUSPRING,Diversified Commercial Services,Services,Services,Commercial Services & Supplies
+DEEPAKNTR,Specialty Chemicals,Commodities,Chemicals,Chemicals & Petrochemicals
+AYE,Non Banking Financial Company (NBFC),Financial Services,Financial Services,Finance
+CEINSYS,IT Enabled Services,Information Technology,Information Technology,IT - Services
+SAMMAANCAP,Housing Finance Company,Financial Services,Financial Services,Finance
+WAAREEENER,Other Electrical Equipment,Industrials,Capital Goods,Electrical Equipment
+SIGNATURE,Residential Commercial Projects,Consumer Discretionary,Realty,Realty
+FSL,Business Process Outsourcing (BPO)/ Knowledge Process Outsourcing (KPO),Services,Services,Commercial Services & Supplies
+CRYSTALCP,Pesticides & Agrochemicals,Commodities,Chemicals,Fertilizers & Agrochemicals
+ACE,Construction Vehicles,Industrials,Capital Goods,Agricultural Commercial & Construction Vehicles
+DIXON,Consumer Electronics,Consumer Discretionary,Consumer Durables,Consumer Durables
+JSWSTEEL,Iron & Steel,Commodities,Metals & Mining,Ferrous Metals
+SETL,Industrial Products,Industrials,Capital Goods,Industrial Manufacturing
+TEXINFRA,Diversified Commercial Services,Services,Services,Commercial Services & Supplies
+POWERICA,Heavy Electrical Equipment,Industrials,Capital Goods,Electrical Equipment
+AWFIS,Diversified Commercial Services,Services,Services,Commercial Services & Supplies
+BHARTIHEXA,Telecom - Cellular & Fixed line services,Telecommunication,Telecommunication,Telecom - Services
+HSCL,Carbon Black,Commodities,Chemicals,Chemicals & Petrochemicals
+IVALUE,Computers Hardware & Equipments,Information Technology,Information Technology,IT - Hardware
+SMARTWORKS,Diversified Commercial Services,Services,Services,Commercial Services & Supplies
+PERSISTENT,Computers - Software & Consulting,Information Technology,Information Technology,IT - Software
+APLAPOLLO,Iron & Steel Products,Industrials,Capital Goods,Industrial Products
+POWERINDIA,Heavy Electrical Equipment,Industrials,Capital Goods,Electrical Equipment
+HDBFS,Non Banking Financial Company (NBFC),Financial Services,Financial Services,Finance
+SYMBIOTEC,Pharmaceuticals,Healthcare,Healthcare,Pharmaceuticals & Biotechnology
+IVZSILVER,Mutual Fund Scheme,Financial Services,Financial Services,Capital Markets
+LEAPIND,Diversified Commercial Services,Services,Services,Commercial Services & Supplies
+MMTC,Trading & Distributors,Services,Services,Commercial Services & Supplies
+ANTELOPUS,Oil Exploration & Production,Energy,Oil Gas & Consumable Fuels,Oil
+DMART,Diversified Retail,Consumer Discretionary,Consumer Services,Retailing
+LUMAXTECH,Auto Components & Equipments,Consumer Discretionary,Automobile and Auto Components,Auto Components
+UTLSOLAR,Other Electrical Equipment,Industrials,Capital Goods,Electrical Equipment
+SHAKTIPUMP,Compressors Pumps & Diesel Engines,Industrials,Capital Goods,Industrial Products
+GOKEX,Garments & Apparels,Consumer Discretionary,Textiles,Textiles & Apparels
+QPOWER,Heavy Electrical Equipment,Industrials,Capital Goods,Electrical Equipment
+IREDA,Financial Institution,Financial Services,Financial Services,Finance
+KPRMILL,Other Textile Products,Consumer Discretionary,Textiles,Textiles & Apparels
+JIOFIN,Investment Company,Financial Services,Financial Services,Finance
+ENRIN,Heavy Electrical Equipment,Industrials,Capital Goods,Electrical Equipment
+FUSIONCX,Business Process Outsourcing (BPO)/ Knowledge Process Outsourcing (KPO),Services,Services,Commercial Services & Supplies
+DCAL,Pharmaceuticals,Healthcare,Healthcare,Pharmaceuticals & Biotechnology
+SPAL,Garments & Apparels,Consumer Discretionary,Textiles,Textiles & Apparels
+RSYSTEMS,IT Enabled Services,Information Technology,Information Technology,IT - Services
+HEROMOTORS,Auto Components & Equipments,Consumer Discretionary,Automobile and Auto Components,Auto Components
+SYNCOMF,Pharmaceuticals,Healthcare,Healthcare,Pharmaceuticals & Biotechnology
+SAGILITY,IT Enabled Services,Information Technology,Information Technology,IT - Services
+LOKESHMACH,Industrial Products,Industrials,Capital Goods,Industrial Manufacturing
+LT,Civil Construction,Industrials,Construction,Construction
+IRB,Civil Construction,Industrials,Construction,Construction
+ADVANCE,Pesticides & Agrochemicals,Commodities,Chemicals,Fertilizers & Agrochemicals
+63MOONS,Computers - Software & Consulting,Information Technology,Information Technology,IT - Software
+ITCHOTELS,Hotels & Resorts,Consumer Discretionary,Consumer Services,Leisure Services
+ENNATURE,Biotechnology,Healthcare,Healthcare,Pharmaceuticals & Biotechnology
+VENUSREM,Pharmaceuticals,Healthcare,Healthcare,Pharmaceuticals & Biotechnology
+SUDEEPPHRM,Specialty Chemicals,Commodities,Chemicals,Chemicals & Petrochemicals
+CIEINDIA,Auto Components & Equipments,Consumer Discretionary,Automobile and Auto Components,Auto Components
+PRASOLCHEM,Specialty Chemicals,Commodities,Chemicals,Chemicals & Petrochemicals
+AONESTEELS,Iron & Steel Products,Industrials,Capital Goods,Industrial Products
+COLPAL,Personal Care,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Personal Products
+AEGISVOPAK,Oil Storage & Transportation,Energy,Oil Gas & Consumable Fuels,Oil
+GRAVITA,Industrial Minerals,Commodities,Metals & Mining,Minerals & Mining
+SWIGGY,E-Retail/ E-Commerce,Consumer Discretionary,Consumer Services,Retailing
+VMM,Diversified Retail,Consumer Discretionary,Consumer Services,Retailing
+MVGJL,Gems Jewellery And Watches,Consumer Discretionary,Consumer Durables,Consumer Durables
+MANKIND,Pharmaceuticals,Healthcare,Healthcare,Pharmaceuticals & Biotechnology
+AMAGI,IT Enabled Services,Information Technology,Information Technology,IT - Services
+ACEVECTOR,E-Retail/ E-Commerce,Consumer Discretionary,Consumer Services,Retailing
+SIGMAADV,Aerospace & Defense,Industrials,Capital Goods,Aerospace & Defense
+LCCPROJECT,Civil Construction,Industrials,Construction,Construction
+DLF,Residential Commercial Projects,Consumer Discretionary,Realty,Realty
+UDS,Diversified Commercial Services,Services,Services,Commercial Services & Supplies
+EMCURE,Pharmaceuticals,Healthcare,Healthcare,Pharmaceuticals & Biotechnology
+RTNPOWER,Power Generation,Utilities,Power,Power
+BALAMINES,Specialty Chemicals,Commodities,Chemicals,Chemicals & Petrochemicals
+SAILIFE,Pharmaceuticals,Healthcare,Healthcare,Pharmaceuticals & Biotechnology
+KMCSHIL,Hospital,Healthcare,Healthcare,Healthcare Services
+RENUKA,Sugar,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Agricultural Food & other Products
+RENTOMOJO,Diversified Commercial Services,Services,Services,Commercial Services & Supplies
+ESDS,IT Enabled Services,Information Technology,Information Technology,IT - Services
+KSHINTL,Aluminium Copper & Zinc Products,Industrials,Capital Goods,Industrial Products
+KMEW,Dredging,Services,Services,Engineering Services
+FAZE3Q,Other Textile Products,Consumer Discretionary,Textiles,Textiles & Apparels
+TORNTPOWER,Integrated Power Utilities,Utilities,Power,Power
+KIRIINDUS,Dyes And Pigments,Commodities,Chemicals,Chemicals & Petrochemicals
+ARIS,Other Construction Materials,Commodities,Construction Materials,Other Construction Materials
+PETRONET,LPG/CNG/PNG/LNG Supplier,Energy,Oil Gas & Consumable Fuels,Gas
+WELENT,Civil Construction,Industrials,Construction,Construction
+SJVN,Power Generation,Utilities,Power,Power
+JMFINANCIL,Holding Company,Financial Services,Financial Services,Finance
+PFS,Non Banking Financial Company (NBFC),Financial Services,Financial Services,Finance
+CRAMC,Asset Management Company,Financial Services,Financial Services,Capital Markets
+SHRINGARMS,Gems Jewellery And Watches,Consumer Discretionary,Consumer Durables,Consumer Durables
+HBLENGINE,Other Industrial Products,Industrials,Capital Goods,Industrial Products
+KNRCON,Civil Construction,Industrials,Construction,Construction
+AUGMONT,Precious Metals,Commodities,Metals & Mining,Non - Ferrous Metals
+MAYURUNIQ,Leather And Leather Products,Consumer Discretionary,Consumer Durables,Consumer Durables
+PNBHOUSING,Housing Finance Company,Financial Services,Financial Services,Finance
+HUDCO,Financial Institution,Financial Services,Financial Services,Finance
+INDGN,Healthcare Research Analytics & Technology,Healthcare,Healthcare,Healthcare Services
+WANBURY,Pharmaceuticals,Healthcare,Healthcare,Pharmaceuticals & Biotechnology
+TALBROAUTO,Auto Components & Equipments,Consumer Discretionary,Automobile and Auto Components,Auto Components
+ADVENZYMES,Biotechnology,Healthcare,Healthcare,Pharmaceuticals & Biotechnology
+FIEMIND,Auto Components & Equipments,Consumer Discretionary,Automobile and Auto Components,Auto Components
+BONFIG,Industrial Products,Industrials,Capital Goods,Industrial Manufacturing
+SHANTIGOLD,Gems Jewellery And Watches,Consumer Discretionary,Consumer Durables,Consumer Durables
+NHPC,Power Generation,Utilities,Power,Power
+HEXT,Computers - Software & Consulting,Information Technology,Information Technology,IT - Software
+ZFCVINDIA,Auto Components & Equipments,Consumer Discretionary,Automobile and Auto Components,Auto Components
+JSWINFRA,Port & Port services,Services,Services,Transport Infrastructure
+NEPHROPLUS,Healthcare Service Provider,Healthcare,Healthcare,Healthcare Services
+CLEANMAX,Power Generation,Utilities,Power,Power
+OSWALPUMPS,Compressors Pumps & Diesel Engines,Industrials,Capital Goods,Industrial Products
+STEELXIND,Iron & Steel Products,Industrials,Capital Goods,Industrial Products
+SPECTRUM,Industrial Products,Industrials,Capital Goods,Industrial Manufacturing
+RPTECH,Computers Hardware & Equipments,Information Technology,Information Technology,IT - Hardware
+CSBBANK,Private Sector Bank,Financial Services,Financial Services,Banks
+ARSSBL,Stockbroking & Allied,Financial Services,Financial Services,Capital Markets
+QUADFUTURE,Cables - Electricals,Industrials,Capital Goods,Industrial Products
+SHREEJISPG,Shipping,Services,Services,Transport Services
+MANINFRA,Residential Commercial Projects,Consumer Discretionary,Realty,Realty
+IMFA,Ferro & Silica Manganese,Commodities,Metals & Mining,Ferrous Metals
+TIIL,Iron & Steel Products,Industrials,Capital Goods,Industrial Products
+BIOCON,Pharmaceuticals,Healthcare,Healthcare,Pharmaceuticals & Biotechnology
+RUBICON,Pharmaceuticals,Healthcare,Healthcare,Pharmaceuticals & Biotechnology
+JAYKAY,Aerospace & Defense,Industrials,Capital Goods,Aerospace & Defense
+BONDADA,Telecom - Infrastructure,Telecommunication,Telecommunication,Telecom - Services
+ELEVATE,Diversified Commercial Services,Services,Services,Commercial Services & Supplies
+POKARNA,Granites & Marbles,Consumer Discretionary,Consumer Durables,Consumer Durables
+SHADOWFAX,Logistics Solution Provider,Services,Services,Transport Services
+SBICARD,Non Banking Financial Company (NBFC),Financial Services,Financial Services,Finance
+ENTERO,Pharmacy Retail,Consumer Discretionary,Consumer Services,Retailing
+HUBTOWN,Residential Commercial Projects,Consumer Discretionary,Realty,Realty
+ACMESOLAR,Power Generation,Utilities,Power,Power
+ARCIL,Other Financial Services,Financial Services,Financial Services,Finance
+ABCAPITAL,Investment Company,Financial Services,Financial Services,Finance
+GNRL,Oil Exploration & Production,Energy,Oil Gas & Consumable Fuels,Oil
+THELEELA,Hotels & Resorts,Consumer Discretionary,Consumer Services,Leisure Services
+NACLIND,Pesticides & Agrochemicals,Commodities,Chemicals,Fertilizers & Agrochemicals
+FIVESTAR,Non Banking Financial Company (NBFC),Financial Services,Financial Services,Finance
+NETWORK18,Media & Entertainment,Consumer Discretionary,Media Entertainment & Publication,Entertainment
+EMMVEE,Other Electrical Equipment,Industrials,Capital Goods,Electrical Equipment
+EMBDL,Residential Commercial Projects,Consumer Discretionary,Realty,Realty
+CPPLUS,Industrial Products,Industrials,Capital Goods,Industrial Manufacturing
+IDEAFORGE,Aerospace & Defense,Industrials,Capital Goods,Aerospace & Defense
+YATHARTH,Hospital,Healthcare,Healthcare,Healthcare Services
+GARUDA,Residential Commercial Projects,Consumer Discretionary,Realty,Realty
+UTTAMSUGAR,Sugar,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Agricultural Food & other Products
+GHCLTEXTIL,Other Textile Products,Consumer Discretionary,Textiles,Textiles & Apparels
+PROTEAN,IT Enabled Services,Information Technology,Information Technology,IT - Services
+PICCADIL,Breweries & Distilleries,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Beverages
+RHIM,Electrodes & Refractories,Industrials,Capital Goods,Industrial Products
+JNPR,Power Generation,Utilities,Power,Power
+INNOVACAP,Pharmaceuticals,Healthcare,Healthcare,Pharmaceuticals & Biotechnology
+GRINDWELL,Abrasives & Bearings,Industrials,Capital Goods,Industrial Products
+FREDUN,Pharmaceuticals,Healthcare,Healthcare,Pharmaceuticals & Biotechnology
+AUBANK,Other Bank,Financial Services,Financial Services,Banks
+INDOCO,Pharmaceuticals,Healthcare,Healthcare,Pharmaceuticals & Biotechnology
+MOSCHIP,Computers Hardware & Equipments,Information Technology,Information Technology,IT - Hardware
+AFFLE,IT Enabled Services,Information Technology,Information Technology,IT - Services
+KAPSTON,Diversified Commercial Services,Services,Services,Commercial Services & Supplies
+SAIPARENT,Pharmaceuticals,Healthcare,Healthcare,Pharmaceuticals & Biotechnology
+TECHNOCRAF,Water Supply & Management,Utilities,Utilities,Other Utilities
+AZAD,Heavy Electrical Equipment,Industrials,Capital Goods,Electrical Equipment
+LTM,Computers - Software & Consulting,Information Technology,Information Technology,IT - Software
+DHANBANK,Private Sector Bank,Financial Services,Financial Services,Banks
+PITTIENG,Industrial Products,Industrials,Capital Goods,Industrial Manufacturing
+YESBANK,Private Sector Bank,Financial Services,Financial Services,Banks
+IIFLCAPS,Stockbroking & Allied,Financial Services,Financial Services,Capital Markets
+PARKHOSPS,Hospital,Healthcare,Healthcare,Healthcare Services
+JGCHEM,Commodity Chemicals,Commodities,Chemicals,Chemicals & Petrochemicals
+NESTLEIND,Packaged Foods,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Food Products
+URBANCO,E-Retail/ E-Commerce,Consumer Discretionary,Consumer Services,Retailing
+JINDRILL,Offshore Support Solution Drilling,Energy,Oil Gas & Consumable Fuels,Oil
+FORTIS,Hospital,Healthcare,Healthcare,Healthcare Services
+JPPOWER,Power Generation,Utilities,Power,Power
+TONBO,Aerospace & Defense,Industrials,Capital Goods,Aerospace & Defense
+RATNAMANI,Iron & Steel Products,Industrials,Capital Goods,Industrial Products
+BLEL,Iron & Steel Products,Industrials,Capital Goods,Industrial Products
+KIRLOSENG,Compressors Pumps & Diesel Engines,Industrials,Capital Goods,Industrial Products
+IRCTC,Tour Travel Related Services,Consumer Discretionary,Consumer Services,Leisure Services
+LTFOODS,Other Agricultural Products,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Agricultural Food & other Products
+MOTILALOFS,Stockbroking & Allied,Financial Services,Financial Services,Capital Markets
+BLSPOLY,Specialty Chemicals,Commodities,Chemicals,Chemicals & Petrochemicals
+SENORES,Pharmaceuticals,Healthcare,Healthcare,Pharmaceuticals & Biotechnology
+JWL,Railway Wagons,Industrials,Capital Goods,Industrial Manufacturing
+PWL,E-Learning,Consumer Discretionary,Consumer Services,Other Consumer Services
+CCL,Tea & Coffee,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Agricultural Food & other Products
+RBLBANK,Private Sector Bank,Financial Services,Financial Services,Banks
+HORIZONIND,Residential Commercial Projects,Consumer Discretionary,Realty,Realty
+M&MFIN,Non Banking Financial Company (NBFC),Financial Services,Financial Services,Finance
+GOKULAGRO,Edible Oil,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Agricultural Food & other Products
+ALGOQUANT,Stockbroking & Allied,Financial Services,Financial Services,Capital Markets
+MUFIN,Non Banking Financial Company (NBFC),Financial Services,Financial Services,Finance
+TITAGARH,Railway Wagons,Industrials,Capital Goods,Industrial Manufacturing
+GYFTR,Other Financial Services,Financial Services,Financial Services,Finance
+NTPCGREEN,Power Generation,Utilities,Power,Power
+PRICOLLTD,Auto Components & Equipments,Consumer Discretionary,Automobile and Auto Components,Auto Components
+AVANTEL,Aerospace & Defense,Industrials,Capital Goods,Aerospace & Defense
+FILATEX,Other Textile Products,Consumer Discretionary,Textiles,Textiles & Apparels
+BRIGADE,Residential Commercial Projects,Consumer Discretionary,Realty,Realty
+VISL,Iron & Steel,Commodities,Metals & Mining,Ferrous Metals
+ZETWERK,Industrial Products,Industrials,Capital Goods,Industrial Manufacturing
+JPL,Telecom - Cellular & Fixed line services,Telecommunication,Telecommunication,Telecom - Services
+LTTS,IT Enabled Services,Information Technology,Information Technology,IT - Services
+PVRINOX,Film Production Distribution & Exhibition,Consumer Discretionary,Media Entertainment & Publication,Entertainment
+MANINDS,Iron & Steel Products,Industrials,Capital Goods,Industrial Products
+MAXESTATES,Residential Commercial Projects,Consumer Discretionary,Realty,Realty
+NH,Hospital,Healthcare,Healthcare,Healthcare Services
+SSRETAIL,Speciality Retail,Consumer Discretionary,Consumer Services,Retailing
+NMDC,Industrial Minerals,Commodities,Metals & Mining,Minerals & Mining
+TRANSRAILL,Heavy Electrical Equipment,Industrials,Capital Goods,Electrical Equipment
+STLNETWORK,Other Telecom Services,Telecommunication,Telecommunication,Telecom - Services
+RPEL,Electrodes & Refractories,Industrials,Capital Goods,Industrial Products
+AKUMS,Pharmaceuticals,Healthcare,Healthcare,Pharmaceuticals & Biotechnology
+TVSHLTD,Investment Company,Financial Services,Financial Services,Finance
+APOLLOPIPE,Plastic Products - Industrial,Industrials,Capital Goods,Industrial Products
+SMSPHARMA,Pharmaceuticals,Healthcare,Healthcare,Pharmaceuticals & Biotechnology
+GROWW,Stockbroking & Allied,Financial Services,Financial Services,Capital Markets
+DCBBANK,Private Sector Bank,Financial Services,Financial Services,Banks
+AEROFLEX,Iron & Steel Products,Industrials,Capital Goods,Industrial Products
+BFUTILITIE,Road Assets - Toll Annuity Hybrid-Annuity,Services,Services,Transport Infrastructure
+SBILIFE,Life Insurance,Financial Services,Financial Services,Insurance
+VIKRAN,Civil Construction,Industrials,Construction,Construction
+SUMICHEM,Pesticides & Agrochemicals,Commodities,Chemicals,Fertilizers & Agrochemicals
+STEAMHOUSE,Industrial Gases,Commodities,Chemicals,Chemicals & Petrochemicals
+VIYASH,Pharmaceuticals,Healthcare,Healthcare,Pharmaceuticals & Biotechnology
+SWANCORP,Petrochemicals,Commodities,Chemicals,Chemicals & Petrochemicals
+CERA,Sanitary Ware,Consumer Discretionary,Consumer Durables,Consumer Durables
+WHIRLPOOL,Household Appliances,Consumer Discretionary,Consumer Durables,Consumer Durables
+PARAGMILK,Dairy Products,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Food Products
+JBMA,Auto Components & Equipments,Consumer Discretionary,Automobile and Auto Components,Auto Components
+ICRA,Ratings,Financial Services,Financial Services,Capital Markets
+IBULLSLTD,Diversified Commercial Services,Services,Services,Commercial Services & Supplies
+KAMDHENU,Iron & Steel Products,Industrials,Capital Goods,Industrial Products
+MEDIASSIST,Insurance Distributors,Financial Services,Financial Services,Insurance
+SWSOLAR,Civil Construction,Industrials,Construction,Construction
+AGIIL,Residential Commercial Projects,Consumer Discretionary,Realty,Realty
+POCL,Diversified Metals,Commodities,Metals & Mining,Diversified Metals
+VOGL,Oil Exploration & Production,Energy,Oil Gas & Consumable Fuels,Oil
+LGEINDIA,Household Appliances,Consumer Discretionary,Consumer Durables,Consumer Durables
+WAAREERTL,Other Electrical Equipment,Industrials,Capital Goods,Electrical Equipment
+CAPACITE,Civil Construction,Industrials,Construction,Construction
+PARACABLES,Cables - Electricals,Industrials,Capital Goods,Industrial Products
+NAVINFLUOR,Specialty Chemicals,Commodities,Chemicals,Chemicals & Petrochemicals
+INTERARCH,Civil Construction,Industrials,Construction,Construction
+TENNIND,Auto Components & Equipments,Consumer Discretionary,Automobile and Auto Components,Auto Components
+GVT&D,Heavy Electrical Equipment,Industrials,Capital Goods,Electrical Equipment
+REPCOHOME,Housing Finance Company,Financial Services,Financial Services,Finance
+JKCEMENT,Cement & Cement Products,Commodities,Construction Materials,Cement & Cement Products
+BAJAJELEC,Household Appliances,Consumer Discretionary,Consumer Durables,Consumer Durables
+DIVGIITTS,Auto Components & Equipments,Consumer Discretionary,Automobile and Auto Components,Auto Components
+KERNEX,Transport Related Services,Services,Services,Transport Services
+RISHABH,Other Electrical Equipment,Industrials,Capital Goods,Electrical Equipment
+TDPOWERSYS,Heavy Electrical Equipment,Industrials,Capital Goods,Electrical Equipment
+KROSS,Auto Components & Equipments,Consumer Discretionary,Automobile and Auto Components,Auto Components
+ABLBL,Speciality Retail,Consumer Discretionary,Consumer Services,Retailing
+KSCL,Other Agricultural Products,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Agricultural Food & other Products
+HTEL,Other Industrial Products,Industrials,Capital Goods,Industrial Products
+MMFL,Auto Components & Equipments,Consumer Discretionary,Automobile and Auto Components,Auto Components
+SWASTIKAIN,Civil Construction,Industrials,Construction,Construction
+MBEL,Civil Construction,Industrials,Construction,Construction
+VARMORA,Ceramics,Consumer Discretionary,Consumer Durables,Consumer Durables
+AVTNPL,Other Agricultural Products,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Agricultural Food & other Products
+ITDC,Hotels & Resorts,Consumer Discretionary,Consumer Services,Leisure Services
+LUMINO,Cables - Electricals,Industrials,Capital Goods,Industrial Products
+OPTIEMUS,Telecom - Equipment & Accessories,Telecommunication,Telecommunication,Telecom - Equipment & Accessories
+EUROPRATIK,Plywood Boards/ Laminates,Consumer Discretionary,Consumer Durables,Consumer Durables
+LLOYDSENGG,Industrial Products,Industrials,Capital Goods,Industrial Manufacturing
+SFL,Furniture Home Furnishing,Consumer Discretionary,Consumer Durables,Consumer Durables
+MAHACOAL,Coal,Energy,Oil Gas & Consumable Fuels,Consumable Fuels
+SENCO,Gems Jewellery And Watches,Consumer Discretionary,Consumer Durables,Consumer Durables
+LLOYDSENT,Trading - Metals,Commodities,Metals & Mining,Metals & Minerals Trading
+EPACK,Household Appliances,Consumer Discretionary,Consumer Durables,Consumer Durables
+DIACABS,Other Electrical Equipment,Industrials,Capital Goods,Electrical Equipment
+CMLL,Coal,Energy,Oil Gas & Consumable Fuels,Consumable Fuels
+TCS,Computers - Software & Consulting,Information Technology,Information Technology,IT - Software
+RELIGARE,Investment Company,Financial Services,Financial Services,Finance
+SPARC,Pharmaceuticals,Healthcare,Healthcare,Pharmaceuticals & Biotechnology
+ASKAUTOLTD,Auto Components & Equipments,Consumer Discretionary,Automobile and Auto Components,Auto Components
+LALPATHLAB,Healthcare Service Provider,Healthcare,Healthcare,Healthcare Services
+CARERATING,Ratings,Financial Services,Financial Services,Capital Markets
+VOEPL,Diversified consumer products,Consumer Discretionary,Consumer Durables,Consumer Durables
+DELTACORP,Amusement Parks/ Other Recreation,Consumer Discretionary,Consumer Services,Leisure Services
+PGEL,Consumer Electronics,Consumer Discretionary,Consumer Durables,Consumer Durables
+ORIENTCABL,Telecom - Equipment & Accessories,Telecommunication,Telecommunication,Telecom - Equipment & Accessories
+PANORAMA,Film Production Distribution & Exhibition,Consumer Discretionary,Media Entertainment & Publication,Entertainment
+SEIL,Education,Consumer Discretionary,Consumer Services,Other Consumer Services
+RAYMONDLSL,Other Textile Products,Consumer Discretionary,Textiles,Textiles & Apparels
+CCAVENUE,Financial Technology (Fintech),Financial Services,Financial Services,Financial Technology (Fintech)
+IKS,IT Enabled Services,Information Technology,Information Technology,IT - Services
+MGL,LPG/CNG/PNG/LNG Supplier,Energy,Oil Gas & Consumable Fuels,Gas
+BLUEJET,Pharmaceuticals,Healthcare,Healthcare,Pharmaceuticals & Biotechnology
+UNOMINDA,Auto Components & Equipments,Consumer Discretionary,Automobile and Auto Components,Auto Components
+CGCL,Non Banking Financial Company (NBFC),Financial Services,Financial Services,Finance
+LENSKART,Speciality Retail,Consumer Discretionary,Consumer Services,Retailing
+DCXINDIA,Aerospace & Defense,Industrials,Capital Goods,Aerospace & Defense
+KANOHAR,Heavy Electrical Equipment,Industrials,Capital Goods,Electrical Equipment
+FIRSTCRY,E-Retail/ E-Commerce,Consumer Discretionary,Consumer Services,Retailing
+ASIANTILES,Ceramics,Consumer Discretionary,Consumer Durables,Consumer Durables
+ADROITIND,Auto Components & Equipments,Consumer Discretionary,Automobile and Auto Components,Auto Components
+CYIENTDLM,Aerospace & Defense,Industrials,Capital Goods,Aerospace & Defense
+ORIENTTECH,IT Enabled Services,Information Technology,Information Technology,IT - Services
+VEEFIN,IT Enabled Services,Information Technology,Information Technology,IT - Services
+VAML,Aluminium,Commodities,Metals & Mining,Non - Ferrous Metals
+ANANTRAJ,Residential Commercial Projects,Consumer Discretionary,Realty,Realty
+IDEA,Telecom - Cellular & Fixed line services,Telecommunication,Telecommunication,Telecom - Services
+GANDHAR,Lubricants,Energy,Oil Gas & Consumable Fuels,Petroleum Products
+RSL,Iron & Steel Products,Industrials,Capital Goods,Industrial Products
+ONESOURCE,Pharmaceuticals,Healthcare,Healthcare,Pharmaceuticals & Biotechnology
+BLUESTONE,Gems Jewellery And Watches,Consumer Discretionary,Consumer Durables,Consumer Durables
+FRONTSP,Auto Components & Equipments,Consumer Discretionary,Automobile and Auto Components,Auto Components
+RATNAVEER,Iron & Steel Products,Industrials,Capital Goods,Industrial Products
+ELLEN,Industrial Gases,Commodities,Chemicals,Chemicals & Petrochemicals
+DWARKESH,Sugar,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Agricultural Food & other Products
+NBCC,Civil Construction,Industrials,Construction,Construction
+JSWHL,Investment Company,Financial Services,Financial Services,Finance
+PPLPHARMA,Pharmaceuticals,Healthcare,Healthcare,Pharmaceuticals & Biotechnology
+MEDANTA,Hospital,Healthcare,Healthcare,Healthcare Services
+TVSSRICHAK,Tyres & Rubber Products,Consumer Discretionary,Automobile and Auto Components,Auto Components
+ULTRACEMCO,Cement & Cement Products,Commodities,Construction Materials,Cement & Cement Products
+KEI,Cables - Electricals,Industrials,Capital Goods,Industrial Products
+CHOLAHLDNG,Investment Company,Financial Services,Financial Services,Finance
+SARDAEN,Iron & Steel,Commodities,Metals & Mining,Ferrous Metals
+TRITURBINE,Heavy Electrical Equipment,Industrials,Capital Goods,Electrical Equipment
+KENNAMET,Industrial Products,Industrials,Capital Goods,Industrial Manufacturing
+NETWEB,IT Enabled Services,Information Technology,Information Technology,IT - Services
+SUNSHINE,Film Production Distribution & Exhibition,Consumer Discretionary,Media Entertainment & Publication,Entertainment
+TAALTECH,IT Enabled Services,Information Technology,Information Technology,IT - Services
+EUREKAFORB,Household Appliances,Consumer Discretionary,Consumer Durables,Consumer Durables
+JARO,E-Learning,Consumer Discretionary,Consumer Services,Other Consumer Services
+AVADHSUGAR,Sugar,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Agricultural Food & other Products
+V2RETAIL,Speciality Retail,Consumer Discretionary,Consumer Services,Retailing
+PAGEIND,Garments & Apparels,Consumer Discretionary,Textiles,Textiles & Apparels
+KSL,Iron & Steel Products,Industrials,Capital Goods,Industrial Products
+GALAPREC,Industrial Products,Industrials,Capital Goods,Industrial Manufacturing
+TIMEX,Gems Jewellery And Watches,Consumer Discretionary,Consumer Durables,Consumer Durables
+AEQUS,Aerospace & Defense,Industrials,Capital Goods,Aerospace & Defense
+ARMANFIN,Non Banking Financial Company (NBFC),Financial Services,Financial Services,Finance
+RAYMONDREL,Residential Commercial Projects,Consumer Discretionary,Realty,Realty
+MANALIPETC,Petrochemicals,Commodities,Chemicals,Chemicals & Petrochemicals
+LASERPOWER,Cables - Electricals,Industrials,Capital Goods,Industrial Products
+AEROPLANE,Other Agricultural Products,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Agricultural Food & other Products
+SMT,Medical Equipment & Supplies,Healthcare,Healthcare,Healthcare Equipment & Supplies
+JSFB,Other Bank,Financial Services,Financial Services,Banks
+ADANIPORTS,Port & Port services,Services,Services,Transport Infrastructure
+TANLA,Software Products,Information Technology,Information Technology,IT - Software
+TINNARUBR,Rubber,Industrials,Capital Goods,Industrial Products
+CENTUM,Aerospace & Defense,Industrials,Capital Goods,Aerospace & Defense
+XTRANET,IT Enabled Services,Information Technology,Information Technology,IT - Services
+AVALON,Other Electrical Equipment,Industrials,Capital Goods,Electrical Equipment
+PNGSREVA,Gems Jewellery And Watches,Consumer Discretionary,Consumer Durables,Consumer Durables
+MUNJALAU,Auto Components & Equipments,Consumer Discretionary,Automobile and Auto Components,Auto Components
+VMART,Diversified Retail,Consumer Discretionary,Consumer Services,Retailing
+SBFC,Non Banking Financial Company (NBFC),Financial Services,Financial Services,Finance
+DAMCAPITAL,Stockbroking & Allied,Financial Services,Financial Services,Capital Markets
+LAURUSLABS,Pharmaceuticals,Healthcare,Healthcare,Pharmaceuticals & Biotechnology
+ARMEE,IT Enabled Services,Information Technology,Information Technology,IT - Services
+RESPONIND,Furniture Home Furnishing,Consumer Discretionary,Consumer Durables,Consumer Durables
+PGIL,Garments & Apparels,Consumer Discretionary,Textiles,Textiles & Apparels
+NPST,Financial Technology (Fintech),Financial Services,Financial Services,Financial Technology (Fintech)
+FERMENTA,Pharmaceuticals,Healthcare,Healthcare,Pharmaceuticals & Biotechnology
+TEAMLEASE,Diversified Commercial Services,Services,Services,Commercial Services & Supplies
+AARTIPHARM,Pharmaceuticals,Healthcare,Healthcare,Pharmaceuticals & Biotechnology
+BIKAJI,Packaged Foods,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Food Products
+SKYWAYS,Logistics Solution Provider,Services,Services,Transport Services
+KFINTECH,Depositories Clearing Houses and Other Intermediaries,Financial Services,Financial Services,Capital Markets
+EMAMILTD,Personal Care,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Personal Products
+OBEROIRLTY,Residential Commercial Projects,Consumer Discretionary,Realty,Realty
+APARINDS,Other Electrical Equipment,Industrials,Capital Goods,Electrical Equipment
+BSE,Exchange and Data Platform,Financial Services,Financial Services,Capital Markets
+LLOYDSME,Industrial Minerals,Commodities,Metals & Mining,Minerals & Mining
+ELECON,Heavy Electrical Equipment,Industrials,Capital Goods,Electrical Equipment
+BHAGERIA,Dyes And Pigments,Commodities,Chemicals,Chemicals & Petrochemicals
+RECLTD,Financial Institution,Financial Services,Financial Services,Finance
+HINDCOPPER,Copper,Commodities,Metals & Mining,Non - Ferrous Metals
+BLUECLOUDS,Software Products,Information Technology,Information Technology,IT - Software
+BALUFORGE,Castings & Forgings,Industrials,Capital Goods,Industrial Products
+RUNWALENTR,Residential Commercial Projects,Consumer Discretionary,Realty,Realty
+TIMETECHNO,Plastic Products - Industrial,Industrials,Capital Goods,Industrial Products
+GPIL,Iron & Steel Products,Industrials,Capital Goods,Industrial Products
+LANDMARK,Auto Dealer,Consumer Discretionary,Automobile and Auto Components,Automobiles
+ALKEM,Pharmaceuticals,Healthcare,Healthcare,Pharmaceuticals & Biotechnology
+PRANAV,Residential Commercial Projects,Consumer Discretionary,Realty,Realty
+BLKASHYAP,Civil Construction,Industrials,Construction,Construction
+CORDELIA,Tour Travel Related Services,Consumer Discretionary,Consumer Services,Leisure Services
+KEC,Civil Construction,Industrials,Construction,Construction
+XPROINDIA,Packaging,Industrials,Capital Goods,Industrial Products
+PERMAGN,Other Electrical Equipment,Industrials,Capital Goods,Electrical Equipment
+CONCORDBIO,Pharmaceuticals,Healthcare,Healthcare,Pharmaceuticals & Biotechnology
+IZMO,IT Enabled Services,Information Technology,Information Technology,IT - Services
+TCIEXP,Logistics Solution Provider,Services,Services,Transport Services
+EPACKPEB,Industrial Products,Industrials,Capital Goods,Industrial Manufacturing
+PACEDIGITK,Telecom - Infrastructure,Telecommunication,Telecommunication,Telecom - Services
+RAIN,Petrochemicals,Commodities,Chemicals,Chemicals & Petrochemicals
+MKJEWELS,Gems Jewellery And Watches,Consumer Discretionary,Consumer Durables,Consumer Durables
+GODAVARIB,Diversified FMCG,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Diversified FMCG
+MEESHO,E-Retail/ E-Commerce,Consumer Discretionary,Consumer Services,Retailing
+PENIND,Industrial Products,Industrials,Capital Goods,Industrial Manufacturing
+CDSL,Depositories Clearing Houses and Other Intermediaries,Financial Services,Financial Services,Capital Markets
+STALLION,Industrial Gases,Commodities,Chemicals,Chemicals & Petrochemicals
+GCSL,Other Capital Market related Services,Financial Services,Financial Services,Capital Markets
+IGIL,Diversified Commercial Services,Services,Services,Commercial Services & Supplies
+GSPCROP,Pesticides & Agrochemicals,Commodities,Chemicals,Fertilizers & Agrochemicals
+MACPOWER,Industrial Products,Industrials,Capital Goods,Industrial Manufacturing
+GENUSPOWER,Other Electrical Equipment,Industrials,Capital Goods,Electrical Equipment
+PASHUPATI,Other Textile Products,Consumer Discretionary,Textiles,Textiles & Apparels
+ARFIN,Aluminium,Commodities,Metals & Mining,Non - Ferrous Metals
+CELLO,Houseware,Consumer Discretionary,Consumer Durables,Consumer Durables
+SASKEN,IT Enabled Services,Information Technology,Information Technology,IT - Services
+SOBHA,Residential Commercial Projects,Consumer Discretionary,Realty,Realty
+REFEX,Waste Management,Utilities,Utilities,Other Utilities
+SAMHI,Hotels & Resorts,Consumer Discretionary,Consumer Services,Leisure Services
+MINDACORP,Auto Components & Equipments,Consumer Discretionary,Automobile and Auto Components,Auto Components
+PREMEXPLN,Explosives,Commodities,Chemicals,Chemicals & Petrochemicals
+POLYMED,Medical Equipment & Supplies,Healthcare,Healthcare,Healthcare Equipment & Supplies
+CANHLIFE,Life Insurance,Financial Services,Financial Services,Insurance
+DHANUKA,Pesticides & Agrochemicals,Commodities,Chemicals,Fertilizers & Agrochemicals
+INDOTECH,Heavy Electrical Equipment,Industrials,Capital Goods,Electrical Equipment
+COMSYN,Packaging,Industrials,Capital Goods,Industrial Products
+SHANKESH,Gems Jewellery And Watches,Consumer Discretionary,Consumer Durables,Consumer Durables
+PLATIND,Specialty Chemicals,Commodities,Chemicals,Chemicals & Petrochemicals
+ABFRL,Speciality Retail,Consumer Discretionary,Consumer Services,Retailing
+KIRLOSBROS,Compressors Pumps & Diesel Engines,Industrials,Capital Goods,Industrial Products
+JSLL,Wellness,Consumer Discretionary,Consumer Services,Leisure Services
+DHOOTTRANS,Auto Components & Equipments,Consumer Discretionary,Automobile and Auto Components,Auto Components
+PNGJL,Gems Jewellery And Watches,Consumer Discretionary,Consumer Durables,Consumer Durables
+ICICIAMC,Asset Management Company,Financial Services,Financial Services,Capital Markets
+APEX,Seafood,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Food Products
+INDIASHLTR,Housing Finance Company,Financial Services,Financial Services,Finance
+KRISHANA,Fertilizers,Commodities,Chemicals,Fertilizers & Agrochemicals
+ANTHEM,Biotechnology,Healthcare,Healthcare,Pharmaceuticals & Biotechnology
+COHANCE,Pharmaceuticals,Healthcare,Healthcare,Pharmaceuticals & Biotechnology
+ABBOTINDIA,Pharmaceuticals,Healthcare,Healthcare,Pharmaceuticals & Biotechnology
+RAMKY,Civil Construction,Industrials,Construction,Construction
+WELCORP,Iron & Steel Products,Industrials,Capital Goods,Industrial Products
+SALSTEEL,Sponge Iron,Commodities,Metals & Mining,Ferrous Metals
+AHLUCONT,Civil Construction,Industrials,Construction,Construction
+RPGLIFE,Pharmaceuticals,Healthcare,Healthcare,Pharmaceuticals & Biotechnology
+TVSSCS,Logistics Solution Provider,Services,Services,Transport Services
+PCJEWELLER,Gems Jewellery And Watches,Consumer Discretionary,Consumer Durables,Consumer Durables
+DATAMATICS,IT Enabled Services,Information Technology,Information Technology,IT - Services
+YATRA,Tour Travel Related Services,Consumer Discretionary,Consumer Services,Leisure Services
+SHIPROCKET,Logistics Solution Provider,Services,Services,Transport Services
+CROMPTON,Household Appliances,Consumer Discretionary,Consumer Durables,Consumer Durables
+BLS,Tour Travel Related Services,Consumer Discretionary,Consumer Services,Leisure Services
+ICICIGI,General Insurance,Financial Services,Financial Services,Insurance
+LCL,Industrial Products,Industrials,Capital Goods,Industrial Manufacturing
+SBIFUNDS,Asset Management Company,Financial Services,Financial Services,Capital Markets
+CEIGALL,Civil Construction,Industrials,Construction,Construction
+DEEDEV,Industrial Products,Industrials,Capital Goods,Industrial Manufacturing
+PTCIL,Castings & Forgings,Industrials,Capital Goods,Industrial Products
+JUSTDIAL,Internet & Catalogue Retail,Consumer Discretionary,Consumer Services,Retailing
+JASH,Industrial Products,Industrials,Capital Goods,Industrial Manufacturing
+GRANULES,Pharmaceuticals,Healthcare,Healthcare,Pharmaceuticals & Biotechnology
+GKSL,Hospital,Healthcare,Healthcare,Healthcare Services
+JSWCEMENT,Cement & Cement Products,Commodities,Construction Materials,Cement & Cement Products
+JKLAKSHMI,Cement & Cement Products,Commodities,Construction Materials,Cement & Cement Products
+THYROCARE,Healthcare Service Provider,Healthcare,Healthcare,Healthcare Services
+FRACTAL,Computers - Software & Consulting,Information Technology,Information Technology,IT - Software
+TMCV,Commercial Vehicles,Industrials,Capital Goods,Agricultural Commercial & Construction Vehicles
+LTF,Investment Company,Financial Services,Financial Services,Finance
+GLOBUSSPR,Breweries & Distilleries,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Beverages
+PFOCUS,Media & Entertainment,Consumer Discretionary,Media Entertainment & Publication,Entertainment
+IOLCP,Pharmaceuticals,Healthcare,Healthcare,Pharmaceuticals & Biotechnology
+EDELWEISS,Holding Company,Financial Services,Financial Services,Finance
+SHILPAMED,Pharmaceuticals,Healthcare,Healthcare,Pharmaceuticals & Biotechnology
+KITEX,Garments & Apparels,Consumer Discretionary,Textiles,Textiles & Apparels
+KNACK,Packaging,Industrials,Capital Goods,Industrial Products
+GUJTHEM,Pharmaceuticals,Healthcare,Healthcare,Pharmaceuticals & Biotechnology
+VOLTAMP,Heavy Electrical Equipment,Industrials,Capital Goods,Electrical Equipment
+AFCONS,Civil Construction,Industrials,Construction,Construction
+BOROLTD,Houseware,Consumer Discretionary,Consumer Durables,Consumer Durables
+ATHERENERG,2/3 Wheelers,Consumer Discretionary,Automobile and Auto Components,Automobiles
+UNIMECH,Aerospace & Defense,Industrials,Capital Goods,Aerospace & Defense
+VIMTALABS,Healthcare Research Analytics & Technology,Healthcare,Healthcare,Healthcare Services
+VADILALIND,Dairy Products,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Food Products
+BAYERCROP,Pesticides & Agrochemicals,Commodities,Chemicals,Fertilizers & Agrochemicals
+NELCAST,Castings & Forgings,Industrials,Capital Goods,Industrial Products
+VAIBHAVGBL,Gems Jewellery And Watches,Consumer Discretionary,Consumer Durables,Consumer Durables
+KRISHNADEF,Aerospace & Defense,Industrials,Capital Goods,Aerospace & Defense
+AJAXENGG,Construction Vehicles,Industrials,Capital Goods,Agricultural Commercial & Construction Vehicles
+TARIL,Heavy Electrical Equipment,Industrials,Capital Goods,Electrical Equipment
+EBGNG,Computers Hardware & Equipments,Information Technology,Information Technology,IT - Hardware
+QUICKHEAL,Software Products,Information Technology,Information Technology,IT - Software
+FEDDERSHOL,Non Banking Financial Company (NBFC),Financial Services,Financial Services,Finance
+SUNTECK,Residential Commercial Projects,Consumer Discretionary,Realty,Realty
+DSSL,IT Enabled Services,Information Technology,Information Technology,IT - Services
+UTKARSHBNK,Other Bank,Financial Services,Financial Services,Banks
+PATELENG,Civil Construction,Industrials,Construction,Construction
+MONEYVIEW,Financial Technology (Fintech),Financial Services,Financial Services,Financial Technology (Fintech)
+GEOJITFSL,Stockbroking & Allied,Financial Services,Financial Services,Capital Markets
+PIRAMALFIN,Non Banking Financial Company (NBFC),Financial Services,Financial Services,Finance
+SANATHAN,Other Textile Products,Consumer Discretionary,Textiles,Textiles & Apparels
+PAUSHAKLTD,Specialty Chemicals,Commodities,Chemicals,Chemicals & Petrochemicals
+THANGAMAYL,Gems Jewellery And Watches,Consumer Discretionary,Consumer Durables,Consumer Durables
+ARDEE,Diversified Metals,Commodities,Metals & Mining,Diversified Metals
+KHAZANCHI,Gems Jewellery And Watches,Consumer Discretionary,Consumer Durables,Consumer Durables
+ASHOKA,Civil Construction,Industrials,Construction,Construction
+BAJAJFINSV,Holding Company,Financial Services,Financial Services,Finance
+ADANIPOWER,Power Generation,Utilities,Power,Power
+RRKABEL,Cables - Electricals,Industrials,Capital Goods,Industrial Products
+SHOPERSTOP,Diversified Retail,Consumer Discretionary,Consumer Services,Retailing
+MUTHOOTFIN,Non Banking Financial Company (NBFC),Financial Services,Financial Services,Finance
+JLHL,Hospital,Healthcare,Healthcare,Healthcare Services
+FORCEMOT,Passenger Cars & Utility Vehicles,Consumer Discretionary,Automobile and Auto Components,Automobiles
+IXIGO,Tour Travel Related Services,Consumer Discretionary,Consumer Services,Leisure Services
+ROSSTECH,Aerospace & Defense,Industrials,Capital Goods,Aerospace & Defense
+TEMPSENS,Industrial Products,Industrials,Capital Goods,Industrial Manufacturing
+SANOFICONR,Pharmaceuticals,Healthcare,Healthcare,Pharmaceuticals & Biotechnology
+VIKRAMSOLR,Other Electrical Equipment,Industrials,Capital Goods,Electrical Equipment
