@@ -1,0 +1,535 @@
+symbol,scan_type,scan_flag,rs,rs_prev_week,change_in_rank,rs_flag,fno_flag,close_sma_200_flag,52w_high_flag,macro_economic_sector,sector,industry,basic_industry
+ABB,L,false,89.0,63.0,26.0,true,true,true,true,Industrials,Capital Goods,Electrical Equipment,Heavy Electrical Equipment
+AEGISLOG,L,false,80.0,8.0,72.0,true,false,true,true,Energy,Oil Gas & Consumable Fuels,Gas,Trading - Gas
+ALEMBICLTD,L,true,73.0,86.0,-13.0,false,false,true,true,Consumer Discretionary,Realty,Realty,Residential Commercial Projects
+APOLLOHOSP,L,false,90.0,96.0,-6.0,true,true,true,true,Healthcare,Healthcare,Healthcare Services,Hospital
+ASHOKLEY,L,true,32.0,81.0,-49.0,false,true,false,false,Industrials,Capital Goods,Agricultural Commercial & Construction Vehicles,Commercial Vehicles
+ASIANPAINT,L,false,80.0,83.0,-3.0,true,true,true,true,Consumer Discretionary,Consumer Durables,Consumer Durables,Paints
+AUROPHARMA,L,false,91.0,89.0,2.0,true,true,true,true,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
+BAJAJHLDNG,L,true,95.0,56.0,39.0,true,false,true,true,Financial Services,Financial Services,Finance,Holding Company
+TIINDIA,L,true,52.0,58.0,-6.0,false,true,true,false,,,,
+BAJFINANCE,L,false,85.0,95.0,-10.0,true,true,true,true,Financial Services,Financial Services,Finance,Non Banking Financial Company (NBFC)
+ANGELONE,L,true,98.0,90.0,8.0,true,true,true,true,Financial Services,Financial Services,Capital Markets,Stockbroking & Allied
+BALKRISIND,L,true,64.0,80.0,-16.0,false,false,true,true,Consumer Discretionary,Automobile and Auto Components,Auto Components,Tyres & Rubber Products
+BALMLAWRIE,L,true,55.0,64.0,-9.0,false,false,true,true,Diversified,Diversified,Diversified,Diversified
+BALRAMCHIN,L,true,44.0,22.0,22.0,false,false,true,true,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Agricultural Food & other Products,Sugar
+BASF,L,false,76.0,15.0,61.0,true,false,false,true,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals
+BBTC,L,true,56.0,69.0,-13.0,false,false,false,false,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Food Products,Packaged Foods
+BEL,L,false,84.0,80.0,4.0,true,true,true,true,Industrials,Capital Goods,Aerospace & Defense,Aerospace & Defense
+BEML,L,true,78.0,62.0,16.0,true,false,true,true,Industrials,Capital Goods,Agricultural Commercial & Construction Vehicles,Construction Vehicles
+HDFCLIFE,L,false,84.0,84.0,0.0,true,true,false,true,Financial Services,Financial Services,Insurance,Life Insurance
+MAZDOCK,L,false,75.0,16.0,59.0,true,true,false,false,,,,
+BOMDYEING,L,true,63.0,74.0,-11.0,false,false,true,false,Consumer Discretionary,Textiles,Textiles & Apparels,Other Textile Products
+CANFINHOME,L,false,82.0,76.0,6.0,true,false,true,true,Financial Services,Financial Services,Finance,Housing Finance Company
+GRAPHITE,L,false,89.0,58.0,31.0,true,false,true,true,Industrials,Capital Goods,Industrial Products,Electrodes & Refractories
+ABREL,L,true,95.0,77.0,18.0,true,false,true,true,Consumer Discretionary,Realty,Realty,Residential Commercial Projects
+EXIDEIND,L,true,54.0,89.0,-35.0,false,false,true,true,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments
+COROMANDEL,L,true,69.0,81.0,-12.0,false,true,true,true,Commodities,Chemicals,Fertilizers & Agrochemicals,Fertilizers
+DALMIASUG,L,true,56.0,45.0,11.0,false,false,true,true,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Agricultural Food & other Products,Sugar
+DEEPAKFERT,L,true,99.0,91.0,8.0,true,false,true,true,Commodities,Chemicals,Chemicals & Petrochemicals,Commodity Chemicals
+DHAMPURSUG,L,true,76.0,16.0,60.0,true,false,true,true,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Agricultural Food & other Products,Sugar
+EICHERMOT,L,false,89.0,93.0,-4.0,true,true,true,true,Consumer Discretionary,Automobile and Auto Components,Automobiles,2/3 Wheelers
+EIHOTEL,L,true,97.0,85.0,12.0,true,false,true,true,Consumer Discretionary,Consumer Services,Leisure Services,Hotels & Resorts
+ORCHPHARMA,L,true,92.0,75.0,17.0,true,false,true,true,,,,
+PGHL,L,true,46.0,78.0,-32.0,false,false,true,true,,,,
+ESCORTS,L,false,79.0,16.0,63.0,true,false,false,false,Industrials,Capital Goods,Agricultural Commercial & Construction Vehicles,Tractors
+SUBEXLTD,L,true,85.0,55.0,30.0,true,false,true,true,,,,
+EPL,L,true,60.0,45.0,15.0,false,false,true,true,Industrials,Capital Goods,Industrial Products,Packaging
+FACT,L,true,48.0,71.0,-23.0,false,false,true,true,Commodities,Chemicals,Fertilizers & Agrochemicals,Fertilizers
+SCHAEFFLER,L,true,75.0,50.0,25.0,true,false,true,true,,,,
+ZENSARTECH,L,true,55.0,45.0,10.0,false,false,false,true,,,,
+GABRIEL,L,true,52.0,56.0,-4.0,false,false,true,true,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments
+GHCL,L,true,66.0,86.0,-20.0,false,false,true,true,Commodities,Chemicals,Chemicals & Petrochemicals,Commodity Chemicals
+APOLLO,L,true,60.0,39.0,21.0,false,false,true,true,Industrials,Capital Goods,Aerospace & Defense,Aerospace & Defense
+GLAXO,L,true,97.0,77.0,20.0,true,false,true,true,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
+AMBER,L,true,58.0,79.0,-21.0,false,true,true,true,Consumer Discretionary,Consumer Durables,Consumer Durables,Household Appliances
+GLAND,L,false,85.0,85.0,0.0,true,false,true,true,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
+KANSAINER,L,true,29.0,64.0,-35.0,false,false,true,true,,,,
+GREAVESCOT,L,true,100.0,98.0,2.0,true,false,true,true,Industrials,Capital Goods,Industrial Products,Compressors Pumps & Diesel Engines
+MARINE,L,true,55.0,48.0,7.0,false,false,true,true,,,,
+HDFCBANK,L,false,99.0,98.0,1.0,true,true,true,true,Financial Services,Financial Services,Banks,Private Sector Bank
+HEGAM,L,true,87.0,84.0,3.0,true,false,true,true,Industrials,Capital Goods,Industrial Products,Electrodes & Refractories
+HIMATSEIDE,L,true,65.0,42.0,23.0,false,false,false,false,Consumer Discretionary,Textiles,Textiles & Apparels,Other Textile Products
+HINDUNILVR,L,false,90.0,86.0,4.0,true,true,true,true,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Diversified FMCG,Diversified FMCG
+HINDOILEXP,L,true,99.0,96.0,3.0,true,false,true,true,Energy,Oil Gas & Consumable Fuels,Oil,Oil Exploration & Production
+ASTERDM,L,true,73.0,94.0,-21.0,false,false,true,true,Healthcare,Healthcare,Healthcare Services,Hospital
+INDHOTEL,L,false,80.0,91.0,-11.0,true,true,true,true,Consumer Discretionary,Consumer Services,Leisure Services,Hotels & Resorts
+INDIACEM,L,true,11.0,41.0,-30.0,false,false,false,false,Commodities,Construction Materials,Cement & Cement Products,Cement & Cement Products
+GMMPFAUDLR,L,true,85.0,30.0,55.0,true,false,true,true,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products
+TARC,L,true,83.0,44.0,39.0,true,false,false,false,,,,
+TATAINVEST,L,false,81.0,59.0,22.0,true,false,true,true,,,,
+LINDEINDIA,L,true,43.0,94.0,-51.0,false,false,true,true,,,,
+BECTORFOOD,L,true,62.0,80.0,-18.0,false,false,true,true,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Food Products,Packaged Foods
+ITC,L,false,83.0,96.0,-13.0,true,true,true,true,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Diversified FMCG,Diversified FMCG
+ITI,L,true,55.0,91.0,-36.0,false,false,true,true,Telecommunication,Telecommunication,Telecom - Equipment & Accessories,Telecom - Equipment & Accessories
+JAYBARMARU,L,true,82.0,68.0,14.0,true,false,true,false,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments
+JYOTISTRUC,L,true,87.0,87.0,0.0,true,false,true,true,,,,
+KAJARIACER,L,false,77.0,66.0,11.0,true,false,true,true,,,,
+KARURVYSYA,L,true,25.0,76.0,-51.0,false,true,true,true,,,,
+KOPRAN,L,true,81.0,49.0,32.0,true,false,true,true,,,,
+KOTAKBANK,L,false,97.0,95.0,2.0,true,true,true,true,,,,
+TRENT,L,false,92.0,92.0,0.0,true,true,true,true,,,,
+LICHSGFIN,L,true,93.0,96.0,-3.0,true,true,true,true,,,,
+IRFC,L,true,56.0,73.0,-17.0,false,true,false,false,Financial Services,Financial Services,Finance,Financial Institution
+M&M,L,false,97.0,99.0,-2.0,true,true,true,true,,,,
+RAMCOCEM,L,true,64.0,66.0,-2.0,false,false,false,false,,,,
+INDIGOPNTS,L,false,94.0,19.0,75.0,true,false,true,true,Consumer Discretionary,Consumer Durables,Consumer Durables,Paints
+MFSL,L,true,83.0,83.0,0.0,true,true,true,true,,,,
+BDL,L,true,76.0,32.0,44.0,true,true,false,true,Industrials,Capital Goods,Aerospace & Defense,Aerospace & Defense
+BOSCHLTD,L,false,76.0,79.0,-3.0,true,true,true,true,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments
+MRF,L,false,95.0,92.0,3.0,true,false,true,true,,,,
+MTNL,L,true,39.0,37.0,2.0,false,false,false,false,,,,
+HAL,L,false,86.0,36.0,50.0,true,true,true,true,Industrials,Capital Goods,Aerospace & Defense,Aerospace & Defense
+NCC,L,true,58.0,73.0,-15.0,false,false,true,true,,,,
+NEULANDLAB,L,false,85.0,60.0,25.0,true,false,true,true,,,,
+NILKAMAL,L,true,48.0,81.0,-33.0,false,false,true,true,,,,
+ORIENTHOT,L,true,82.0,91.0,-9.0,true,false,true,true,,,,
+HUHTAMAKI,L,true,67.0,26.0,41.0,false,false,true,true,Industrials,Capital Goods,Industrial Products,Packaging
+LEMONTREE,L,false,82.0,88.0,-6.0,true,false,true,true,,,,
+POLYPLEX,L,true,75.0,38.0,37.0,true,false,true,true,,,,
+MTARTECH,L,false,85.0,5.0,80.0,true,false,true,true,,,,
+JUBLINGREA,L,false,75.0,7.0,68.0,true,false,true,true,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals
+EASEMYTRIP,L,true,37.0,58.0,-21.0,false,false,true,false,Consumer Discretionary,Consumer Services,Leisure Services,Tour Travel Related Services
+ANURAS,L,false,98.0,91.0,7.0,true,false,true,true,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals
+CRAFTSMAN,L,true,92.0,66.0,26.0,true,false,true,true,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments
+RAYMOND,L,true,82.0,66.0,16.0,true,false,true,true,,,,
+HITECH,L,true,61.0,97.0,-36.0,false,false,true,true,Industrials,Capital Goods,Industrial Products,Iron & Steel Products
+KALYANKJIL,L,true,99.0,97.0,2.0,true,true,true,true,,,,
+ORIENTELEC,L,true,27.0,64.0,-37.0,false,false,true,true,,,,
+NAZARA,L,true,13.0,42.0,-29.0,false,false,true,true,,,,
+SBIN,L,false,98.0,98.0,0.0,true,true,true,true,,,,
+SIMPLEXINF,L,true,70.0,70.0,0.0,false,false,true,true,,,,
+LODHA,L,true,81.0,94.0,-13.0,true,true,true,true,,,,
+SRF,L,false,86.0,71.0,15.0,true,true,true,true,,,,
+SUNDARMFIN,L,true,57.0,74.0,-17.0,false,false,false,true,,,,
+SUNPHARMA,L,false,85.0,72.0,13.0,true,true,true,true,,,,
+TATACHEM,L,true,81.0,69.0,12.0,true,false,true,true,,,,
+TATACONSUM,L,false,78.0,98.0,-20.0,true,true,true,true,,,,
+BBOX,L,true,87.0,52.0,35.0,true,false,true,true,Information Technology,Information Technology,IT - Services,IT Enabled Services
+TFCILTD,L,false,82.0,77.0,5.0,true,false,true,true,,,,
+THOMASCOOK,L,true,99.0,99.0,0.0,true,false,true,true,,,,
+TORNTPHARM,L,false,88.0,61.0,27.0,true,true,true,true,,,,
+TTKPRESTIG,L,true,19.0,37.0,-18.0,false,false,true,false,,,,
+ADANIGREEN,L,true,3.0,76.0,-73.0,false,true,true,true,Utilities,Power,Power,Power Generation
+VOLTAS,L,true,89.0,97.0,-8.0,true,true,true,true,,,,
+FINEORG,L,true,95.0,79.0,16.0,true,false,true,true,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals
+HATSUN,L,true,78.0,60.0,18.0,true,false,true,true,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Food Products,Dairy Products
+NAVA,L,true,62.0,83.0,-21.0,false,false,true,true,,,,
+EIMCOELECO,L,true,91.0,73.0,18.0,true,false,true,true,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products
+MARICO,L,false,80.0,97.0,-17.0,true,true,true,true,,,,
+SANGAMIND,L,true,92.0,88.0,4.0,true,false,true,true,,,,
+MOTHERSON,L,true,67.0,68.0,-1.0,false,true,true,true,,,,
+AARTIDRUGS,L,true,71.0,92.0,-21.0,false,false,true,true,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
+DYNAMATECH,L,true,91.0,58.0,33.0,true,false,true,true,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products
+SBCL,L,true,66.0,34.0,32.0,false,false,true,true,,,,
+BANKBARODA,L,false,94.0,97.0,-3.0,true,true,true,true,Financial Services,Financial Services,Banks,Public Sector Bank
+SONACOMS,L,false,80.0,75.0,5.0,true,true,true,true,,,,
+SHYAMMETL,L,true,83.0,76.0,7.0,true,false,true,true,,,,
+SKMEGGPROD,L,true,58.0,67.0,-9.0,false,false,true,false,,,,
+BANKINDIA,L,true,98.0,98.0,0.0,true,true,true,true,Financial Services,Financial Services,Banks,Public Sector Bank
+INDNIPPON,L,true,58.0,47.0,11.0,false,false,true,true,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments
+INDRAMEDCO,L,true,72.0,89.0,-17.0,false,false,true,false,Healthcare,Healthcare,Healthcare Services,Hospital
+DODLA,L,true,68.0,30.0,38.0,false,false,false,true,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Food Products,Dairy Products
+KIMS,L,false,75.0,94.0,-19.0,true,false,true,true,,,,
+SAREGAMA,L,true,36.0,98.0,-62.0,false,false,true,true,,,,
+ENGINERSIN,L,true,55.0,80.0,-25.0,false,false,true,true,Industrials,Construction,Construction,Civil Construction
+ICICIBANK,L,false,98.0,94.0,4.0,true,true,true,true,Financial Services,Financial Services,Banks,Private Sector Bank
+IRCON,L,true,64.0,66.0,-2.0,false,false,false,false,Industrials,Construction,Construction,Civil Construction
+ETERNAL,L,false,84.0,79.0,5.0,true,true,true,true,Consumer Discretionary,Consumer Services,Retailing,E-Retail/ E-Commerce
+STYLAMIND,L,false,81.0,51.0,30.0,true,false,true,true,,,,
+INDUSINDBK,L,true,77.0,87.0,-10.0,true,true,true,true,Financial Services,Financial Services,Banks,Private Sector Bank
+PDSL,L,true,97.0,90.0,7.0,true,false,true,true,,,,
+ALIVUS,L,true,18.0,70.0,-52.0,false,false,true,true,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
+ROLEXRINGS,L,true,29.0,75.0,-46.0,false,false,true,true,,,,
+UGROCAP,L,true,72.0,53.0,19.0,false,false,false,false,,,,
+DEVYANI,L,true,52.0,24.0,28.0,false,false,true,true,Consumer Discretionary,Consumer Services,Leisure Services,Restaurants
+ASAHIINDIA,L,true,96.0,98.0,-2.0,true,false,true,true,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments
+CHEMPLASTS,L,true,92.0,83.0,9.0,true,false,true,true,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals
+GRSE,L,true,63.0,54.0,9.0,false,false,true,false,Industrials,Capital Goods,Aerospace & Defense,Aerospace & Defense
+ACUTAAS,L,true,81.0,73.0,8.0,true,true,true,true,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
+VIJAYA,L,true,86.0,77.0,9.0,true,false,true,true,,,,
+CEMPRO,L,true,37.0,91.0,-54.0,false,false,true,true,Industrials,Construction,Construction,Civil Construction
+J&KBANK,L,true,97.0,95.0,2.0,true,false,true,true,Financial Services,Financial Services,Banks,Private Sector Bank
+CUB,L,true,68.0,86.0,-18.0,false,true,true,true,Financial Services,Financial Services,Banks,Private Sector Bank
+CYIENT,L,true,93.0,16.0,77.0,true,false,true,true,Information Technology,Information Technology,IT - Services,IT Enabled Services
+SANSERA,L,true,89.0,67.0,22.0,true,false,true,true,,,,
+AXISBANK,L,false,98.0,95.0,3.0,true,true,true,true,Financial Services,Financial Services,Banks,Private Sector Bank
+PARAS,L,true,86.0,34.0,52.0,true,false,true,true,,,,
+SOUTHBANK,L,true,32.0,72.0,-40.0,false,false,true,true,,,,
+TECHNOE,L,true,80.0,65.0,15.0,true,false,true,true,,,,
+SJS,L,true,33.0,65.0,-32.0,false,false,true,true,,,,
+POLICYBZR,L,true,94.0,55.0,39.0,true,true,false,false,,,,
+SIGACHI,L,true,67.0,79.0,-12.0,false,false,true,true,,,,
+PAYTM,L,true,57.0,57.0,0.0,false,true,true,true,,,,
+MOLDTKPAC,L,true,42.0,71.0,-29.0,false,false,true,true,,,,
+SBC,L,false,77.0,59.0,18.0,true,false,true,true,,,,
+STEELCAS,L,true,38.0,60.0,-22.0,false,false,true,true,,,,
+MENONBE,L,true,64.0,46.0,18.0,false,false,true,true,,,,
+BSOFT,L,true,9.0,28.0,-19.0,false,false,false,false,Information Technology,Information Technology,IT - Software,Computers - Software & Consulting
+STARHEALTH,L,true,78.0,54.0,24.0,true,false,true,true,,,,
+ANANDRATHI,L,false,87.0,70.0,17.0,true,true,true,true,Financial Services,Financial Services,Capital Markets,Financial Products Distributor
+DATAPATTNS,L,true,71.0,66.0,5.0,false,true,true,true,Industrials,Capital Goods,Aerospace & Defense,Aerospace & Defense
+GLENMARK,L,true,96.0,93.0,3.0,true,true,true,true,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
+MANAKCOAT,L,true,77.0,93.0,-16.0,true,false,true,true,,,,
+WOCKPHARMA,L,true,97.0,85.0,12.0,true,false,true,true,,,,
+ZENTEC,L,true,92.0,59.0,33.0,true,false,true,true,,,,
+GRWRHITECH,L,true,41.0,69.0,-28.0,false,false,true,true,Industrials,Capital Goods,Industrial Products,Plastic Products - Industrial
+KTKBANK,L,true,56.0,82.0,-26.0,false,false,true,true,,,,
+RPSGVENT,L,true,43.0,49.0,-6.0,false,false,true,true,,,,
+BLUESTARCO,L,true,88.0,90.0,-2.0,true,true,true,true,Consumer Discretionary,Consumer Durables,Consumer Durables,Household Appliances
+GATEWAY,L,true,96.0,41.0,55.0,true,false,true,true,Services,Services,Transport Services,Logistics Solution Provider
+CHALET,L,false,86.0,71.0,15.0,true,false,true,true,Consumer Discretionary,Consumer Services,Leisure Services,Hotels & Resorts
+VRLLOG,L,true,41.0,86.0,-45.0,false,false,true,true,,,,
+SHAILY,L,true,82.0,36.0,46.0,true,false,true,true,,,,
+PNBGILTS,L,true,44.0,72.0,-28.0,false,false,true,true,,,,
+PRIVISCL,L,true,89.0,64.0,25.0,true,false,true,true,,,,
+ANUP,L,true,91.0,86.0,5.0,true,false,true,true,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products
+ROTO,L,true,89.0,91.0,-2.0,true,false,true,true,,,,
+TIPSMUSIC,L,true,54.0,68.0,-14.0,false,false,true,true,,,,
+IOB,L,true,47.0,51.0,-4.0,false,false,true,true,Financial Services,Financial Services,Banks,Public Sector Bank
+MSTCLTD,L,true,84.0,71.0,13.0,true,false,true,true,,,,
+METROPOLIS,L,false,77.0,55.0,22.0,true,false,true,true,,,,
+DELHIVERY,L,false,85.0,95.0,-10.0,true,true,true,true,Services,Services,Transport Services,Logistics Solution Provider
+HIKAL,L,true,52.0,67.0,-15.0,false,false,true,true,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
+ETHOSLTD,L,true,49.0,74.0,-25.0,false,false,true,true,Consumer Discretionary,Consumer Durables,Consumer Durables,Gems Jewellery And Watches
+EMUDHRA,L,false,78.0,51.0,27.0,true,false,false,false,Information Technology,Information Technology,IT - Services,IT Enabled Services
+AETHER,L,true,97.0,59.0,38.0,true,false,true,true,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals
+HAVELLS,L,true,66.0,92.0,-26.0,false,true,true,true,Consumer Discretionary,Consumer Durables,Consumer Durables,Consumer Electronics
+NEOGEN,L,true,96.0,87.0,9.0,true,false,true,true,,,,
+ONEPOINT,L,true,68.0,25.0,43.0,false,false,true,true,,,,
+GODREJCP,L,false,88.0,78.0,10.0,true,true,false,true,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Personal Products,Personal Care
+ADANIENSOL,L,true,24.0,85.0,-61.0,false,true,true,true,Utilities,Power,Power,Power Distribution
+SYNGENE,L,false,77.0,90.0,-13.0,true,false,true,false,,,,
+LUPIN,L,false,79.0,38.0,41.0,true,true,true,true,,,,
+SATIN,L,true,9.0,71.0,-62.0,false,false,true,true,,,,
+ARVSMART,L,true,91.0,68.0,23.0,true,false,true,true,Consumer Discretionary,Realty,Realty,Residential Commercial Projects
+POWERMECH,L,true,88.0,76.0,12.0,true,false,true,true,,,,
+SHARDAMOTR,L,true,98.0,92.0,6.0,true,false,true,true,,,,
+KRBL,L,true,43.0,87.0,-44.0,false,false,true,true,,,,
+GUJENERGY,L,true,82.0,63.0,19.0,true,false,false,true,Energy,Oil Gas & Consumable Fuels,Gas,LPG/CNG/PNG/LNG Supplier
+PNB,L,true,98.0,98.0,0.0,true,true,true,true,,,,
+SPORTKING,L,true,97.0,71.0,26.0,true,false,true,true,,,,
+UNIONBANK,L,false,96.0,94.0,2.0,true,true,true,true,,,,
+CANBK,L,false,89.0,93.0,-4.0,true,true,true,true,Financial Services,Financial Services,Banks,Public Sector Bank
+GODREJIND,L,true,64.0,71.0,-7.0,false,false,true,true,Diversified,Diversified,Diversified,Diversified
+DIVISLAB,L,true,99.0,98.0,1.0,true,true,true,true,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
+MARUTI,L,false,95.0,99.0,-4.0,true,true,true,true,,,,
+INFOBEAN,L,true,20.0,39.0,-19.0,false,false,false,false,Information Technology,Information Technology,IT - Software,Computers - Software & Consulting
+IDFCFIRSTB,L,false,95.0,97.0,-2.0,true,true,true,true,Financial Services,Financial Services,Banks,Private Sector Bank
+UCOBANK,L,false,75.0,88.0,-13.0,true,false,true,true,,,,
+WELSPUNLIV,L,true,74.0,90.0,-16.0,false,false,true,true,,,,
+IGL,L,false,84.0,70.0,14.0,true,false,true,true,Energy,Oil Gas & Consumable Fuels,Gas,LPG/CNG/PNG/LNG Supplier
+UPL,L,true,73.0,79.0,-6.0,false,true,false,false,,,,
+PETRONET,L,false,90.0,92.0,-2.0,true,true,true,true,,,,
+DHANBANK,L,true,94.0,82.0,12.0,true,false,true,true,Financial Services,Financial Services,Banks,Private Sector Bank
+TTKHLTCARE,L,true,79.0,62.0,17.0,true,false,true,true,,,,
+BIOCON,L,false,88.0,69.0,19.0,true,true,true,true,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
+MAHABANK,L,true,99.0,98.0,1.0,true,true,true,true,,,,
+ZOTA,L,true,72.0,49.0,23.0,false,false,true,true,,,,
+SALZERELEC,L,true,41.0,70.0,-29.0,false,false,true,false,,,,
+POONAWALLA,L,true,70.0,94.0,-24.0,false,false,true,true,,,,
+XPROINDIA,L,true,66.0,84.0,-18.0,false,false,true,true,,,,
+RKFORGE,L,true,91.0,87.0,4.0,true,false,true,true,,,,
+LT,L,false,77.0,90.0,-13.0,true,true,true,true,,,,
+TEXINFRA,L,true,65.0,20.0,45.0,false,false,true,true,,,,
+PPLPHARMA,L,true,69.0,85.0,-16.0,false,false,true,true,,,,
+FORCEMOT,L,true,99.0,93.0,6.0,true,true,true,true,Consumer Discretionary,Automobile and Auto Components,Automobiles,Passenger Cars & Utility Vehicles
+WESTLIFE,L,true,31.0,61.0,-30.0,false,false,true,true,,,,
+ASTRAMICRO,L,true,87.0,66.0,21.0,true,false,true,true,Industrials,Capital Goods,Aerospace & Defense,Aerospace & Defense
+WELENT,L,true,61.0,63.0,-2.0,false,false,true,true,,,,
+SALSTEEL,L,true,80.0,69.0,11.0,true,false,true,true,,,,
+LALPATHLAB,L,true,34.0,72.0,-38.0,false,false,true,true,,,,
+DWARKESH,L,true,77.0,35.0,42.0,true,false,true,true,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Agricultural Food & other Products,Sugar
+GOKEX,L,true,74.0,83.0,-9.0,false,false,true,true,Consumer Discretionary,Textiles,Textiles & Apparels,Garments & Apparels
+SHOPERSTOP,L,false,83.0,65.0,18.0,true,false,true,true,,,,
+SSWL,L,true,7.0,12.0,-5.0,false,false,true,true,,,,
+NH,L,false,79.0,94.0,-15.0,true,false,true,true,,,,
+63MOONS,L,true,34.0,36.0,-2.0,false,false,true,true,Information Technology,Information Technology,IT - Software,Computers - Software & Consulting
+GRANULES,L,true,63.0,40.0,23.0,false,false,true,true,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
+GEOJITFSL,L,true,78.0,57.0,21.0,true,false,true,true,Financial Services,Financial Services,Capital Markets,Stockbroking & Allied
+YESBANK,L,false,77.0,72.0,5.0,true,true,false,false,,,,
+MEDANTA,L,true,61.0,95.0,-34.0,false,false,true,true,,,,
+BIKAJI,L,true,75.0,72.0,3.0,true,false,false,false,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Food Products,Packaged Foods
+SASKEN,L,true,69.0,45.0,24.0,false,false,true,false,,,,
+ICIL,L,true,96.0,98.0,-2.0,true,false,true,true,Consumer Discretionary,Textiles,Textiles & Apparels,Other Textile Products
+SYNCOMF,L,true,93.0,64.0,29.0,true,false,true,true,,,,
+FAZE3Q,L,true,60.0,96.0,-36.0,false,false,true,true,Consumer Discretionary,Textiles,Textiles & Apparels,Other Textile Products
+AEROENTER,L,true,53.0,36.0,17.0,false,false,true,true,Industrials,Capital Goods,Industrial Products,Iron & Steel Products
+ACI,L,false,76.0,5.0,71.0,true,false,false,true,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals
+SWSOLAR,L,true,77.0,74.0,3.0,true,false,true,false,,,,
+MBAPL,L,true,69.0,90.0,-21.0,false,false,true,true,,,,
+KRISHANA,L,true,57.0,84.0,-27.0,false,false,true,true,,,,
+SAFARI,L,true,97.0,86.0,11.0,true,false,false,false,,,,
+360ONE,L,false,90.0,96.0,-6.0,true,true,true,true,Financial Services,Financial Services,Capital Markets,Stockbroking & Allied
+QUICKHEAL,L,true,48.0,44.0,4.0,false,false,false,false,,,,
+PVRINOX,L,true,71.0,92.0,-21.0,false,false,true,true,,,,
+NITINSPIN,L,true,83.0,78.0,5.0,true,false,true,true,,,,
+JAGRAN,L,true,21.0,47.0,-26.0,false,false,true,true,Consumer Discretionary,Media Entertainment & Publication,Media,Print Media
+JKCEMENT,L,true,70.0,74.0,-4.0,false,false,true,true,Commodities,Construction Materials,Cement & Cement Products,Cement & Cement Products
+BLKASHYAP,L,true,40.0,52.0,-12.0,false,false,true,true,Industrials,Construction,Construction,Civil Construction
+SOLARINDS,L,true,77.0,21.0,56.0,true,true,true,true,,,,
+KFINTECH,L,true,68.0,75.0,-7.0,false,true,true,true,,,,
+UTTAMSUGAR,L,true,60.0,50.0,10.0,false,false,true,true,,,,
+SUNTV,L,true,71.0,81.0,-10.0,false,false,true,true,,,,
+GPIL,L,true,71.0,82.0,-11.0,false,false,true,false,Industrials,Capital Goods,Industrial Products,Iron & Steel Products
+JKLAKSHMI,L,false,86.0,78.0,8.0,true,false,false,false,Commodities,Construction Materials,Cement & Cement Products,Cement & Cement Products
+EMAMILTD,L,false,87.0,84.0,3.0,true,false,true,true,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Personal Products,Personal Care
+ACE,L,true,94.0,81.0,13.0,true,false,true,true,Industrials,Capital Goods,Agricultural Commercial & Construction Vehicles,Construction Vehicles
+ELECON,L,true,56.0,42.0,14.0,false,false,true,true,Industrials,Capital Goods,Electrical Equipment,Heavy Electrical Equipment
+TALBROAUTO,L,true,82.0,72.0,10.0,true,false,true,true,,,,
+ALICON,L,true,88.0,79.0,9.0,true,false,true,true,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments
+FIEMIND,L,true,68.0,90.0,-22.0,false,false,true,true,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments
+DCBBANK,L,true,83.0,93.0,-10.0,true,false,true,true,Financial Services,Financial Services,Banks,Private Sector Bank
+FLUOROCHEM,L,true,78.0,85.0,-7.0,true,false,true,true,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals
+MANOMAY,L,true,91.0,72.0,19.0,true,false,true,true,,,,
+BBL,L,true,60.0,53.0,7.0,false,false,true,true,Industrials,Capital Goods,Electrical Equipment,Heavy Electrical Equipment
+SOBHA,L,true,83.0,62.0,21.0,true,false,true,true,,,,
+MMFL,L,true,93.0,86.0,7.0,true,false,true,true,,,,
+AARTIPHARM,L,true,88.0,87.0,1.0,true,false,true,true,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
+BANCOINDIA,L,true,84.0,95.0,-11.0,true,false,true,true,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments
+PARACABLES,L,true,30.0,21.0,9.0,false,false,true,true,,,,
+TANLA,L,true,38.0,83.0,-45.0,false,false,true,true,,,,
+AVTNPL,L,true,64.0,63.0,1.0,false,false,true,true,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Agricultural Food & other Products,Other Agricultural Products
+LUMAXTECH,L,true,79.0,90.0,-11.0,true,false,true,true,,,,
+SANGHVIMOV,L,true,83.0,60.0,23.0,true,false,true,true,,,,
+UNOMINDA,L,true,96.0,97.0,-1.0,true,true,true,true,,,,
+HUBTOWN,L,true,93.0,72.0,21.0,true,false,true,true,Consumer Discretionary,Realty,Realty,Residential Commercial Projects
+TVSSRICHAK,L,true,65.0,65.0,0.0,false,false,true,true,,,,
+PGIL,L,true,86.0,84.0,2.0,true,false,true,true,,,,
+FSL,L,true,38.0,23.0,15.0,false,false,true,true,Services,Services,Commercial Services & Supplies,Business Process Outsourcing (BPO)/ Knowledge Process Outsourcing (KPO)
+INDIANB,L,false,79.0,87.0,-8.0,true,true,true,true,Financial Services,Financial Services,Banks,Public Sector Bank
+SMSPHARMA,L,true,35.0,65.0,-30.0,false,false,true,true,,,,
+JKTYRE,L,true,89.0,95.0,-6.0,true,false,false,false,Consumer Discretionary,Automobile and Auto Components,Auto Components,Tyres & Rubber Products
+PHOENIXLTD,L,true,81.0,96.0,-15.0,true,true,true,true,,,,
+FORTIS,L,true,88.0,78.0,10.0,true,true,true,true,Healthcare,Healthcare,Healthcare Services,Hospital
+NAVINFLUOR,L,true,98.0,99.0,-1.0,true,true,true,true,,,,
+TIMETECHNO,L,true,97.0,89.0,8.0,true,false,true,true,,,,
+DLF,L,false,92.0,98.0,-6.0,true,true,true,true,Consumer Discretionary,Realty,Realty,Residential Commercial Projects
+NELCAST,L,true,42.0,80.0,-38.0,false,false,true,true,,,,
+SIGMAADV,L,true,68.0,63.0,5.0,false,false,true,true,,,,
+CENTRALBK,L,false,90.0,95.0,-5.0,true,false,true,true,Financial Services,Financial Services,Banks,Public Sector Bank
+KDDL,L,true,93.0,90.0,3.0,true,false,true,true,,,,
+KPRMILL,L,true,63.0,89.0,-26.0,false,false,true,true,,,,
+CIEINDIA,L,false,93.0,45.0,48.0,true,false,true,true,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments
+MOTILALOFS,L,true,95.0,96.0,-1.0,true,true,true,true,,,,
+DELTACORP,L,true,51.0,35.0,16.0,false,false,true,true,Consumer Discretionary,Consumer Services,Leisure Services,Amusement Parks/ Other Recreation
+RELIGARE,L,true,36.0,75.0,-39.0,false,false,true,true,,,,
+KOLTEPATIL,L,true,29.0,12.0,17.0,false,false,true,true,,,,
+JYOTHYLAB,L,true,73.0,63.0,10.0,false,false,false,false,,,,
+BRIGADE,L,true,85.0,58.0,27.0,true,false,true,true,Consumer Discretionary,Realty,Realty,Residential Commercial Projects
+SHALPAINTS,L,true,99.0,89.0,10.0,true,false,true,true,,,,
+MANKIND,L,false,88.0,81.0,7.0,true,true,true,true,,,,
+TITAGARH,L,true,79.0,64.0,15.0,true,false,true,true,,,,
+PRINCEPIPE,L,true,19.0,61.0,-42.0,false,false,true,true,,,,
+PTCIL,L,true,91.0,55.0,36.0,true,false,true,true,,,,
+GHCLTEXTIL,L,true,93.0,85.0,8.0,true,false,true,true,Consumer Discretionary,Textiles,Textiles & Apparels,Other Textile Products
+GVT&D,L,true,58.0,68.0,-10.0,false,true,true,true,Industrials,Capital Goods,Electrical Equipment,Heavy Electrical Equipment
+IKIO,L,true,69.0,70.0,-1.0,false,false,true,true,Consumer Discretionary,Consumer Durables,Consumer Durables,Consumer Electronics
+ARTEMISMED,L,true,79.0,77.0,2.0,true,false,true,true,Healthcare,Healthcare,Healthcare Services,Hospital
+PATANJALI,L,true,59.0,86.0,-27.0,false,true,false,false,,,,
+HMAAGRO,L,true,99.0,99.0,0.0,true,false,true,true,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Food Products,Meat Products including Poultry
+CROMPTON,L,true,18.0,75.0,-57.0,false,true,true,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Household Appliances
+PARAGMILK,L,true,80.0,93.0,-13.0,true,false,true,true,,,,
+IDEAFORGE,L,true,94.0,55.0,39.0,true,false,true,true,Industrials,Capital Goods,Aerospace & Defense,Aerospace & Defense
+CYIENTDLM,L,false,82.0,39.0,43.0,true,false,true,true,Industrials,Capital Goods,Aerospace & Defense,Aerospace & Defense
+AJMERA,L,true,70.0,92.0,-22.0,false,false,true,true,Consumer Discretionary,Realty,Realty,Residential Commercial Projects
+VINATIORGA,L,true,91.0,57.0,34.0,true,false,false,true,,,,
+NETWEB,L,false,79.0,12.0,67.0,true,false,true,true,,,,
+SUNTECK,L,true,91.0,82.0,9.0,true,false,false,true,,,,
+YATHARTH,L,true,87.0,83.0,4.0,true,false,true,true,,,,
+GODREJPROP,L,true,76.0,97.0,-21.0,true,true,true,true,Consumer Discretionary,Realty,Realty,Residential Commercial Projects
+BAYERCROP,L,false,79.0,49.0,30.0,true,false,false,false,Commodities,Chemicals,Fertilizers & Agrochemicals,Pesticides & Agrochemicals
+COHANCE,L,true,88.0,44.0,44.0,true,false,true,true,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
+TVSSCS,L,true,75.0,83.0,-8.0,true,false,true,true,,,,
+KECL,L,false,80.0,26.0,54.0,true,false,true,true,,,,
+SPAL,L,true,84.0,66.0,18.0,true,false,true,true,,,,
+RBLBANK,L,false,78.0,82.0,-4.0,true,true,true,true,,,,
+RATNAVEER,L,true,89.0,83.0,6.0,true,false,true,true,,,,
+POWERINDIA,L,true,84.0,69.0,15.0,true,true,true,true,,,,
+CUPID,L,true,98.0,78.0,20.0,true,false,true,true,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Personal Products,Personal Care
+JLHL,L,true,83.0,81.0,2.0,true,false,true,true,Healthcare,Healthcare,Healthcare Services,Hospital
+SAMHI,L,true,24.0,35.0,-11.0,false,false,true,true,,,,
+ICICILIFE,L,false,93.0,85.0,8.0,true,true,false,false,Financial Services,Financial Services,Insurance,Life Insurance
+NUVAMA,L,true,45.0,55.0,-10.0,false,false,true,true,,,,
+SIGNATURE,L,true,96.0,93.0,3.0,true,false,true,true,,,,
+KALAMANDIR,L,true,95.0,94.0,1.0,true,false,false,false,,,,
+ENDURANCE,L,true,50.0,85.0,-35.0,false,false,true,true,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments
+KAPSTON,L,false,96.0,43.0,53.0,true,false,true,true,,,,
+UDS,L,true,68.0,39.0,29.0,false,false,true,true,,,,
+TI,L,true,89.0,76.0,13.0,true,false,true,true,,,,
+LAURUSLABS,L,true,84.0,89.0,-5.0,true,true,true,true,,,,
+ITDC,L,true,74.0,64.0,10.0,false,false,true,true,Consumer Discretionary,Consumer Services,Leisure Services,Hotels & Resorts
+BOROLTD,L,true,56.0,92.0,-36.0,false,false,true,true,Consumer Discretionary,Consumer Durables,Consumer Durables,Houseware
+BSE,L,true,92.0,80.0,12.0,true,true,true,true,Financial Services,Financial Services,Capital Markets,Exchange and Data Platform
+MAXESTATES,L,true,90.0,84.0,6.0,true,false,true,true,,,,
+CELLO,L,true,64.0,67.0,-3.0,false,false,false,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Houseware
+HONASA,L,true,94.0,93.0,1.0,true,false,true,true,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Personal Products,Personal Care
+RAMKY,L,true,57.0,95.0,-38.0,false,false,false,false,,,,
+ASKAUTOLTD,L,true,62.0,65.0,-3.0,false,false,true,true,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments
+ASHOKA,L,true,56.0,83.0,-27.0,false,false,false,false,Industrials,Construction,Construction,Civil Construction
+JWL,L,true,51.0,46.0,5.0,false,false,false,false,,,,
+OBEROIRLTY,L,false,92.0,94.0,-2.0,true,true,true,true,,,,
+IREDA,L,true,91.0,98.0,-7.0,true,false,true,true,Financial Services,Financial Services,Finance,Financial Institution
+TATATECH,L,true,74.0,56.0,18.0,false,false,true,true,,,,
+PRESTIGE,L,true,90.0,95.0,-5.0,true,true,true,true,,,,
+DOMS,L,true,89.0,78.0,11.0,true,false,true,true,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Household Products,Stationary
+INOXINDIA,L,true,88.0,61.0,27.0,true,false,true,true,Industrials,Capital Goods,Industrial Products,Other Industrial Products
+PSPPROJECT,L,true,39.0,46.0,-7.0,false,false,true,false,,,,
+ERIS,L,false,76.0,88.0,-12.0,true,false,true,true,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
+CDSL,L,false,85.0,93.0,-8.0,true,true,true,true,Financial Services,Financial Services,Capital Markets,Depositories Clearing Houses and Other Intermediaries
+JYOTICNC,L,true,73.0,72.0,1.0,false,false,true,true,,,,
+AVADHSUGAR,L,true,51.0,42.0,9.0,false,false,true,true,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Agricultural Food & other Products,Sugar
+COMSYN,L,true,67.0,85.0,-18.0,false,false,true,true,Industrials,Capital Goods,Industrial Products,Packaging
+ABCAPITAL,L,false,81.0,91.0,-10.0,true,true,true,true,Financial Services,Financial Services,Finance,Investment Company
+DIXON,L,true,73.0,90.0,-17.0,false,true,true,true,Consumer Discretionary,Consumer Durables,Consumer Durables,Consumer Electronics
+CHOLAHLDNG,L,true,45.0,62.0,-17.0,false,false,true,false,Financial Services,Financial Services,Finance,Investment Company
+ICICIGI,L,false,80.0,82.0,-2.0,true,true,true,true,Financial Services,Financial Services,Insurance,General Insurance
+SBILIFE,L,false,85.0,82.0,3.0,true,true,true,true,,,,
+TEXRAIL,L,true,86.0,68.0,18.0,true,false,true,true,,,,
+MACPOWER,L,true,76.0,47.0,29.0,true,false,true,true,,,,
+MAXHEALTH,L,false,98.0,99.0,-1.0,true,true,true,true,,,,
+ENTERO,L,true,71.0,91.0,-20.0,false,false,true,true,Consumer Discretionary,Consumer Services,Retailing,Pharmacy Retail
+BHARTIHEXA,L,true,3.0,26.0,-23.0,false,false,true,true,Telecommunication,Telecommunication,Telecom - Services,Telecom - Cellular & Fixed line services
+BALUFORGE,L,true,53.0,78.0,-25.0,false,false,true,true,Industrials,Capital Goods,Industrial Products,Castings & Forgings
+INDGN,L,true,87.0,62.0,25.0,true,false,true,true,Healthcare,Healthcare,Healthcare Services,Healthcare Research Analytics & Technology
+AWFIS,L,true,54.0,81.0,-27.0,false,false,false,false,Services,Services,Commercial Services & Supplies,Diversified Commercial Services
+IXIGO,L,true,76.0,73.0,3.0,true,false,false,false,Consumer Discretionary,Consumer Services,Leisure Services,Tour Travel Related Services
+VADILALIND,L,true,51.0,36.0,15.0,false,false,true,true,,,,
+ABDL,L,true,99.0,89.0,10.0,true,false,true,true,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Beverages,Breweries & Distilleries
+EMCURE,L,true,49.0,97.0,-48.0,false,false,true,true,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
+DHANUKA,L,true,34.0,65.0,-31.0,false,false,true,true,Commodities,Chemicals,Fertilizers & Agrochemicals,Pesticides & Agrochemicals
+AGIIL,L,true,90.0,96.0,-6.0,true,false,true,true,Consumer Discretionary,Realty,Realty,Residential Commercial Projects
+FILATEX,L,true,90.0,64.0,26.0,true,false,true,true,Consumer Discretionary,Textiles,Textiles & Apparels,Other Textile Products
+AVANTEL,L,true,86.0,60.0,26.0,true,false,true,true,Industrials,Capital Goods,Aerospace & Defense,Aerospace & Defense
+AKUMS,L,true,76.0,48.0,28.0,true,false,true,true,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
+RPEL,L,true,75.0,58.0,17.0,true,false,true,true,,,,
+STYLEBAAZA,L,true,99.0,97.0,2.0,true,false,true,true,,,,
+GALAPREC,L,true,45.0,62.0,-17.0,false,false,true,true,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products
+EUREKAFORB,L,true,78.0,88.0,-10.0,true,false,false,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Household Appliances
+KROSS,L,true,35.0,23.0,12.0,false,false,true,true,,,,
+APLLTD,L,true,84.0,97.0,-13.0,true,false,true,true,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
+PGEL,L,true,70.0,92.0,-22.0,false,true,true,true,,,,
+DSSL,L,true,72.0,54.0,18.0,false,false,true,false,Information Technology,Information Technology,IT - Services,IT Enabled Services
+MINDACORP,L,true,64.0,91.0,-27.0,false,false,true,true,,,,
+KMEW,L,true,67.0,50.0,17.0,false,false,true,true,,,,
+RACLGEAR,L,true,96.0,73.0,23.0,true,false,true,true,,,,
+ROSSTECH,L,true,67.0,57.0,10.0,false,false,true,true,,,,
+SAILIFE,L,true,95.0,96.0,-1.0,true,false,true,true,,,,
+IGIL,L,true,95.0,69.0,26.0,true,false,true,true,Services,Services,Commercial Services & Supplies,Diversified Commercial Services
+DAMCAPITAL,L,true,57.0,57.0,0.0,false,false,false,false,Financial Services,Financial Services,Capital Markets,Stockbroking & Allied
+SANATHAN,L,true,51.0,76.0,-25.0,false,false,true,true,,,,
+KITEX,L,true,94.0,82.0,12.0,true,false,false,true,,,,
+UNIMECH,L,true,68.0,52.0,16.0,false,false,true,true,,,,
+TVSHLTD,L,true,59.0,77.0,-18.0,false,false,true,true,,,,
+ONESOURCE,L,true,9.0,74.0,-65.0,false,false,true,true,,,,
+ITCHOTELS,L,false,93.0,79.0,14.0,true,false,true,true,Consumer Discretionary,Consumer Services,Leisure Services,Hotels & Resorts
+VMART,L,true,85.0,18.0,67.0,true,false,true,true,,,,
+AGARWALEYE,L,true,73.0,84.0,-11.0,false,false,true,true,Healthcare,Healthcare,Healthcare Services,Hospital
+PROTEAN,L,true,57.0,65.0,-8.0,false,false,true,true,,,,
+REPCOHOME,L,true,61.0,84.0,-23.0,false,false,true,true,,,,
+AJAXENGG,L,true,72.0,89.0,-17.0,false,false,true,true,Industrials,Capital Goods,Agricultural Commercial & Construction Vehicles,Construction Vehicles
+QPOWER,L,true,90.0,54.0,36.0,true,false,true,true,,,,
+JUSTDIAL,L,true,57.0,11.0,46.0,false,false,true,true,,,,
+BHARATSE,L,true,70.0,56.0,14.0,false,false,true,true,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments
+SPECTRUM,L,true,28.0,68.0,-40.0,false,false,true,true,,,,
+MCX,L,true,96.0,83.0,13.0,true,true,true,true,,,,
+VAML,L,true,62.0,48.0,14.0,false,false,true,true,,,,
+VEDPOWER,L,true,35.0,70.0,-35.0,false,false,true,true,,,,
+TINNARUBR,L,true,62.0,71.0,-9.0,false,false,true,false,,,,
+TURTLEMINT,L,false,84.0,77.0,7.0,true,false,true,true,,,,
+NPST,L,true,60.0,40.0,20.0,false,false,true,true,,,,
+ABLBL,L,true,62.0,74.0,-12.0,false,false,false,false,Consumer Discretionary,Consumer Services,Retailing,Speciality Retail
+ENRIN,L,true,90.0,61.0,29.0,true,true,true,true,Industrials,Capital Goods,Electrical Equipment,Heavy Electrical Equipment
+THELEELA,L,true,63.0,78.0,-15.0,false,false,true,true,,,,
+BELRISE,L,true,79.0,82.0,-3.0,true,false,true,true,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments
+AEGISVOPAK,L,true,94.0,74.0,20.0,true,false,true,true,Energy,Oil Gas & Consumable Fuels,Oil,Oil Storage & Transportation
+ARIS,L,true,98.0,84.0,14.0,true,false,true,true,Commodities,Construction Materials,Other Construction Materials,Other Construction Materials
+ATHERENERG,L,true,75.0,92.0,-17.0,true,true,true,true,Consumer Discretionary,Automobile and Auto Components,Automobiles,2/3 Wheelers
+SAMBHV,L,true,61.0,62.0,-1.0,false,false,true,true,,,,
+ANTHEM,L,true,95.0,91.0,4.0,true,false,true,true,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Biotechnology
+SMARTWORKS,L,true,41.0,78.0,-37.0,false,false,true,true,,,,
+MBEL,L,true,75.0,57.0,18.0,true,false,true,true,,,,
+JSWCEMENT,L,true,71.0,67.0,4.0,false,false,true,true,Commodities,Construction Materials,Cement & Cement Products,Cement & Cement Products
+RAYMONDREL,L,true,77.0,55.0,22.0,true,false,true,true,,,,
+REGAAL,L,true,66.0,73.0,-7.0,false,false,true,true,,,,
+ARFIN,L,true,89.0,44.0,45.0,true,false,true,true,Commodities,Metals & Mining,Non - Ferrous Metals,Aluminium
+SGFIN,L,true,27.0,84.0,-57.0,false,false,true,true,,,,
+CPPLUS,L,true,75.0,49.0,26.0,true,false,true,true,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products
+SGMART,L,true,46.0,95.0,-49.0,false,false,true,false,,,,
+STLNETWORK,L,false,87.0,61.0,26.0,true,false,true,true,,,,
+GCSL,L,false,94.0,96.0,-2.0,true,false,true,true,Financial Services,Financial Services,Capital Markets,Other Capital Market related Services
+IVALUE,L,true,83.0,55.0,28.0,true,false,true,true,Information Technology,Information Technology,IT - Hardware,Computers Hardware & Equipments
+URBANCO,L,true,95.0,88.0,7.0,true,false,true,true,,,,
+SHRINGARMS,L,true,36.0,5.0,31.0,false,false,true,true,,,,
+RUBICON,L,true,82.0,72.0,10.0,true,false,true,true,,,,
+PACEDIGITK,L,true,51.0,83.0,-32.0,false,false,true,true,,,,
+SOLEX,L,false,90.0,69.0,21.0,true,false,false,false,,,,
+SHREEJISPG,L,false,78.0,81.0,-3.0,true,false,true,true,,,,
+LENSKART,L,true,57.0,69.0,-12.0,false,false,true,true,,,,
+PWL,L,true,73.0,65.0,8.0,false,false,true,true,,,,
+TMCV,L,true,58.0,88.0,-30.0,false,false,true,true,,,,
+EUROPRATIK,L,true,54.0,29.0,25.0,false,false,false,false,Consumer Discretionary,Consumer Durables,Consumer Durables,Plywood Boards/ Laminates
+GROWW,L,true,86.0,89.0,-3.0,true,false,true,true,Financial Services,Financial Services,Capital Markets,Stockbroking & Allied
+PINELABS,L,true,80.0,43.0,37.0,true,false,false,false,,,,
+JARO,L,false,81.0,51.0,30.0,true,false,false,false,Consumer Discretionary,Consumer Services,Other Consumer Services,E-Learning
+SUDEEPPHRM,L,true,96.0,86.0,10.0,true,false,true,true,,,,
+SKFINDUS,L,true,90.0,44.0,46.0,true,false,true,true,,,,
+MEESHO,L,true,93.0,84.0,9.0,true,false,true,true,,,,
+AEQUS,L,false,77.0,17.0,60.0,true,false,true,true,Industrials,Capital Goods,Aerospace & Defense,Aerospace & Defense
+CORONA,L,true,25.0,85.0,-60.0,false,false,true,true,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
+NEPHROPLUS,L,false,83.0,68.0,15.0,true,false,true,true,,,,
+KSHINTL,L,true,60.0,68.0,-8.0,false,false,true,true,,,,
+ADVAIT,L,true,33.0,70.0,-37.0,false,false,true,true,Industrials,Capital Goods,Electrical Equipment,Other Electrical Equipment
+KWIL,L,true,38.0,86.0,-48.0,false,false,true,true,,,,
+FRACTAL,L,true,42.0,52.0,-10.0,false,false,true,true,Information Technology,Information Technology,IT - Software,Computers - Software & Consulting
+SEDEMAC,L,true,81.0,36.0,45.0,true,false,true,true,,,,
+KRISHNADEF,L,true,82.0,54.0,28.0,true,false,true,true,,,,
+ALGOQUANT,L,true,11.0,68.0,-57.0,false,false,true,true,Financial Services,Financial Services,Capital Markets,Stockbroking & Allied
+MARSONS,L,true,76.0,88.0,-12.0,true,false,true,true,,,,
+SHADOWFAX,L,true,86.0,58.0,28.0,true,false,true,true,,,,
+CMPDI,L,false,86.0,33.0,53.0,true,false,true,true,Services,Services,Commercial Services & Supplies,Consulting Services
+AEROPLANE,L,true,75.0,66.0,9.0,true,false,true,true,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Agricultural Food & other Products,Other Agricultural Products
+GSPCROP,L,true,88.0,11.0,77.0,true,false,true,true,Commodities,Chemicals,Fertilizers & Agrochemicals,Pesticides & Agrochemicals
+FRONTSP,L,true,74.0,51.0,23.0,false,false,true,true,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments
+GNRL,L,true,48.0,92.0,-44.0,false,false,true,true,Energy,Oil Gas & Consumable Fuels,Oil,Oil Exploration & Production
+KPL,L,true,82.0,79.0,3.0,true,false,true,true,,,,
+SEIL,L,true,81.0,89.0,-8.0,true,false,true,true,,,,
+TIMEX,L,true,79.0,59.0,20.0,true,false,true,true,,,,
+AGL,L,true,58.0,76.0,-18.0,false,false,true,true,Services,Services,Transport Services,Logistics Solution Provider
+GYFTR,L,true,81.0,94.0,-13.0,true,false,true,true,Financial Services,Financial Services,Finance,Other Financial Services
+CMLL,L,true,63.0,45.0,18.0,false,false,true,true,Energy,Oil Gas & Consumable Fuels,Consumable Fuels,Coal
+INDOMIM,L,true,84.0,80.0,4.0,true,false,true,true,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products
+MANIPALHOS,L,true,91.0,75.0,16.0,true,false,true,true,,,,
+LEAPIND,L,true,92.0,41.0,51.0,true,false,true,true,,,,
+TECHNOCRAF,L,true,66.0,47.0,19.0,false,false,true,true,,,,
+SHUKRAMED,L,true,85.0,87.0,-2.0,true,false,true,true,,,,
+MOLBIO,L,true,55.0,59.0,-4.0,false,false,true,true,,,,
+DHOOTTRANS,L,true,51.0,61.0,-10.0,false,false,true,true,Consumer Discretionary,Automobile and Auto Components,Auto Components,Auto Components & Equipments
+AMAL,L,false,78.0,47.0,31.0,true,false,true,true,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals
+FREDUN,L,true,87.0,81.0,6.0,true,false,true,true,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals
+KMCSHIL,L,true,94.0,88.0,6.0,true,false,true,true,,,,
+MIIL,L,true,46.0,23.0,23.0,false,false,true,true,,,,
+PERMAGN,L,true,93.0,80.0,13.0,true,false,true,true,,,,
+TGVSL,L,true,51.0,63.0,-12.0,false,false,true,true,,,,
+MILKYMIST,L,true,93.0,80.0,13.0,true,false,true,true,,,,
+HORIZONIND,L,true,64.0,57.0,7.0,false,false,true,true,Consumer Discretionary,Realty,Realty,Residential Commercial Projects
+SUNSHINE,L,true,98.0,93.0,5.0,true,false,true,true,,,,
+SKYWAYS,L,true,80.0,84.0,-4.0,true,false,true,true,,,,
+SYMBIOTEC,L,true,92.0,87.0,5.0,true,false,true,true,,,,
+MOMSBELIEF,L,true,87.0,52.0,35.0,true,false,true,true,,,,
+GLASSWALL,L,true,70.0,78.0,-8.0,false,false,true,true,Commodities,Construction Materials,Other Construction Materials,Other Construction Materials
+KANOHAR,L,true,43.0,43.0,0.0,false,false,true,true,,,,
+KARAMTARA,L,true,76.0,26.0,50.0,true,false,true,true,,,,
+STEAMHOUSE,L,true,92.0,75.0,17.0,true,false,true,true,,,,
+RENTOMOJO,L,true,63.0,42.0,21.0,false,false,true,true,,,,
+VEEGALAND,L,true,92.0,69.0,23.0,true,false,true,true,,,,
+SONA,L,false,97.0,88.0,9.0,true,false,true,true,,,,
+ELEVATE,L,false,78.0,55.0,23.0,true,false,true,true,Services,Services,Commercial Services & Supplies,Diversified Commercial Services
+AONESTEELS,L,false,97.0,87.0,10.0,true,false,true,true,Industrials,Capital Goods,Industrial Products,Iron & Steel Products
+RUNWALENTR,L,false,94.0,89.0,5.0,true,false,true,true,,,,
+HDFIRE,L,false,80.0,51.0,29.0,true,false,true,true,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products
+BONFIG,L,false,95.0,94.0,1.0,true,false,true,true,Industrials,Capital Goods,Industrial Manufacturing,Industrial Products
+ZETWERK,L,false,87.0,67.0,20.0,true,false,true,true,,,,
+PARASHLTH,L,false,84.0,,,true,false,true,true,,,,
+EDELALTS,L,false,87.0,,,true,false,true,true,Financial Services,Financial Services,Capital Markets,Asset Management Company
+BLSPOLY,L,false,79.0,,,true,false,true,true,Commodities,Chemicals,Chemicals & Petrochemicals,Specialty Chemicals

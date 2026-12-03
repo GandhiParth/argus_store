@@ -1,0 +1,1300 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ARGUS — Market Intelligence</title>
+  <style>
+    :root {
+    color-scheme: dark;
+    --bg: #0b0f14;
+    --panel: #111821;
+    --panel2: #151f2b;
+    --line: #263342;
+    --text: #e8eef5;
+    --muted: #8b9aab;
+    --green: #36c98f;
+    --red: #f07178;
+    --amber: #e6b566;
+    --blue: #78a9ff;
+    --radius: 13px
+}
+
+* {
+    box-sizing: border-box
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 14px/1.45 Inter, ui-sans-serif, system-ui,
+        -apple-system, "Segoe UI", sans-serif;
+}
+
+button,
+input,
+select {
+    font: inherit
+}
+
+button {
+    cursor: pointer
+}
+
+button:disabled {
+    opacity: .4;
+    cursor: not-allowed
+}
+
+.topbar {
+    height: 68px;
+    border-bottom: 1px solid var(--line);
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    padding: 0 34px;
+    background: #0d131a;
+    position: sticky;
+    top: 0;
+    z-index: 10
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 800;
+    letter-spacing: .13em;
+    font-size: 15px;
+    white-space: nowrap
+}
+
+.brand-mark {
+    width: 28px;
+    height: 28px;
+    border-radius: 8px;
+    background: linear-gradient(145deg, #39d49a, #168c68);
+    display: grid;
+    place-items: center;
+    color: #06150f;
+    font-weight: 900
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    flex: 1
+}
+
+.nav button {
+    border: 0;
+    background: transparent;
+    color: var(--muted);
+    padding: 10px 13px;
+    border-radius: 8px;
+    font-size: 13px
+}
+
+.nav button:hover,
+.nav button.active {
+    background: #1a2633;
+    color: var(--text)
+}
+
+.nav button.active {
+    box-shadow: inset 0 -2px var(--green);
+    border-radius: 8px 8px 0 0
+}
+
+.top-meta {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    color: var(--muted);
+    font-size: 12px;
+    white-space: nowrap
+}
+
+.dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--green);
+    display: inline-block;
+    margin-right: 6px
+}
+
+main {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 30px 34px 110px
+}
+
+.page-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 24px;
+    gap: 20px
+}
+
+.eyebrow {
+    color: var(--green);
+    font-size: 10px;
+    letter-spacing: .16em;
+    font-weight: 800;
+    text-transform: uppercase;
+    margin-bottom: 7px
+}
+
+h1 {
+    font-size: 27px;
+    letter-spacing: -.035em;
+    margin: 0 0 5px;
+    font-weight: 700
+}
+
+.sub {
+    color: var(--muted);
+    font-size: 13px
+}
+
+.date-pill,
+.pill {
+    border: 1px solid var(--line);
+    border-radius: 100px;
+    padding: 7px 11px;
+    color: var(--muted);
+    font-size: 11px;
+    white-space: nowrap
+}
+
+.grid {
+    display: grid;
+    gap: 14px
+}
+
+.grid.three {
+    grid-template-columns: repeat(3, minmax(0, 1fr))
+}
+
+.grid.four {
+    grid-template-columns: repeat(4, minmax(0, 1fr))
+}
+
+.card {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 17px
+}
+
+.card-label {
+    font-size: 11px;
+    color: var(--muted);
+    margin-bottom: 9px
+}
+
+.big {
+    font-size: 25px;
+    font-weight: 700;
+    letter-spacing: -.04em
+}
+
+.small-unit {
+    font-size: 12px;
+    font-weight: 500
+}
+
+.green {
+    color: var(--green)
+}
+
+.red {
+    color: var(--red)
+}
+
+.amber {
+    color: var(--amber)
+}
+
+.muted {
+    color: var(--muted)
+}
+
+.change {
+    font-size: 12px;
+    margin-top: 5px
+}
+
+.section-title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 27px 0 12px
+}
+
+.section-title h2 {
+    font-size: 15px;
+    margin: 0;
+    font-weight: 650
+}
+
+.section-title span {
+    font-size: 11px;
+    color: var(--muted)
+}
+
+.sector-card {
+    position: relative;
+    overflow: hidden
+}
+
+.sector-card:after {
+    content: "";
+    position: absolute;
+    right: -22px;
+    bottom: -38px;
+    width: 110px;
+    height: 110px;
+    border: 1px solid #263d3a;
+    border-radius: 50%;
+    box-shadow: 0 0 0 14px #172822, 0 0 0 28px #14221d;
+    opacity: .5
+}
+
+.rank {
+    font-size: 10px;
+    color: var(--muted);
+    letter-spacing: .1em;
+    text-transform: uppercase
+}
+
+.sector-name {
+    font-weight: 650;
+    font-size: 15px;
+    margin: 5px 0 13px
+}
+
+.sector-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    position: relative;
+    z-index: 1
+}
+
+.sector-rs {
+    font-size: 26px;
+    font-weight: 750
+}
+
+.card-stock-count {
+    font-size: 11px
+}
+
+.table-wrap {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden
+}
+
+.table-tools {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 13px 15px;
+    border-bottom: 1px solid var(--line);
+    gap: 12px
+}
+
+.search {
+    background: #0c1219;
+    border: 1px solid var(--line);
+    color: var(--text);
+    font-size: 13px;
+    padding: 9px 11px;
+    border-radius: 8px;
+    min-width: 210px;
+    outline: none
+}
+
+.search:focus,
+select:focus {
+    border-color: #477e70
+}
+
+.table-scroll {
+    overflow-x: auto
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    white-space: nowrap
+}
+
+th {
+    text-align: left;
+    font-size: 10px;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--muted);
+    font-weight: 650;
+    background: #121b25;
+    padding: 12px 14px;
+}
+
+td {
+    padding: 12px 14px;
+    border-top: 1px solid #202c38;
+    font-size: 12px;
+}
+
+tbody tr:hover {
+    background: #16212c
+}
+
+th[data-sort] {
+    cursor: pointer
+}
+
+th[data-sort]:hover {
+    color: var(--text)
+}
+
+.symbol {
+    font-weight: 700;
+    letter-spacing: .02em
+}
+
+.tag {
+    display: inline-flex;
+    align-items: center;
+    border: 1px solid #314253;
+    background: #172330;
+    color: #b7c8d8;
+    border-radius: 5px;
+    padding: 3px 6px;
+    font-size: 10px
+}
+
+.flag {
+    font-size: 12px
+}
+
+.yes {
+    color: var(--green)
+}
+
+.no {
+    color: #687789
+}
+
+.filters {
+    display: flex;
+    align-items: end;
+    gap: 10px;
+    flex-wrap: wrap;
+    padding: 15px;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    margin-bottom: 14px
+}
+
+.filter {
+    display: flex;
+    flex-direction: column;
+    gap: 6px
+}
+
+.filter label {
+    font-size: 10px;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: .08em
+}
+
+select {
+    background-color: #0c1219;
+    border: 1px solid var(--line);
+    color: var(--text);
+    font-size: 13px;
+    padding: 9px 30px 9px 10px;
+    border-radius: 8px;
+    min-width: 115px;
+    outline: none;
+}
+
+select option {
+    background-color: #0c1219;
+    color: var(--text);
+}
+
+select option:checked {
+    background-color: #1b493b;
+    color: #a9f2d1;
+}
+
+.sector-select {
+    min-width: 190px
+}
+
+.countline {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 15px 2px 10px;
+    color: var(--muted);
+    font-size: 11px
+}
+
+.countline strong {
+    color: var(--text);
+    font-size: 14px
+}
+
+.action {
+    background: #1b2b38;
+    border: 1px solid #304657;
+    color: var(--text);
+    padding: 9px 12px;
+    border-radius: 8px;
+    font-size: 11px
+}
+
+.action.primary {
+    background: #1b493b;
+    border-color: #24694f;
+    color: #a9f2d1
+}
+
+.action:hover {
+    filter: brightness(1.15)
+}
+
+.checkbox {
+    accent-color: var(--green);
+    width: 14px;
+    height: 14px
+}
+
+.short-pill {
+    color: var(--red)
+}
+
+.basket {
+    position: fixed;
+    z-index: 20;
+    bottom: 18px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(920px, calc(100% - 34px));
+    background: #17232e;
+    border: 1px solid #3a4c5d;
+    border-radius: 13px;
+    box-shadow: 0 16px 50px #0009;
+    padding: 12px 15px;
+    display: flex;
+    align-items: center;
+    gap: 14px
+}
+
+.basket-title {
+    font-size: 11px;
+    font-weight: 750;
+    white-space: nowrap
+}
+
+.basket-count {
+    background: #1d513f;
+    color: #a9f2d1;
+    border-radius: 20px;
+    padding: 3px 7px;
+    font-size: 10px;
+    margin-left: 5px
+}
+
+.basket-preview {
+    color: #a9b8c7;
+    font: 11px ui-monospace, monospace;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    flex: 1;
+    min-width: 80px
+}
+
+.basket-actions {
+    display: flex;
+    gap: 7px
+}
+
+.empty {
+    padding: 30px 20px;
+    text-align: center;
+    color: var(--muted)
+}
+
+.placeholder {
+    min-height: 260px;
+    display: grid;
+    place-items: center;
+    text-align: center;
+    background: linear-gradient(135deg, #111a23, #101720);
+    border: 1px dashed #344354;
+    border-radius: var(--radius);
+    padding: 30px
+}
+
+.placeholder-icon {
+    width: 54px;
+    height: 54px;
+    border: 1px solid #354657;
+    border-radius: 15px;
+    display: grid;
+    place-items: center;
+    font-size: 23px;
+    margin: 0 auto 15px;
+    color: var(--green)
+}
+
+.placeholder p {
+    max-width: 460px;
+    color: var(--muted);
+    font-size: 12px
+}
+
+.hidden {
+    display: none !important
+}
+
+.footer-note {
+    color: #657487;
+    font-size: 10px;
+    margin-top: 12px
+}
+
+.helper-text {
+    font-size: 11px
+}
+
+@media(max-width:850px) {
+    .topbar {
+        height: auto;
+        min-height: 64px;
+        padding: 12px 16px;
+        flex-wrap: wrap;
+        gap: 10px
+    }
+
+    .nav {
+        order: 3;
+        flex-basis: 100%;
+        overflow-x: auto
+    }
+
+    .nav button {
+        white-space: nowrap
+    }
+
+    .top-meta {
+        margin-left: auto
+    }
+
+    main {
+        padding: 23px 16px 125px
+    }
+
+    .grid.four {
+        grid-template-columns: repeat(2, minmax(0, 1fr))
+    }
+
+    .grid.three {
+        grid-template-columns: 1fr
+    }
+
+    .page-head {
+        align-items: flex-start
+    }
+
+    .basket {
+        align-items: flex-start;
+        flex-wrap: wrap
+    }
+
+    .basket-preview {
+        order: 3;
+        flex-basis: 100%
+    }
+}
+
+@media(max-width:520px) {
+    .top-meta .date-pill {
+        display: none
+    }
+
+    .grid.four {
+        grid-template-columns: repeat(2, minmax(0, 1fr))
+    }
+
+    .big {
+        font-size: 21px
+    }
+
+    .search {
+        min-width: 140px;
+        width: 100%
+    }
+
+    .table-tools {
+        align-items: stretch;
+        flex-direction: column
+    }
+
+    .basket-actions {
+        width: 100%;
+        flex-wrap: wrap
+    }
+}
+  </style>
+  <script id="dashboard-data" type="application/json">{"sectors":[{"sector_rank":1,"sector":null,"stock_count":114,"rs":88.0,"rs_prev_week":74.0,"rs_change":14.0,"rs_pct_change":19.0,"watchlist_contribution_pct":55.88,"score":71.94},{"sector_rank":2,"sector":"Construction Materials","stock_count":1,"rs":98.0,"rs_prev_week":84.0,"rs_change":14.0,"rs_pct_change":17.0,"watchlist_contribution_pct":0.49,"score":49.24},{"sector_rank":3,"sector":"Services","stock_count":2,"rs":96.0,"rs_prev_week":55.0,"rs_change":41.0,"rs_pct_change":75.0,"watchlist_contribution_pct":0.98,"score":48.49},{"sector_rank":4,"sector":"Chemicals","stock_count":6,"rs":92.0,"rs_prev_week":68.0,"rs_change":24.0,"rs_pct_change":35.0,"watchlist_contribution_pct":2.94,"score":47.47},{"sector_rank":5,"sector":"Financial Services","stock_count":12,"rs":89.0,"rs_prev_week":85.0,"rs_change":4.0,"rs_pct_change":5.0,"watchlist_contribution_pct":5.88,"score":47.44},{"sector_rank":6,"sector":"Healthcare","stock_count":14,"rs":88.0,"rs_prev_week":78.0,"rs_change":10.0,"rs_pct_change":13.0,"watchlist_contribution_pct":6.86,"score":47.43},{"sector_rank":7,"sector":"Capital Goods","stock_count":16,"rs":87.0,"rs_prev_week":65.0,"rs_change":22.0,"rs_pct_change":34.0,"watchlist_contribution_pct":7.84,"score":47.42},{"sector_rank":8,"sector":"Textiles","stock_count":3,"rs":93.0,"rs_prev_week":82.0,"rs_change":11.0,"rs_pct_change":13.0,"watchlist_contribution_pct":1.47,"score":47.24},{"sector_rank":9,"sector":"Oil Gas \u0026 Consumable Fuels","stock_count":3,"rs":92.0,"rs_prev_week":78.0,"rs_change":14.0,"rs_pct_change":18.0,"watchlist_contribution_pct":1.47,"score":46.74},{"sector_rank":10,"sector":"Automobile and Auto Components","stock_count":9,"rs":87.0,"rs_prev_week":85.0,"rs_change":2.0,"rs_pct_change":2.0,"watchlist_contribution_pct":4.41,"score":45.7},{"sector_rank":11,"sector":"Realty","stock_count":6,"rs":88.0,"rs_prev_week":78.0,"rs_change":10.0,"rs_pct_change":13.0,"watchlist_contribution_pct":2.94,"score":45.47},{"sector_rank":12,"sector":"Fast Moving Consumer Goods","stock_count":10,"rs":86.0,"rs_prev_week":69.0,"rs_change":17.0,"rs_pct_change":25.0,"watchlist_contribution_pct":4.9,"score":45.45},{"sector_rank":13,"sector":"Information Technology","stock_count":3,"rs":88.0,"rs_prev_week":41.0,"rs_change":47.0,"rs_pct_change":100.0,"watchlist_contribution_pct":1.47,"score":44.74},{"sector_rank":14,"sector":"Metals \u0026 Mining","stock_count":1,"rs":89.0,"rs_prev_week":44.0,"rs_change":45.0,"rs_pct_change":100.0,"watchlist_contribution_pct":0.49,"score":44.74},{"sector_rank":15,"sector":"Consumer Services","stock_count":2,"rs":86.0,"rs_prev_week":79.0,"rs_change":7.0,"rs_pct_change":9.0,"watchlist_contribution_pct":0.98,"score":43.49},{"sector_rank":16,"sector":"Consumer Durables","stock_count":2,"rs":83.0,"rs_prev_week":89.0,"rs_change":-6.0,"rs_pct_change":-7.0,"watchlist_contribution_pct":0.98,"score":41.99}],"long":[{"symbol":"ARIS","scan_type":"L","rs":98.0,"rs_prev_week":84.0,"change_in_rank":14.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Construction Materials","industry":"Other Construction Materials","sector_rank":2},{"symbol":"GATEWAY","scan_type":"L","rs":96.0,"rs_prev_week":41.0,"change_in_rank":55.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Services","industry":"Transport Services","sector_rank":3},{"symbol":"IGIL","scan_type":"L","rs":95.0,"rs_prev_week":69.0,"change_in_rank":26.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Services","industry":"Commercial Services \u0026 Supplies","sector_rank":3},{"symbol":"DEEPAKFERT","scan_type":"L","rs":99.0,"rs_prev_week":91.0,"change_in_rank":8.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Chemicals","industry":"Chemicals \u0026 Petrochemicals","sector_rank":4},{"symbol":"AETHER","scan_type":"L","rs":97.0,"rs_prev_week":59.0,"change_in_rank":38.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Chemicals","industry":"Chemicals \u0026 Petrochemicals","sector_rank":4},{"symbol":"FINEORG","scan_type":"L","rs":95.0,"rs_prev_week":79.0,"change_in_rank":16.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Chemicals","industry":"Chemicals \u0026 Petrochemicals","sector_rank":4},{"symbol":"CHEMPLASTS","scan_type":"L","rs":92.0,"rs_prev_week":83.0,"change_in_rank":9.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Chemicals","industry":"Chemicals \u0026 Petrochemicals","sector_rank":4},{"symbol":"GSPCROP","scan_type":"L","rs":88.0,"rs_prev_week":11.0,"change_in_rank":77.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Chemicals","industry":"Fertilizers \u0026 Agrochemicals","sector_rank":4},{"symbol":"FLUOROCHEM","scan_type":"L","rs":78.0,"rs_prev_week":85.0,"change_in_rank":-7.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Chemicals","industry":"Chemicals \u0026 Petrochemicals","sector_rank":4},{"symbol":"BANKINDIA","scan_type":"L","rs":98.0,"rs_prev_week":98.0,"change_in_rank":0.0,"fno_flag":true,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Financial Services","industry":"Banks","sector_rank":5},{"symbol":"ANGELONE","scan_type":"L","rs":98.0,"rs_prev_week":90.0,"change_in_rank":8.0,"fno_flag":true,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Financial Services","industry":"Capital Markets","sector_rank":5},{"symbol":"J\u0026KBANK","scan_type":"L","rs":97.0,"rs_prev_week":95.0,"change_in_rank":2.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Financial Services","industry":"Banks","sector_rank":5},{"symbol":"BAJAJHLDNG","scan_type":"L","rs":95.0,"rs_prev_week":56.0,"change_in_rank":39.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Financial Services","industry":"Finance","sector_rank":5},{"symbol":"DHANBANK","scan_type":"L","rs":94.0,"rs_prev_week":82.0,"change_in_rank":12.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Financial Services","industry":"Banks","sector_rank":5},{"symbol":"BSE","scan_type":"L","rs":92.0,"rs_prev_week":80.0,"change_in_rank":12.0,"fno_flag":true,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Financial Services","industry":"Capital Markets","sector_rank":5},{"symbol":"IREDA","scan_type":"L","rs":91.0,"rs_prev_week":98.0,"change_in_rank":-7.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Financial Services","industry":"Finance","sector_rank":5},{"symbol":"GROWW","scan_type":"L","rs":86.0,"rs_prev_week":89.0,"change_in_rank":-3.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Financial Services","industry":"Capital Markets","sector_rank":5},{"symbol":"DCBBANK","scan_type":"L","rs":83.0,"rs_prev_week":93.0,"change_in_rank":-10.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Financial Services","industry":"Banks","sector_rank":5},{"symbol":"GYFTR","scan_type":"L","rs":81.0,"rs_prev_week":94.0,"change_in_rank":-13.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Financial Services","industry":"Finance","sector_rank":5},{"symbol":"GEOJITFSL","scan_type":"L","rs":78.0,"rs_prev_week":57.0,"change_in_rank":21.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Financial Services","industry":"Capital Markets","sector_rank":5},{"symbol":"INDUSINDBK","scan_type":"L","rs":77.0,"rs_prev_week":87.0,"change_in_rank":-10.0,"fno_flag":true,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Financial Services","industry":"Banks","sector_rank":5},{"symbol":"DIVISLAB","scan_type":"L","rs":99.0,"rs_prev_week":98.0,"change_in_rank":1.0,"fno_flag":true,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Healthcare","industry":"Pharmaceuticals \u0026 Biotechnology","sector_rank":6},{"symbol":"GLAXO","scan_type":"L","rs":97.0,"rs_prev_week":77.0,"change_in_rank":20.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Healthcare","industry":"Pharmaceuticals \u0026 Biotechnology","sector_rank":6},{"symbol":"GLENMARK","scan_type":"L","rs":96.0,"rs_prev_week":93.0,"change_in_rank":3.0,"fno_flag":true,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Healthcare","industry":"Pharmaceuticals \u0026 Biotechnology","sector_rank":6},{"symbol":"ANTHEM","scan_type":"L","rs":95.0,"rs_prev_week":91.0,"change_in_rank":4.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Healthcare","industry":"Pharmaceuticals \u0026 Biotechnology","sector_rank":6},{"symbol":"COHANCE","scan_type":"L","rs":88.0,"rs_prev_week":44.0,"change_in_rank":44.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Healthcare","industry":"Pharmaceuticals \u0026 Biotechnology","sector_rank":6},{"symbol":"FORTIS","scan_type":"L","rs":88.0,"rs_prev_week":78.0,"change_in_rank":10.0,"fno_flag":true,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Healthcare","industry":"Healthcare Services","sector_rank":6},{"symbol":"AARTIPHARM","scan_type":"L","rs":88.0,"rs_prev_week":87.0,"change_in_rank":1.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Healthcare","industry":"Pharmaceuticals \u0026 Biotechnology","sector_rank":6},{"symbol":"INDGN","scan_type":"L","rs":87.0,"rs_prev_week":62.0,"change_in_rank":25.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Healthcare","industry":"Healthcare Services","sector_rank":6},{"symbol":"FREDUN","scan_type":"L","rs":87.0,"rs_prev_week":81.0,"change_in_rank":6.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Healthcare","industry":"Pharmaceuticals \u0026 Biotechnology","sector_rank":6},{"symbol":"APLLTD","scan_type":"L","rs":84.0,"rs_prev_week":97.0,"change_in_rank":-13.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Healthcare","industry":"Pharmaceuticals \u0026 Biotechnology","sector_rank":6},{"symbol":"JLHL","scan_type":"L","rs":83.0,"rs_prev_week":81.0,"change_in_rank":2.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Healthcare","industry":"Healthcare Services","sector_rank":6},{"symbol":"ACUTAAS","scan_type":"L","rs":81.0,"rs_prev_week":73.0,"change_in_rank":8.0,"fno_flag":true,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Healthcare","industry":"Pharmaceuticals \u0026 Biotechnology","sector_rank":6},{"symbol":"ARTEMISMED","scan_type":"L","rs":79.0,"rs_prev_week":77.0,"change_in_rank":2.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Healthcare","industry":"Healthcare Services","sector_rank":6},{"symbol":"AKUMS","scan_type":"L","rs":76.0,"rs_prev_week":48.0,"change_in_rank":28.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Healthcare","industry":"Pharmaceuticals \u0026 Biotechnology","sector_rank":6},{"symbol":"GREAVESCOT","scan_type":"L","rs":100.0,"rs_prev_week":98.0,"change_in_rank":2.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Capital Goods","industry":"Industrial Products","sector_rank":7},{"symbol":"IDEAFORGE","scan_type":"L","rs":94.0,"rs_prev_week":55.0,"change_in_rank":39.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Capital Goods","industry":"Aerospace \u0026 Defense","sector_rank":7},{"symbol":"ACE","scan_type":"L","rs":94.0,"rs_prev_week":81.0,"change_in_rank":13.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Capital Goods","industry":"Agricultural Commercial \u0026 Construction Vehicles","sector_rank":7},{"symbol":"EIMCOELECO","scan_type":"L","rs":91.0,"rs_prev_week":73.0,"change_in_rank":18.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Capital Goods","industry":"Industrial Manufacturing","sector_rank":7},{"symbol":"DYNAMATECH","scan_type":"L","rs":91.0,"rs_prev_week":58.0,"change_in_rank":33.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Capital Goods","industry":"Industrial Manufacturing","sector_rank":7},{"symbol":"ANUP","scan_type":"L","rs":91.0,"rs_prev_week":86.0,"change_in_rank":5.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Capital Goods","industry":"Industrial Manufacturing","sector_rank":7},{"symbol":"ENRIN","scan_type":"L","rs":90.0,"rs_prev_week":61.0,"change_in_rank":29.0,"fno_flag":true,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Capital Goods","industry":"Electrical Equipment","sector_rank":7},{"symbol":"INOXINDIA","scan_type":"L","rs":88.0,"rs_prev_week":61.0,"change_in_rank":27.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Capital Goods","industry":"Industrial Products","sector_rank":7},{"symbol":"ASTRAMICRO","scan_type":"L","rs":87.0,"rs_prev_week":66.0,"change_in_rank":21.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Capital Goods","industry":"Aerospace \u0026 Defense","sector_rank":7},{"symbol":"HEGAM","scan_type":"L","rs":87.0,"rs_prev_week":84.0,"change_in_rank":3.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Capital Goods","industry":"Industrial Products","sector_rank":7},{"symbol":"AVANTEL","scan_type":"L","rs":86.0,"rs_prev_week":60.0,"change_in_rank":26.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Capital Goods","industry":"Aerospace \u0026 Defense","sector_rank":7},{"symbol":"GMMPFAUDLR","scan_type":"L","rs":85.0,"rs_prev_week":30.0,"change_in_rank":55.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Capital Goods","industry":"Industrial Manufacturing","sector_rank":7},{"symbol":"INDOMIM","scan_type":"L","rs":84.0,"rs_prev_week":80.0,"change_in_rank":4.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Capital Goods","industry":"Industrial Manufacturing","sector_rank":7},{"symbol":"BEML","scan_type":"L","rs":78.0,"rs_prev_week":62.0,"change_in_rank":16.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Capital Goods","industry":"Agricultural Commercial \u0026 Construction Vehicles","sector_rank":7},{"symbol":"BDL","scan_type":"L","rs":76.0,"rs_prev_week":32.0,"change_in_rank":44.0,"fno_flag":true,"close_sma_200_flag":false,"52w_high_flag":true,"sector":"Capital Goods","industry":"Aerospace \u0026 Defense","sector_rank":7},{"symbol":"CPPLUS","scan_type":"L","rs":75.0,"rs_prev_week":49.0,"change_in_rank":26.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Capital Goods","industry":"Industrial Manufacturing","sector_rank":7},{"symbol":"ICIL","scan_type":"L","rs":96.0,"rs_prev_week":98.0,"change_in_rank":-2.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Textiles","industry":"Textiles \u0026 Apparels","sector_rank":8},{"symbol":"GHCLTEXTIL","scan_type":"L","rs":93.0,"rs_prev_week":85.0,"change_in_rank":8.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Textiles","industry":"Textiles \u0026 Apparels","sector_rank":8},{"symbol":"FILATEX","scan_type":"L","rs":90.0,"rs_prev_week":64.0,"change_in_rank":26.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Textiles","industry":"Textiles \u0026 Apparels","sector_rank":8},{"symbol":"HINDOILEXP","scan_type":"L","rs":99.0,"rs_prev_week":96.0,"change_in_rank":3.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Oil Gas \u0026 Consumable Fuels","industry":"Oil","sector_rank":9},{"symbol":"AEGISVOPAK","scan_type":"L","rs":94.0,"rs_prev_week":74.0,"change_in_rank":20.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Oil Gas \u0026 Consumable Fuels","industry":"Oil","sector_rank":9},{"symbol":"GUJENERGY","scan_type":"L","rs":82.0,"rs_prev_week":63.0,"change_in_rank":19.0,"fno_flag":false,"close_sma_200_flag":false,"52w_high_flag":true,"sector":"Oil Gas \u0026 Consumable Fuels","industry":"Gas","sector_rank":9},{"symbol":"FORCEMOT","scan_type":"L","rs":99.0,"rs_prev_week":93.0,"change_in_rank":6.0,"fno_flag":true,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Automobile and Auto Components","industry":"Automobiles","sector_rank":10},{"symbol":"ASAHIINDIA","scan_type":"L","rs":96.0,"rs_prev_week":98.0,"change_in_rank":-2.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Automobile and Auto Components","industry":"Auto Components","sector_rank":10},{"symbol":"CRAFTSMAN","scan_type":"L","rs":92.0,"rs_prev_week":66.0,"change_in_rank":26.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Automobile and Auto Components","industry":"Auto Components","sector_rank":10},{"symbol":"JKTYRE","scan_type":"L","rs":89.0,"rs_prev_week":95.0,"change_in_rank":-6.0,"fno_flag":false,"close_sma_200_flag":false,"52w_high_flag":false,"sector":"Automobile and Auto Components","industry":"Auto Components","sector_rank":10},{"symbol":"ALICON","scan_type":"L","rs":88.0,"rs_prev_week":79.0,"change_in_rank":9.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Automobile and Auto Components","industry":"Auto Components","sector_rank":10},{"symbol":"BANCOINDIA","scan_type":"L","rs":84.0,"rs_prev_week":95.0,"change_in_rank":-11.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Automobile and Auto Components","industry":"Auto Components","sector_rank":10},{"symbol":"JAYBARMARU","scan_type":"L","rs":82.0,"rs_prev_week":68.0,"change_in_rank":14.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":false,"sector":"Automobile and Auto Components","industry":"Auto Components","sector_rank":10},{"symbol":"BELRISE","scan_type":"L","rs":79.0,"rs_prev_week":82.0,"change_in_rank":-3.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Automobile and Auto Components","industry":"Auto Components","sector_rank":10},{"symbol":"ATHERENERG","scan_type":"L","rs":75.0,"rs_prev_week":92.0,"change_in_rank":-17.0,"fno_flag":true,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Automobile and Auto Components","industry":"Automobiles","sector_rank":10},{"symbol":"ABREL","scan_type":"L","rs":95.0,"rs_prev_week":77.0,"change_in_rank":18.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Realty","industry":"Realty","sector_rank":11},{"symbol":"HUBTOWN","scan_type":"L","rs":93.0,"rs_prev_week":72.0,"change_in_rank":21.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Realty","industry":"Realty","sector_rank":11},{"symbol":"ARVSMART","scan_type":"L","rs":91.0,"rs_prev_week":68.0,"change_in_rank":23.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Realty","industry":"Realty","sector_rank":11},{"symbol":"AGIIL","scan_type":"L","rs":90.0,"rs_prev_week":96.0,"change_in_rank":-6.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Realty","industry":"Realty","sector_rank":11},{"symbol":"BRIGADE","scan_type":"L","rs":85.0,"rs_prev_week":58.0,"change_in_rank":27.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Realty","industry":"Realty","sector_rank":11},{"symbol":"GODREJPROP","scan_type":"L","rs":76.0,"rs_prev_week":97.0,"change_in_rank":-21.0,"fno_flag":true,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Realty","industry":"Realty","sector_rank":11},{"symbol":"ABDL","scan_type":"L","rs":99.0,"rs_prev_week":89.0,"change_in_rank":10.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Fast Moving Consumer Goods","industry":"Beverages","sector_rank":12},{"symbol":"HMAAGRO","scan_type":"L","rs":99.0,"rs_prev_week":99.0,"change_in_rank":0.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Fast Moving Consumer Goods","industry":"Food Products","sector_rank":12},{"symbol":"CUPID","scan_type":"L","rs":98.0,"rs_prev_week":78.0,"change_in_rank":20.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Fast Moving Consumer Goods","industry":"Personal Products","sector_rank":12},{"symbol":"HONASA","scan_type":"L","rs":94.0,"rs_prev_week":93.0,"change_in_rank":1.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Fast Moving Consumer Goods","industry":"Personal Products","sector_rank":12},{"symbol":"DOMS","scan_type":"L","rs":89.0,"rs_prev_week":78.0,"change_in_rank":11.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Fast Moving Consumer Goods","industry":"Household Products","sector_rank":12},{"symbol":"HATSUN","scan_type":"L","rs":78.0,"rs_prev_week":60.0,"change_in_rank":18.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Fast Moving Consumer Goods","industry":"Food Products","sector_rank":12},{"symbol":"DWARKESH","scan_type":"L","rs":77.0,"rs_prev_week":35.0,"change_in_rank":42.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Fast Moving Consumer Goods","industry":"Agricultural Food \u0026 other Products","sector_rank":12},{"symbol":"DHAMPURSUG","scan_type":"L","rs":76.0,"rs_prev_week":16.0,"change_in_rank":60.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Fast Moving Consumer Goods","industry":"Agricultural Food \u0026 other Products","sector_rank":12},{"symbol":"BIKAJI","scan_type":"L","rs":75.0,"rs_prev_week":72.0,"change_in_rank":3.0,"fno_flag":false,"close_sma_200_flag":false,"52w_high_flag":false,"sector":"Fast Moving Consumer Goods","industry":"Food Products","sector_rank":12},{"symbol":"AEROPLANE","scan_type":"L","rs":75.0,"rs_prev_week":66.0,"change_in_rank":9.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Fast Moving Consumer Goods","industry":"Agricultural Food \u0026 other Products","sector_rank":12},{"symbol":"CYIENT","scan_type":"L","rs":93.0,"rs_prev_week":16.0,"change_in_rank":77.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Information Technology","industry":"IT - Services","sector_rank":13},{"symbol":"BBOX","scan_type":"L","rs":87.0,"rs_prev_week":52.0,"change_in_rank":35.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Information Technology","industry":"IT - Services","sector_rank":13},{"symbol":"IVALUE","scan_type":"L","rs":83.0,"rs_prev_week":55.0,"change_in_rank":28.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Information Technology","industry":"IT - Hardware","sector_rank":13},{"symbol":"ARFIN","scan_type":"L","rs":89.0,"rs_prev_week":44.0,"change_in_rank":45.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Metals \u0026 Mining","industry":"Non - Ferrous Metals","sector_rank":14},{"symbol":"EIHOTEL","scan_type":"L","rs":97.0,"rs_prev_week":85.0,"change_in_rank":12.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Consumer Services","industry":"Leisure Services","sector_rank":15},{"symbol":"IXIGO","scan_type":"L","rs":76.0,"rs_prev_week":73.0,"change_in_rank":3.0,"fno_flag":false,"close_sma_200_flag":false,"52w_high_flag":false,"sector":"Consumer Services","industry":"Leisure Services","sector_rank":15},{"symbol":"BLUESTARCO","scan_type":"L","rs":88.0,"rs_prev_week":90.0,"change_in_rank":-2.0,"fno_flag":true,"close_sma_200_flag":true,"52w_high_flag":true,"sector":"Consumer Durables","industry":"Consumer Durables","sector_rank":16},{"symbol":"EUREKAFORB","scan_type":"L","rs":78.0,"rs_prev_week":88.0,"change_in_rank":-10.0,"fno_flag":false,"close_sma_200_flag":false,"52w_high_flag":false,"sector":"Consumer Durables","industry":"Consumer Durables","sector_rank":16},{"symbol":"THOMASCOOK","scan_type":"L","rs":99.0,"rs_prev_week":99.0,"change_in_rank":0.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"SHALPAINTS","scan_type":"L","rs":99.0,"rs_prev_week":89.0,"change_in_rank":10.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"MAHABANK","scan_type":"L","rs":99.0,"rs_prev_week":98.0,"change_in_rank":1.0,"fno_flag":true,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"STYLEBAAZA","scan_type":"L","rs":99.0,"rs_prev_week":97.0,"change_in_rank":2.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"KALYANKJIL","scan_type":"L","rs":99.0,"rs_prev_week":97.0,"change_in_rank":2.0,"fno_flag":true,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"NAVINFLUOR","scan_type":"L","rs":98.0,"rs_prev_week":99.0,"change_in_rank":-1.0,"fno_flag":true,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"PNB","scan_type":"L","rs":98.0,"rs_prev_week":98.0,"change_in_rank":0.0,"fno_flag":true,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"SHARDAMOTR","scan_type":"L","rs":98.0,"rs_prev_week":92.0,"change_in_rank":6.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"SUNSHINE","scan_type":"L","rs":98.0,"rs_prev_week":93.0,"change_in_rank":5.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"SAFARI","scan_type":"L","rs":97.0,"rs_prev_week":86.0,"change_in_rank":11.0,"fno_flag":false,"close_sma_200_flag":false,"52w_high_flag":false,"sector":null,"industry":null,"sector_rank":null},{"symbol":"PDSL","scan_type":"L","rs":97.0,"rs_prev_week":90.0,"change_in_rank":7.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"SPORTKING","scan_type":"L","rs":97.0,"rs_prev_week":71.0,"change_in_rank":26.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"TIMETECHNO","scan_type":"L","rs":97.0,"rs_prev_week":89.0,"change_in_rank":8.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"WOCKPHARMA","scan_type":"L","rs":97.0,"rs_prev_week":85.0,"change_in_rank":12.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"MCX","scan_type":"L","rs":96.0,"rs_prev_week":83.0,"change_in_rank":13.0,"fno_flag":true,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"SUDEEPPHRM","scan_type":"L","rs":96.0,"rs_prev_week":86.0,"change_in_rank":10.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"RACLGEAR","scan_type":"L","rs":96.0,"rs_prev_week":73.0,"change_in_rank":23.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"UNOMINDA","scan_type":"L","rs":96.0,"rs_prev_week":97.0,"change_in_rank":-1.0,"fno_flag":true,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"NEOGEN","scan_type":"L","rs":96.0,"rs_prev_week":87.0,"change_in_rank":9.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"SIGNATURE","scan_type":"L","rs":96.0,"rs_prev_week":93.0,"change_in_rank":3.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"SAILIFE","scan_type":"L","rs":95.0,"rs_prev_week":96.0,"change_in_rank":-1.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"MOTILALOFS","scan_type":"L","rs":95.0,"rs_prev_week":96.0,"change_in_rank":-1.0,"fno_flag":true,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"KALAMANDIR","scan_type":"L","rs":95.0,"rs_prev_week":94.0,"change_in_rank":1.0,"fno_flag":false,"close_sma_200_flag":false,"52w_high_flag":false,"sector":null,"industry":null,"sector_rank":null},{"symbol":"URBANCO","scan_type":"L","rs":95.0,"rs_prev_week":88.0,"change_in_rank":7.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"KITEX","scan_type":"L","rs":94.0,"rs_prev_week":82.0,"change_in_rank":12.0,"fno_flag":false,"close_sma_200_flag":false,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"KMCSHIL","scan_type":"L","rs":94.0,"rs_prev_week":88.0,"change_in_rank":6.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"POLICYBZR","scan_type":"L","rs":94.0,"rs_prev_week":55.0,"change_in_rank":39.0,"fno_flag":true,"close_sma_200_flag":false,"52w_high_flag":false,"sector":null,"industry":null,"sector_rank":null},{"symbol":"MMFL","scan_type":"L","rs":93.0,"rs_prev_week":86.0,"change_in_rank":7.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"SYNCOMF","scan_type":"L","rs":93.0,"rs_prev_week":64.0,"change_in_rank":29.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"KDDL","scan_type":"L","rs":93.0,"rs_prev_week":90.0,"change_in_rank":3.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"MILKYMIST","scan_type":"L","rs":93.0,"rs_prev_week":80.0,"change_in_rank":13.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"PERMAGN","scan_type":"L","rs":93.0,"rs_prev_week":80.0,"change_in_rank":13.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"MEESHO","scan_type":"L","rs":93.0,"rs_prev_week":84.0,"change_in_rank":9.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"LICHSGFIN","scan_type":"L","rs":93.0,"rs_prev_week":96.0,"change_in_rank":-3.0,"fno_flag":true,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"LEAPIND","scan_type":"L","rs":92.0,"rs_prev_week":41.0,"change_in_rank":51.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"SANGAMIND","scan_type":"L","rs":92.0,"rs_prev_week":88.0,"change_in_rank":4.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"VEEGALAND","scan_type":"L","rs":92.0,"rs_prev_week":69.0,"change_in_rank":23.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"STEAMHOUSE","scan_type":"L","rs":92.0,"rs_prev_week":75.0,"change_in_rank":17.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"SYMBIOTEC","scan_type":"L","rs":92.0,"rs_prev_week":87.0,"change_in_rank":5.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"ORCHPHARMA","scan_type":"L","rs":92.0,"rs_prev_week":75.0,"change_in_rank":17.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"ZENTEC","scan_type":"L","rs":92.0,"rs_prev_week":59.0,"change_in_rank":33.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"MANOMAY","scan_type":"L","rs":91.0,"rs_prev_week":72.0,"change_in_rank":19.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"PTCIL","scan_type":"L","rs":91.0,"rs_prev_week":55.0,"change_in_rank":36.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"RKFORGE","scan_type":"L","rs":91.0,"rs_prev_week":87.0,"change_in_rank":4.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"MANIPALHOS","scan_type":"L","rs":91.0,"rs_prev_week":75.0,"change_in_rank":16.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"VINATIORGA","scan_type":"L","rs":91.0,"rs_prev_week":57.0,"change_in_rank":34.0,"fno_flag":false,"close_sma_200_flag":false,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"SUNTECK","scan_type":"L","rs":91.0,"rs_prev_week":82.0,"change_in_rank":9.0,"fno_flag":false,"close_sma_200_flag":false,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"QPOWER","scan_type":"L","rs":90.0,"rs_prev_week":54.0,"change_in_rank":36.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"PRESTIGE","scan_type":"L","rs":90.0,"rs_prev_week":95.0,"change_in_rank":-5.0,"fno_flag":true,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"MAXESTATES","scan_type":"L","rs":90.0,"rs_prev_week":84.0,"change_in_rank":6.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"SKFINDUS","scan_type":"L","rs":90.0,"rs_prev_week":44.0,"change_in_rank":46.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"RATNAVEER","scan_type":"L","rs":89.0,"rs_prev_week":83.0,"change_in_rank":6.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"VOLTAS","scan_type":"L","rs":89.0,"rs_prev_week":97.0,"change_in_rank":-8.0,"fno_flag":true,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"TI","scan_type":"L","rs":89.0,"rs_prev_week":76.0,"change_in_rank":13.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"ROTO","scan_type":"L","rs":89.0,"rs_prev_week":91.0,"change_in_rank":-2.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"PRIVISCL","scan_type":"L","rs":89.0,"rs_prev_week":64.0,"change_in_rank":25.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"SANSERA","scan_type":"L","rs":89.0,"rs_prev_week":67.0,"change_in_rank":22.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"POWERMECH","scan_type":"L","rs":88.0,"rs_prev_week":76.0,"change_in_rank":12.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"JYOTISTRUC","scan_type":"L","rs":87.0,"rs_prev_week":87.0,"change_in_rank":0.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"MOMSBELIEF","scan_type":"L","rs":87.0,"rs_prev_week":52.0,"change_in_rank":35.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"YATHARTH","scan_type":"L","rs":87.0,"rs_prev_week":83.0,"change_in_rank":4.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"TEXRAIL","scan_type":"L","rs":86.0,"rs_prev_week":68.0,"change_in_rank":18.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"PGIL","scan_type":"L","rs":86.0,"rs_prev_week":84.0,"change_in_rank":2.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"SHADOWFAX","scan_type":"L","rs":86.0,"rs_prev_week":58.0,"change_in_rank":28.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"PARAS","scan_type":"L","rs":86.0,"rs_prev_week":34.0,"change_in_rank":52.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"VIJAYA","scan_type":"L","rs":86.0,"rs_prev_week":77.0,"change_in_rank":9.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"VMART","scan_type":"L","rs":85.0,"rs_prev_week":18.0,"change_in_rank":67.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"SUBEXLTD","scan_type":"L","rs":85.0,"rs_prev_week":55.0,"change_in_rank":30.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"SHUKRAMED","scan_type":"L","rs":85.0,"rs_prev_week":87.0,"change_in_rank":-2.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"POWERINDIA","scan_type":"L","rs":84.0,"rs_prev_week":69.0,"change_in_rank":15.0,"fno_flag":true,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"SPAL","scan_type":"L","rs":84.0,"rs_prev_week":66.0,"change_in_rank":18.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"LAURUSLABS","scan_type":"L","rs":84.0,"rs_prev_week":89.0,"change_in_rank":-5.0,"fno_flag":true,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"MSTCLTD","scan_type":"L","rs":84.0,"rs_prev_week":71.0,"change_in_rank":13.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"NITINSPIN","scan_type":"L","rs":83.0,"rs_prev_week":78.0,"change_in_rank":5.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"SOBHA","scan_type":"L","rs":83.0,"rs_prev_week":62.0,"change_in_rank":21.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"SHYAMMETL","scan_type":"L","rs":83.0,"rs_prev_week":76.0,"change_in_rank":7.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"SANGHVIMOV","scan_type":"L","rs":83.0,"rs_prev_week":60.0,"change_in_rank":23.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"MFSL","scan_type":"L","rs":83.0,"rs_prev_week":83.0,"change_in_rank":0.0,"fno_flag":true,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"TARC","scan_type":"L","rs":83.0,"rs_prev_week":44.0,"change_in_rank":39.0,"fno_flag":false,"close_sma_200_flag":false,"52w_high_flag":false,"sector":null,"industry":null,"sector_rank":null},{"symbol":"SHAILY","scan_type":"L","rs":82.0,"rs_prev_week":36.0,"change_in_rank":46.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"RUBICON","scan_type":"L","rs":82.0,"rs_prev_week":72.0,"change_in_rank":10.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"TALBROAUTO","scan_type":"L","rs":82.0,"rs_prev_week":72.0,"change_in_rank":10.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"KRISHNADEF","scan_type":"L","rs":82.0,"rs_prev_week":54.0,"change_in_rank":28.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"KPL","scan_type":"L","rs":82.0,"rs_prev_week":79.0,"change_in_rank":3.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"RAYMOND","scan_type":"L","rs":82.0,"rs_prev_week":66.0,"change_in_rank":16.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"ORIENTHOT","scan_type":"L","rs":82.0,"rs_prev_week":91.0,"change_in_rank":-9.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"TATACHEM","scan_type":"L","rs":81.0,"rs_prev_week":69.0,"change_in_rank":12.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"SEIL","scan_type":"L","rs":81.0,"rs_prev_week":89.0,"change_in_rank":-8.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"KOPRAN","scan_type":"L","rs":81.0,"rs_prev_week":49.0,"change_in_rank":32.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"LODHA","scan_type":"L","rs":81.0,"rs_prev_week":94.0,"change_in_rank":-13.0,"fno_flag":true,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"SEDEMAC","scan_type":"L","rs":81.0,"rs_prev_week":36.0,"change_in_rank":45.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"PHOENIXLTD","scan_type":"L","rs":81.0,"rs_prev_week":96.0,"change_in_rank":-15.0,"fno_flag":true,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"PARAGMILK","scan_type":"L","rs":80.0,"rs_prev_week":93.0,"change_in_rank":-13.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"SALSTEEL","scan_type":"L","rs":80.0,"rs_prev_week":69.0,"change_in_rank":11.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"SKYWAYS","scan_type":"L","rs":80.0,"rs_prev_week":84.0,"change_in_rank":-4.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"TECHNOE","scan_type":"L","rs":80.0,"rs_prev_week":65.0,"change_in_rank":15.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"PINELABS","scan_type":"L","rs":80.0,"rs_prev_week":43.0,"change_in_rank":37.0,"fno_flag":false,"close_sma_200_flag":false,"52w_high_flag":false,"sector":null,"industry":null,"sector_rank":null},{"symbol":"TTKHLTCARE","scan_type":"L","rs":79.0,"rs_prev_week":62.0,"change_in_rank":17.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"TITAGARH","scan_type":"L","rs":79.0,"rs_prev_week":64.0,"change_in_rank":15.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"TIMEX","scan_type":"L","rs":79.0,"rs_prev_week":59.0,"change_in_rank":20.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"LUMAXTECH","scan_type":"L","rs":79.0,"rs_prev_week":90.0,"change_in_rank":-11.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"STARHEALTH","scan_type":"L","rs":78.0,"rs_prev_week":54.0,"change_in_rank":24.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"RAYMONDREL","scan_type":"L","rs":77.0,"rs_prev_week":55.0,"change_in_rank":22.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"MANAKCOAT","scan_type":"L","rs":77.0,"rs_prev_week":93.0,"change_in_rank":-16.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"SWSOLAR","scan_type":"L","rs":77.0,"rs_prev_week":74.0,"change_in_rank":3.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":false,"sector":null,"industry":null,"sector_rank":null},{"symbol":"SOLARINDS","scan_type":"L","rs":77.0,"rs_prev_week":21.0,"change_in_rank":56.0,"fno_flag":true,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"KARAMTARA","scan_type":"L","rs":76.0,"rs_prev_week":26.0,"change_in_rank":50.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"MARSONS","scan_type":"L","rs":76.0,"rs_prev_week":88.0,"change_in_rank":-12.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"MACPOWER","scan_type":"L","rs":76.0,"rs_prev_week":47.0,"change_in_rank":29.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"POLYPLEX","scan_type":"L","rs":75.0,"rs_prev_week":38.0,"change_in_rank":37.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"MBEL","scan_type":"L","rs":75.0,"rs_prev_week":57.0,"change_in_rank":18.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"TVSSCS","scan_type":"L","rs":75.0,"rs_prev_week":83.0,"change_in_rank":-8.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"RPEL","scan_type":"L","rs":75.0,"rs_prev_week":58.0,"change_in_rank":17.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null},{"symbol":"SCHAEFFLER","scan_type":"L","rs":75.0,"rs_prev_week":50.0,"change_in_rank":25.0,"fno_flag":false,"close_sma_200_flag":true,"52w_high_flag":true,"sector":null,"industry":null,"sector_rank":null}],"short":[{"symbol":"APLAPOLLO","scan_type":"S","rs":0.0,"rs_prev_week":1.0,"change_in_rank":-1.0,"scan_flag":true},{"symbol":"CUMMINSIND","scan_type":"S","rs":21.0,"rs_prev_week":20.0,"change_in_rank":1.0,"scan_flag":true},{"symbol":"CGPOWER","scan_type":"S","rs":40.0,"rs_prev_week":13.0,"change_in_rank":27.0,"scan_flag":false},{"symbol":"INOXWIND","scan_type":"S","rs":2.0,"rs_prev_week":10.0,"change_in_rank":-8.0,"scan_flag":true},{"symbol":"GRASIM","scan_type":"S","rs":23.0,"rs_prev_week":61.0,"change_in_rank":-38.0,"scan_flag":false},{"symbol":"JIOFIN","scan_type":"S","rs":28.0,"rs_prev_week":68.0,"change_in_rank":-40.0,"scan_flag":false},{"symbol":"ADANIGREEN","scan_type":"S","rs":3.0,"rs_prev_week":76.0,"change_in_rank":-73.0,"scan_flag":true},{"symbol":"ASHOKLEY","scan_type":"S","rs":32.0,"rs_prev_week":81.0,"change_in_rank":-49.0,"scan_flag":false},{"symbol":"INDUSTOWER","scan_type":"S","rs":22.0,"rs_prev_week":18.0,"change_in_rank":4.0,"scan_flag":false},{"symbol":"BPCL","scan_type":"S","rs":13.0,"rs_prev_week":59.0,"change_in_rank":-46.0,"scan_flag":false},{"symbol":"JSWENERGY","scan_type":"S","rs":22.0,"rs_prev_week":74.0,"change_in_rank":-52.0,"scan_flag":false},{"symbol":"JUBLFOOD","scan_type":"S","rs":23.0,"rs_prev_week":33.0,"change_in_rank":-10.0,"scan_flag":false},{"symbol":"ASTRAL","scan_type":"S","rs":3.0,"rs_prev_week":6.0,"change_in_rank":-3.0,"scan_flag":false},{"symbol":"JSWSTEEL","scan_type":"S","rs":26.0,"rs_prev_week":52.0,"change_in_rank":-26.0,"scan_flag":false},{"symbol":"JINDALSTEL","scan_type":"S","rs":25.0,"rs_prev_week":73.0,"change_in_rank":-48.0,"scan_flag":false},{"symbol":"ADANIPOWER","scan_type":"S","rs":35.0,"rs_prev_week":78.0,"change_in_rank":-43.0,"scan_flag":false},{"symbol":"CROMPTON","scan_type":"S","rs":18.0,"rs_prev_week":75.0,"change_in_rank":-57.0,"scan_flag":true},{"symbol":"COALINDIA","scan_type":"S","rs":23.0,"rs_prev_week":8.0,"change_in_rank":15.0,"scan_flag":false},{"symbol":"AMBUJACEM","scan_type":"S","rs":33.0,"rs_prev_week":60.0,"change_in_rank":-27.0,"scan_flag":false},{"symbol":"ADANIENT","scan_type":"S","rs":18.0,"rs_prev_week":60.0,"change_in_rank":-42.0,"scan_flag":false},{"symbol":"IDEA","scan_type":"S","rs":15.0,"rs_prev_week":27.0,"change_in_rank":-12.0,"scan_flag":false},{"symbol":"BHARTIARTL","scan_type":"S","rs":34.0,"rs_prev_week":87.0,"change_in_rank":-53.0,"scan_flag":false},{"symbol":"HINDALCO","scan_type":"S","rs":28.0,"rs_prev_week":47.0,"change_in_rank":-19.0,"scan_flag":false},{"symbol":"ADANIENSOL","scan_type":"S","rs":24.0,"rs_prev_week":85.0,"change_in_rank":-61.0,"scan_flag":false},{"symbol":"HYUNDAI","scan_type":"S","rs":20.0,"rs_prev_week":88.0,"change_in_rank":-68.0,"scan_flag":false},{"symbol":"HCLTECH","scan_type":"S","rs":32.0,"rs_prev_week":13.0,"change_in_rank":19.0,"scan_flag":false},{"symbol":"BRITANNIA","scan_type":"S","rs":32.0,"rs_prev_week":67.0,"change_in_rank":-35.0,"scan_flag":false},{"symbol":"COCHINSHIP","scan_type":"S","rs":15.0,"rs_prev_week":19.0,"change_in_rank":-4.0,"scan_flag":false},{"symbol":"CONCOR","scan_type":"S","rs":11.0,"rs_prev_week":48.0,"change_in_rank":-37.0,"scan_flag":false},{"symbol":"HINDZINC","scan_type":"S","rs":35.0,"rs_prev_week":56.0,"change_in_rank":-21.0,"scan_flag":false},{"symbol":"HEROMOTOCO","scan_type":"S","rs":39.0,"rs_prev_week":63.0,"change_in_rank":-24.0,"scan_flag":false},{"symbol":"OIL","scan_type":"S","rs":18.0,"rs_prev_week":4.0,"change_in_rank":14.0,"scan_flag":false},{"symbol":"KAYNES","scan_type":"S","rs":14.0,"rs_prev_week":5.0,"change_in_rank":9.0,"scan_flag":true},{"symbol":"TMPV","scan_type":"S","rs":13.0,"rs_prev_week":35.0,"change_in_rank":-22.0,"scan_flag":false},{"symbol":"POLYCAB","scan_type":"S","rs":13.0,"rs_prev_week":15.0,"change_in_rank":-2.0,"scan_flag":false},{"symbol":"KEI","scan_type":"S","rs":13.0,"rs_prev_week":23.0,"change_in_rank":-10.0,"scan_flag":true},{"symbol":"SAIL","scan_type":"S","rs":12.0,"rs_prev_week":17.0,"change_in_rank":-5.0,"scan_flag":false},{"symbol":"MUTHOOTFIN","scan_type":"S","rs":11.0,"rs_prev_week":57.0,"change_in_rank":-46.0,"scan_flag":false},{"symbol":"SUZLON","scan_type":"S","rs":11.0,"rs_prev_week":13.0,"change_in_rank":-2.0,"scan_flag":false},{"symbol":"NATIONALUM","scan_type":"S","rs":10.0,"rs_prev_week":15.0,"change_in_rank":-5.0,"scan_flag":false},{"symbol":"OFSS","scan_type":"S","rs":8.0,"rs_prev_week":18.0,"change_in_rank":-10.0,"scan_flag":false},{"symbol":"PREMIERENE","scan_type":"S","rs":7.0,"rs_prev_week":22.0,"change_in_rank":-15.0,"scan_flag":true},{"symbol":"PAGEIND","scan_type":"S","rs":7.0,"rs_prev_week":8.0,"change_in_rank":-1.0,"scan_flag":true},{"symbol":"VEDL","scan_type":"S","rs":7.0,"rs_prev_week":43.0,"change_in_rank":-36.0,"scan_flag":false},{"symbol":"TATASTEEL","scan_type":"S","rs":3.0,"rs_prev_week":23.0,"change_in_rank":-20.0,"scan_flag":false},{"symbol":"TATAPOWER","scan_type":"S","rs":2.0,"rs_prev_week":19.0,"change_in_rank":-17.0,"scan_flag":false},{"symbol":"MANAPPURAM","scan_type":"S","rs":1.0,"rs_prev_week":14.0,"change_in_rank":-13.0,"scan_flag":true},{"symbol":"PIIND","scan_type":"S","rs":0.0,"rs_prev_week":1.0,"change_in_rank":-1.0,"scan_flag":true},{"symbol":"TATAELXSI","scan_type":"S","rs":40.0,"rs_prev_week":44.0,"change_in_rank":-4.0,"scan_flag":false},{"symbol":"LTM","scan_type":"S","rs":40.0,"rs_prev_week":47.0,"change_in_rank":-7.0,"scan_flag":false},{"symbol":"LICI","scan_type":"S","rs":37.0,"rs_prev_week":76.0,"change_in_rank":-39.0,"scan_flag":false},{"symbol":"RVNL","scan_type":"S","rs":35.0,"rs_prev_week":40.0,"change_in_rank":-5.0,"scan_flag":false},{"symbol":"WAAREEENER","scan_type":"S","rs":33.0,"rs_prev_week":49.0,"change_in_rank":-16.0,"scan_flag":false},{"symbol":"KPITTECH","scan_type":"S","rs":30.0,"rs_prev_week":24.0,"change_in_rank":6.0,"scan_flag":false},{"symbol":"ONGC","scan_type":"S","rs":28.0,"rs_prev_week":38.0,"change_in_rank":-10.0,"scan_flag":false},{"symbol":"TITAN","scan_type":"S","rs":28.0,"rs_prev_week":80.0,"change_in_rank":-52.0,"scan_flag":false},{"symbol":"KARURVYSYA","scan_type":"S","rs":25.0,"rs_prev_week":76.0,"change_in_rank":-51.0,"scan_flag":false},{"symbol":"WIPRO","scan_type":"S","rs":25.0,"rs_prev_week":22.0,"change_in_rank":3.0,"scan_flag":false},{"symbol":"MPHASIS","scan_type":"S","rs":25.0,"rs_prev_week":20.0,"change_in_rank":5.0,"scan_flag":false},{"symbol":"UJJIVANSFB","scan_type":"S","rs":24.0,"rs_prev_week":62.0,"change_in_rank":-38.0,"scan_flag":true},{"symbol":"NMDC","scan_type":"S","rs":21.0,"rs_prev_week":38.0,"change_in_rank":-17.0,"scan_flag":false},{"symbol":"SUPREMEIND","scan_type":"S","rs":20.0,"rs_prev_week":19.0,"change_in_rank":1.0,"scan_flag":false},{"symbol":"NBCC","scan_type":"S","rs":19.0,"rs_prev_week":79.0,"change_in_rank":-60.0,"scan_flag":false}],"ipo":[{"symbol":"ACEVECTOR"},{"symbol":"ADROITIND"},{"symbol":"AONESTEELS"},{"symbol":"ARMEE"},{"symbol":"BCSSL"},{"symbol":"BLSPOLY"},{"symbol":"BONDADA"},{"symbol":"BONFIG"},{"symbol":"CRYSTALCP"},{"symbol":"EDELALTS"},{"symbol":"ELEVATE"},{"symbol":"ENNATURE"},{"symbol":"FOODLINK"},{"symbol":"FUSIONCX"},{"symbol":"GERMAN"},{"symbol":"GSPLTRANS"},{"symbol":"HDFIRE"},{"symbol":"HEROMOTORS"},{"symbol":"IGLSPIRITS"},{"symbol":"JKSHAH"},{"symbol":"JPL"},{"symbol":"KHAZANCHI"},{"symbol":"MAHACOAL"},{"symbol":"MKJEWELS"},{"symbol":"MONEYVIEW"},{"symbol":"NITYAS"},{"symbol":"ORIENTCABL"},{"symbol":"PARASHLTH"},{"symbol":"RUNWALENTR"},{"symbol":"SFCTECH"},{"symbol":"SMT"},{"symbol":"SONA"},{"symbol":"SRIT"},{"symbol":"SSRETAIL"},{"symbol":"SWASTIKAIN"},{"symbol":"TONBO"},{"symbol":"TRIVENIPT"},{"symbol":"VARMORA"},{"symbol":"VEEFIN"},{"symbol":"VNL"},{"symbol":"ZETWERK"}]}</script>
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark">A</div> ARGUS
+    </div>
+    <nav class="nav" aria-label="Main navigation">
+      
+      <button type="button" data-page="overview" class="active">Overview</button>
+      
+      <button type="button" data-page="sectors" class="">Sectors</button>
+      
+      <button type="button" data-page="long" class="">Long</button>
+      
+      <button type="button" data-page="short" class="">Short</button>
+      
+      <button type="button" data-page="ipo" class="">IPOs</button>
+      
+    </nav>
+    <div class="top-meta"><span><i class="dot"></i> EOD DATA</span><span class="date-pill">03 DEC 2026</span></div>
+  </header>
+
+  <main>
+    <section id="overview" class="page">
+      <div class="page-head">
+        <div>
+          <div class="eyebrow">MARKET INTELLIGENCE</div>
+          <h1>Market overview</h1>
+          <div class="sub">A snapshot of market conditions and scanner activity.</div>
+        </div>
+        <span class="date-pill">DATA AS OF 03 DEC 2026</span>
+      </div>
+      <div class="grid four">
+        
+        <div class="card">
+          <div class="card-label">NIFTY 50</div>
+          <div class="big muted">—</div>
+          <div class="change muted">Index data coming soon</div>
+        </div>
+        
+        <div class="card">
+          <div class="card-label">NIFTY BANK</div>
+          <div class="big muted">—</div>
+          <div class="change muted">Index data coming soon</div>
+        </div>
+        
+        <div class="card">
+          <div class="card-label">NIFTY MIDCAP</div>
+          <div class="big muted">—</div>
+          <div class="change muted">Index data coming soon</div>
+        </div>
+        
+        <div class="card">
+          <div class="card-label">NIFTY SMALLCAP</div>
+          <div class="big muted">—</div>
+          <div class="change muted">Index data coming soon</div>
+        </div>
+        
+      </div>
+      <div class="section-title">
+        <h2>Market breadth</h2><span>PLANNED MODULE</span>
+      </div>
+      <div class="placeholder">
+        <div>
+          <div class="placeholder-icon">⌁</div><strong>Market breadth is under development</strong>
+          <p>Advance/decline, stocks above key moving averages, new highs/lows and other breadth indicators can live
+            here when the underlying data is available.</p>
+        </div>
+      </div>
+      <div class="section-title">
+        <h2>Scanner highlights</h2><span>Latest scan</span>
+      </div>
+      <div class="grid three">
+        
+        <div class="card">
+          <div class="card-label">LEADING SECTOR</div>
+          <div class="big">None</div>
+          <div class="change green">RS 88.0 · +19.0%</div>
+        </div>
+        <div class="card">
+          <div class="card-label">LONG WATCHLIST</div>
+          <div class="big">204 <span class="muted small-unit">stocks</span></div>
+          <div class="change muted">Based on latest scan</div>
+        </div>
+        <div class="card">
+          <div class="card-label">SHORT WATCHLIST</div>
+          <div class="big">63 <span class="muted small-unit">stocks</span></div>
+          <div class="change muted">Based on latest scan</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="sectors" class="page hidden">
+      <div class="page-head">
+        <div>
+          <div class="eyebrow">RELATIVE STRENGTH</div>
+          <h1>Sector rankings</h1>
+          <div class="sub">Identify where relative strength is building — and where it is fading.</div>
+        </div><span class="date-pill">WEEKLY COMPARISON</span>
+      </div>
+      <div class="section-title">
+        <h2>Top 3 sectors</h2><span>Ranked by current RS</span>
+      </div>
+      <div class="grid three" id="top-sector-cards">
+        
+        <div class="card sector-card">
+          <div class="rank">#01 · LEADER</div>
+          <div class="sector-name">None</div>
+          <div class="sector-bottom">
+            <div>
+              <div class="sector-rs">88.0</div>
+              <div class="change green">+14.0 RS change</div>
+            </div>
+            <div class="muted card-stock-count">114 stocks</div>
+          </div>
+        </div>
+        
+        <div class="card sector-card">
+          <div class="rank">#02 · TOP
+            SECTOR</div>
+          <div class="sector-name">Construction Materials</div>
+          <div class="sector-bottom">
+            <div>
+              <div class="sector-rs">98.0</div>
+              <div class="change green">+14.0 RS change</div>
+            </div>
+            <div class="muted card-stock-count">1 stocks</div>
+          </div>
+        </div>
+        
+        <div class="card sector-card">
+          <div class="rank">#03 · TOP
+            SECTOR</div>
+          <div class="sector-name">Services</div>
+          <div class="sector-bottom">
+            <div>
+              <div class="sector-rs">96.0</div>
+              <div class="change green">+41.0 RS change</div>
+            </div>
+            <div class="muted card-stock-count">2 stocks</div>
+          </div>
+        </div>
+        
+      </div>
+      <div class="section-title">
+        <h2>Full sector ranking</h2><span>Click column headers to sort</span>
+      </div>
+      <div class="table-wrap">
+        <div class="table-tools"><span class="muted">All sectors</span><input class="search" id="sectorSearch"
+            placeholder="Search sector…"></div>
+        <div class="table-scroll">
+          <table id="sectorTable">
+            <thead>
+              <tr>
+                <th data-sort="sector_rank">Rank ↕</th>
+                <th data-sort="sector">Sector ↕</th>
+                <th data-sort="stock_count">Stocks ↕</th>
+                <th data-sort="rs">RS ↕</th>
+                <th data-sort="rs_prev_week">Prev RS ↕</th>
+                <th data-sort="rs_change">RS Change ↕</th>
+                <th data-sort="rs_pct_change">Change % ↕</th>
+                <th data-sort="score">Score ↕</th>
+              </tr>
+            </thead>
+            <tbody id="sectorRows"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="long" class="page hidden">
+      <div class="page-head">
+        <div>
+          <div class="eyebrow">BULLISH SCANNER</div>
+          <h1>Long watchlist</h1>
+          <div class="sub">Narrow the universe by sector strength and technical conditions.</div>
+        </div><span class="pill"><i class="dot"></i> LONG BIAS</span>
+      </div>
+      <div class="filters">
+        <div class="filter"><label for="topN">Sector rank</label><select id="topN">
+            <option value="all">All sectors</option>
+            <option value="3">Top 3</option>
+            <option value="5">Top 5</option>
+            <option value="10">Top 10</option>
+          </select></div>
+        <div class="filter"><label for="sectorMulti">Manual sectors</label><select id="sectorMulti"
+            class="sector-select" multiple size="1" title="Use Ctrl/Cmd to select multiple sectors">
+            <option value="None">None</option><option value="Construction Materials">Construction Materials</option><option value="Services">Services</option><option value="Chemicals">Chemicals</option><option value="Financial Services">Financial Services</option><option value="Healthcare">Healthcare</option><option value="Capital Goods">Capital Goods</option><option value="Textiles">Textiles</option><option value="Oil Gas &amp; Consumable Fuels">Oil Gas &amp; Consumable Fuels</option><option value="Automobile and Auto Components">Automobile and Auto Components</option><option value="Realty">Realty</option><option value="Fast Moving Consumer Goods">Fast Moving Consumer Goods</option><option value="Information Technology">Information Technology</option><option value="Metals &amp; Mining">Metals &amp; Mining</option><option value="Consumer Services">Consumer Services</option><option value="Consumer Durables">Consumer Durables</option>
+          </select></div>
+        <div class="filter"><label for="sma">SMA 200 slope</label><select id="sma">
+            <option value="all">All</option>
+            <option value="true">True</option>
+            <option value="false">False</option>
+          </select></div>
+        <div class="filter"><label for="high">52-week high</label><select id="high">
+            <option value="all">All</option>
+            <option value="true">True</option>
+            <option value="false">False</option>
+          </select></div>
+        <div class="filter"><label for="fno">F&amp;O</label><select id="fno">
+            <option value="all">All</option>
+            <option value="true">True</option>
+            <option value="false">False</option>
+          </select></div>
+        <button type="button" class="action" id="resetLong">Reset filters</button>
+      </div>
+      <div class="countline"><span><strong id="longCount">0 / 0</strong> stocks matching filters</span><span>Sorted by
+          RS</span></div>
+      <div class="table-wrap">
+        <div class="table-tools"><input class="search" id="longSearch"
+            placeholder="Search symbol, sector or industry…"><span class="muted helper-text">Select rows to add to
+            clipboard</span></div>
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th><input type="checkbox" class="checkbox" id="selectVisibleLong" title="Select visible"></th>
+                <th>Symbol</th>
+                <th>RS</th>
+                <th>Prev RS</th>
+                <th>Rank Δ</th>
+                <th>Sector</th>
+                <th>Industry</th>
+                <th>200 SMA</th>
+                <th>52W High</th>
+                <th>F&amp;O</th>
+              </tr>
+            </thead>
+            <tbody id="longRows"></tbody>
+          </table>
+        </div>
+      </div>
+      <div class="footer-note">Manual sector selection can be combined with the Top N filter. Use Ctrl (Windows/Linux)
+        or Cmd (Mac) to select multiple sectors.</div>
+    </section>
+
+    <section id="short" class="page hidden">
+      <div class="page-head">
+        <div>
+          <div class="eyebrow">BEARISH SCANNER</div>
+          <h1>Short watchlist</h1>
+          <div class="sub">Stocks showing relative weakness in the current scan.</div>
+        </div><span class="pill short-pill">● SHORT BIAS</span>
+      </div>
+      <div class="filters">
+        <div class="filter"><label for="shortSort">Sort by</label><select id="shortSort">
+            <option value="rs">RS — lowest first</option>
+            <option value="rank">Rank change</option>
+            <option value="symbol">Symbol A–Z</option>
+          </select></div>
+        <div class="filter"><label for="shortScanFlag">scan_flag</label><select id="shortScanFlag">
+            <option value="all">All</option>
+            <option value="true">True</option>
+            <option value="false">False</option>
+          </select></div>
+        <div class="filter"><label for="shortSearch">Search</label><input class="search" id="shortSearch"
+            placeholder="Search symbol…"></div>
+      </div>
+      <div class="countline"><span><strong id="shortCount">0</strong> stocks</span><span>Latest scan</span></div>
+      <div class="table-wrap">
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th><input type="checkbox" class="checkbox" id="selectVisibleShort"></th>
+                <th>Symbol</th>
+                <th>RS</th>
+                <th>Prev RS</th>
+                <th>Rank Δ</th>
+              </tr>
+            </thead>
+            <tbody id="shortRows"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="ipo" class="page hidden">
+      <div class="page-head">
+        <div>
+          <div class="eyebrow">NEW LISTINGS</div>
+          <h1>IPO universe</h1>
+          <div class="sub">A focused list of IPO stocks available in your scanner universe.</div>
+        </div><span class="pill">IPO STOCKS</span>
+      </div>
+      <div class="filters">
+        <div class="filter"><label for="ipoSearch">Search</label><input class="search" id="ipoSearch"
+            placeholder="Search symbol…"></div>
+      </div>
+      <div class="countline"><span><strong id="ipoCount">0</strong> stocks</span><span>Latest scan</span></div>
+      <div class="table-wrap">
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th><input type="checkbox" class="checkbox" id="selectVisibleIpo"></th>
+                <th>Symbol</th>
+              </tr>
+            </thead>
+            <tbody id="ipoRows"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="basket" id="basket">
+    <div class="basket-title"><span id="basketPage">PAGE CLIPBOARD</span> <span class="basket-count" id="basketCount">0
+        selected</span></div>
+    <div class="basket-preview" id="basketPreview">Open a watchlist page to select stocks.</div>
+    <div class="basket-actions"><button type="button" class="action" id="copyPlain">Copy symbols</button><button
+        type="button" class="action primary" id="copyNse">Copy NSE format</button><button type="button" class="action"
+        id="clearBasket">Clear</button></div>
+  </div>
+  <script>
+    'use strict';
+
+const dashboardData = JSON.parse(document.getElementById('dashboard-data').textContent);
+const sectorData = dashboardData.sectors || [];
+const longStocks = dashboardData.long || [];
+const shortStocks = dashboardData.short || [];
+const ipoStocks = dashboardData.ipo || [];
+const $ = (id) => document.getElementById(id);
+
+// Each watchlist owns an independent selection basket for this browser session.
+const pageBaskets = {
+  long: new Set(),
+  short: new Set(),
+  ipo: new Set(),
+};
+let activePage = 'overview';
+let activeBasket = new Set();
+let sectorSort = { key: 'sector_rank', ascending: true };
+
+function escapeHtml(value) {
+  return String(value ?? '').replace(/[&<>"']/g, (char) => ({
+    '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
+  })[char]);
+}
+
+function number(value, digits = 1) {
+  const parsed = Number(value);
+  return Number.isFinite(parsed) ? parsed.toFixed(digits) : '—';
+}
+
+function signed(value, digits = 1) {
+  const parsed = Number(value);
+  if (!Number.isFinite(parsed)) return '—';
+  return `${parsed > 0 ? '+' : ''}${parsed.toFixed(digits)}`;
+}
+
+function boolValue(value) {
+  if (value === true || value === 1 || value === 'true' || value === 'True') return true;
+  if (value === false || value === 0 || value === 'false' || value === 'False') return false;
+  return null;
+}
+
+function flag(value) {
+  const parsed = boolValue(value);
+  if (parsed === null) return '<span class="flag no">—</span>';
+  return `<span class="flag ${parsed ? 'yes' : 'no'}">${parsed ? '✓' : '—'}</span>`;
+}
+
+function checkbox(symbol) {
+  const safeSymbol = escapeHtml(symbol);
+  const checked = activeBasket.has(String(symbol)) ? 'checked' : '';
+  return `<input type="checkbox" class="checkbox row-check" data-symbol="${safeSymbol}" ${checked} aria-label="Select ${safeSymbol}">`;
+}
+
+function showPage(page) {
+  activePage = page;
+  activeBasket = pageBaskets[page] || new Set();
+  document.querySelectorAll('.page').forEach((section) => {
+    section.classList.toggle('hidden', section.id !== page);
+  });
+  document.querySelectorAll('.nav button').forEach((button) => {
+    button.classList.toggle('active', button.dataset.page === page);
+  });
+
+  if (page === 'sectors') renderSectors();
+  if (page === 'long') renderLong();
+  if (page === 'short') renderShort();
+  if (page === 'ipo') renderIpo();
+  updateBasket();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+document.querySelectorAll('.nav button').forEach((button) => {
+  button.addEventListener('click', () => showPage(button.dataset.page));
+});
+
+function renderSectors() {
+  const query = $('sectorSearch').value.trim().toLowerCase();
+  const rows = sectorData.filter((sector) => String(sector.sector ?? '').toLowerCase().includes(query));
+  rows.sort((a, b) => {
+    const left = a[sectorSort.key];
+    const right = b[sectorSort.key];
+    const leftNumber = Number(left);
+    const rightNumber = Number(right);
+    let comparison;
+    if (Number.isFinite(leftNumber) && Number.isFinite(rightNumber)) comparison = leftNumber - rightNumber;
+    else comparison = String(left ?? '').localeCompare(String(right ?? ''));
+    return sectorSort.ascending ? comparison : -comparison;
+  });
+
+  $('sectorRows').innerHTML = rows.map((sector) => {
+    const change = Number(sector.rs_change);
+    const pct = Number(sector.rs_pct_change);
+    const changeClass = Number.isFinite(change) && change >= 0 ? 'green' : 'red';
+    const pctClass = Number.isFinite(pct) && pct >= 0 ? 'green' : 'red';
+    return `<tr>
+      <td>${escapeHtml(sector.sector_rank)}</td>
+      <td class="symbol">${escapeHtml(sector.sector)}</td>
+      <td>${escapeHtml(sector.stock_count)}</td>
+      <td>${number(sector.rs)}</td>
+      <td class="muted">${number(sector.rs_prev_week)}</td>
+      <td class="${changeClass}">${signed(sector.rs_change)}</td>
+      <td class="${pctClass}">${signed(sector.rs_pct_change)}%</td>
+      <td>${number(sector.score, 1)}</td>
+    </tr>`;
+  }).join('') || '<tr><td colspan="8" class="empty">No matching sectors.</td></tr>';
+}
+
+function renderLong() {
+  const top = $('topN').value;
+  const sma = $('sma').value;
+  const high = $('high').value;
+  const fno = $('fno').value;
+  const selectedSectors = [...$('sectorMulti').selectedOptions].map((option) => option.value);
+  const query = $('longSearch').value.trim().toLowerCase();
+
+  const rows = longStocks.filter((stock) => {
+    const sectorRank = Number(stock.sector_rank);
+    const matchesTop = top === 'all' || (Number.isFinite(sectorRank) && sectorRank <= Number(top));
+    const matchesManual = selectedSectors.length === 0 || selectedSectors.includes(String(stock.sector));
+    const matchesSma = sma === 'all' || String(boolValue(stock.close_sma_200_flag)) === sma;
+    const matchesHigh = high === 'all' || String(boolValue(stock['52w_high_flag'])) === high;
+    const matchesFno = fno === 'all' || String(boolValue(stock.fno_flag)) === fno;
+    const searchText = [stock.symbol, stock.sector, stock.industry].join(' ').toLowerCase();
+    return matchesTop && matchesManual && matchesSma && matchesHigh && matchesFno && searchText.includes(query);
+  });
+
+  // Sort by sector rank ascending, then RS descending.
+  rows.sort((a, b) => {
+    const rankA = a.sector_rank == null ? NaN : Number(a.sector_rank);
+    const rankB = b.sector_rank == null ? NaN : Number(b.sector_rank);
+
+    // First: sector rank ascending, nulls last.
+    if (Number.isFinite(rankA) && Number.isFinite(rankB)) {
+      if (rankA !== rankB) return rankA - rankB;
+    } else if (Number.isFinite(rankA)) {
+      return -1;
+    } else if (Number.isFinite(rankB)) {
+      return 1;
+    }
+
+    // Second: RS descending, nulls last.
+    const rsA = a.rs == null ? NaN : Number(a.rs);
+    const rsB = b.rs == null ? NaN : Number(b.rs);
+
+    if (Number.isFinite(rsA) && Number.isFinite(rsB)) {
+      if (rsA !== rsB) return rsB - rsA;
+    } else if (Number.isFinite(rsA)) {
+      return -1;
+    } else if (Number.isFinite(rsB)) {
+      return 1;
+    }
+
+    // Final tie-breaker: symbol alphabetically.
+    return String(a.symbol ?? '').localeCompare(String(b.symbol ?? ''));
+  });
+  $('longCount').textContent = `${rows.length} / ${longStocks.length}`;
+  $('longRows').innerHTML = rows.map((stock) => {
+    const rankChange = Number(stock.change_in_rank);
+    const rankClass = Number.isFinite(rankChange) && rankChange >= 0 ? 'green' : 'red';
+    return `<tr>
+      <td>${checkbox(stock.symbol)}</td>
+      <td class="symbol">${escapeHtml(stock.symbol)}</td>
+      <td>${number(stock.rs)}</td>
+      <td class="muted">${number(stock.rs_prev_week)}</td>
+      <td class="${rankClass}">${signed(stock.change_in_rank, 0)}</td>
+      <td>${escapeHtml(stock.sector)}</td>
+      <td class="muted">${escapeHtml(stock.industry)}</td>
+      <td>${flag(stock.close_sma_200_flag)}</td>
+      <td>${flag(stock['52w_high_flag'])}</td>
+      <td>${flag(stock.fno_flag)}</td>
+    </tr>`;
+  }).join('') || '<tr><td colspan="10" class="empty">No stocks match these filters.</td></tr>';
+  updateSelectVisible('longRows', 'selectVisibleLong');
+}
+
+function renderShort() {
+  const sort = $('shortSort').value;
+  const scanFlag = $('shortScanFlag').value;
+  const query = $('shortSearch').value.trim().toLowerCase();
+  const rows = shortStocks.filter((stock) => {
+    const matchesSymbol = String(stock.symbol ?? '').toLowerCase().includes(query);
+    const parsedFlag = boolValue(stock.scan_flag);
+    const matchesFlag = scanFlag === 'all'
+      || (parsedFlag !== null ? String(parsedFlag) === scanFlag : String(stock.scan_flag ?? '') === scanFlag);
+    return matchesSymbol && matchesFlag;
+  });
+  rows.sort((a, b) => {
+    if (sort === 'rank') return Number(a.change_in_rank) - Number(b.change_in_rank);
+    if (sort === 'symbol') return String(a.symbol).localeCompare(String(b.symbol));
+    return Number(a.rs) - Number(b.rs);
+  });
+
+  $('shortCount').textContent = rows.length;
+  $('shortRows').innerHTML = rows.map((stock) => {
+    return `<tr>
+      <td>${checkbox(stock.symbol)}</td>
+      <td class="symbol">${escapeHtml(stock.symbol)}</td>
+      <td>${number(stock.rs)}</td>
+      <td class="muted">${number(stock.rs_prev_week)}</td>
+      <td class="red">${signed(stock.change_in_rank, 0)}</td>
+    </tr>`;
+  }).join('') || '<tr><td colspan="5" class="empty">No matching stocks.</td></tr>';
+  updateSelectVisible('shortRows', 'selectVisibleShort');
+}
+
+function renderIpo() {
+  const query = $('ipoSearch').value.trim().toLowerCase();
+  const rows = ipoStocks.filter((stock) => String(stock.symbol ?? '').toLowerCase().includes(query));
+  $('ipoCount').textContent = rows.length;
+  $('ipoRows').innerHTML = rows.map((stock) => `<tr><td>${checkbox(stock.symbol)}</td><td class="symbol">${escapeHtml(stock.symbol)}</td></tr>`).join('')
+    || '<tr><td colspan="2" class="empty">No matching stocks.</td></tr>';
+  updateSelectVisible('ipoRows', 'selectVisibleIpo');
+}
+
+function updateSelectVisible(tableBodyId, selectAllId) {
+  const visibleChecks = [...document.querySelectorAll(`#${tableBodyId} .row-check`)];
+  $(selectAllId).checked = visibleChecks.length > 0 && visibleChecks.every((input) => input.checked);
+  $(selectAllId).indeterminate = visibleChecks.some((input) => input.checked) && !$(selectAllId).checked;
+}
+
+function updateBasket() {
+  const items = [...activeBasket];
+  const labels = { long: 'LONG CLIPBOARD', short: 'SHORT CLIPBOARD', ipo: 'IPO CLIPBOARD' };
+  $('basketPage').textContent = labels[activePage] || 'PAGE CLIPBOARD';
+  $('basketCount').textContent = `${items.length} selected`;
+  $('basketPreview').textContent = items.length ? items.join(', ')
+    : (labels[activePage] ? 'Select stocks on this page to build your list…' : 'Open a watchlist page to select stocks.');
+  $('copyPlain').disabled = items.length === 0;
+  $('copyNse').disabled = items.length === 0;
+  $('clearBasket').disabled = items.length === 0;
+}
+
+document.addEventListener('change', (event) => {
+  if (event.target.classList.contains('row-check')) {
+    const symbol = event.target.dataset.symbol;
+    if (event.target.checked) activeBasket.add(symbol);
+    else activeBasket.delete(symbol);
+    updateBasket();
+    const tableBodyId = { long: 'longRows', short: 'shortRows', ipo: 'ipoRows' }[activePage];
+    const selectAllId = { long: 'selectVisibleLong', short: 'selectVisibleShort', ipo: 'selectVisibleIpo' }[activePage];
+    if (tableBodyId) updateSelectVisible(tableBodyId, selectAllId);
+  }
+});
+
+function selectVisible(tableBodyId, checked, selectAllId) {
+  document.querySelectorAll(`#${tableBodyId} .row-check`).forEach((input) => {
+    input.checked = checked;
+    if (checked) activeBasket.add(input.dataset.symbol);
+    else activeBasket.delete(input.dataset.symbol);
+  });
+  $(selectAllId).indeterminate = false;
+  updateBasket();
+}
+
+$('selectVisibleLong').addEventListener('change', (event) => selectVisible('longRows', event.target.checked, 'selectVisibleLong'));
+$('selectVisibleShort').addEventListener('change', (event) => selectVisible('shortRows', event.target.checked, 'selectVisibleShort'));
+$('selectVisibleIpo').addEventListener('change', (event) => selectVisible('ipoRows', event.target.checked, 'selectVisibleIpo'));
+
+['topN', 'sectorMulti', 'sma', 'high', 'fno'].forEach((id) => $(id).addEventListener('change', renderLong));
+$('longSearch').addEventListener('input', renderLong);
+$('resetLong').addEventListener('click', () => {
+  ['topN', 'sma', 'high', 'fno'].forEach((id) => { $(id).value = 'all'; });
+  [...$('sectorMulti').options].forEach((option) => { option.selected = false; });
+  $('longSearch').value = '';
+  renderLong();
+});
+$('shortSort').addEventListener('change', renderShort);
+$('shortScanFlag').addEventListener('change', renderShort);
+$('shortSearch').addEventListener('input', renderShort);
+$('ipoSearch').addEventListener('input', renderIpo);
+$('sectorSearch').addEventListener('input', renderSectors);
+
+document.querySelectorAll('#sectorTable thead th[data-sort]').forEach((header) => {
+  header.addEventListener('click', () => {
+    const key = header.dataset.sort;
+    sectorSort = { key, ascending: sectorSort.key === key ? !sectorSort.ascending : true };
+    renderSectors();
+  });
+});
+
+$('clearBasket').addEventListener('click', () => {
+  activeBasket.clear();
+  if (activePage === 'long') renderLong();
+  if (activePage === 'short') renderShort();
+  if (activePage === 'ipo') renderIpo();
+  updateBasket();
+});
+
+async function copyList(useNsePrefix) {
+  const items = [...activeBasket];
+  if (!items.length) return;
+  const value = items.map((symbol) => useNsePrefix ? `NSE:${symbol}` : symbol).join(',');
+  try {
+    await navigator.clipboard.writeText(value);
+    const button = useNsePrefix ? $('copyNse') : $('copyPlain');
+    const originalText = button.textContent;
+    button.textContent = `Copied ${items.length}`;
+    window.setTimeout(() => { button.textContent = originalText; }, 1400);
+  } catch (error) {
+    window.prompt('Copy your symbols:', value);
+  }
+}
+
+$('copyPlain').addEventListener('click', () => copyList(false));
+$('copyNse').addEventListener('click', () => copyList(true));
+
+// Initial render. Selections are kept independently per watchlist until the page is reloaded.
+renderSectors();
+renderLong();
+renderShort();
+renderIpo();
+updateBasket();
+
+  </script>
+</body>
+
+</html>
